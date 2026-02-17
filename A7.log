@@ -1,0 +1,616 @@
+CPEN 431 EVALUATION Client
+Assignment ID: 7
+Client Version: 1
+Current Time: Mon Feb 16 21:03:42 PST 2026
+Build Time: Sun Feb 15 22:28:48 PST 2026
+Process ID: 34465
+OS Version: Mac OS X 26.2 aarch64
+JVM Version: Homebrew OpenJDK 64-Bit Server VM 25.0.2
+Mode: TEST
+Secret Code: null
+Process Command: java -Xmx6g -jar a7_2026_eval_tests_v1.jar --servers-list ./nodes.txt
+
+[Info] Done building nodes' list.
+[Info] Starting A7 Tests
+
+
+[Info] The deployment has 20 server nodes.
+
+Sending GETPID to all servers... 
+[Info] Server node localhost:5000 has process ID 34262.
+[Info] Server node localhost:5001 has process ID 34264.
+[Info] Server node localhost:5002 has process ID 34266.
+[Info] Server node localhost:5003 has process ID 34268.
+[Info] Server node localhost:5004 has process ID 34270.
+[Info] Server node localhost:5005 has process ID 34272.
+[Info] Server node localhost:5006 has process ID 34274.
+[Info] Server node localhost:5007 has process ID 34276.
+[Info] Server node localhost:5008 has process ID 34280.
+[Info] Server node localhost:5009 has process ID 34282.
+[Info] Server node localhost:5010 has process ID 34284.
+[Info] Server node localhost:5011 has process ID 34287.
+[Info] Server node localhost:5012 has process ID 34289.
+[Info] Server node localhost:5013 has process ID 34291.
+[Info] Server node localhost:5014 has process ID 34293.
+[Info] Server node localhost:5015 has process ID 34295.
+[Info] Server node localhost:5016 has process ID 34299.
+[Info] Server node localhost:5017 has process ID 34302.
+[Info] Server node localhost:5018 has process ID 34305.
+[Info] Server node localhost:5019 has process ID 34309.
+[ ... Completed in 0.087 seconds ]
+[OK]
+
+[Info] Skipping tests of local deployment since not running in submit mode.
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[Test isAlive] for localhost:5000
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.017 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+
+[ TEST Checksum verification ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+Checksum verification passed!
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Basic REMOVE (PUT -> GET -> REM -> GET). Value Length = 32 Bytes. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.005 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Double remove (PUT -> REM -> REM). Value Length = 32 Bytes. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.005 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Invalid Command. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.007 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> REM). Value length =  32 Bytes ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.005 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy Empty REMs (EMPTY -> REM -> REM) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.005 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> many PUT -> REM). Value length =  32 Bytes ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy Error Return Code (REM -> PUT -> REM) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy For PUTs (PUT1 -> PUT2 -> PUT1 -> GET2) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.005 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[TEST Invalid Key ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.008 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[TEST Invalid Value ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.004 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Multi Client Crash: PUT -> GET (closed loop) + REM -> WIPEOUT (closed loop) ]
+[Test isAlive]
+Test Passed. Server is ok.
+TEST_PASSED
+[ ... TEST Completed in 87.256 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.007 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+[ ... TEST Completed in 0.127 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for localhost:5000
+[ ... Completed in 0.002 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.074 seconds ]
+Stage 0 Single Front-End: Test Status: TEST_PASSED
+Clients: 1
+Total Requests (without replies): 77499
+Total Requests (including replies): 77671
+Successful Responses: 77390
+Timeout Responses: 20
+Total Failed Responses: 89
+% Success: 99.85935302390999
+% Timeout: 0.025806784603672306
+% Failed: 0.11484019148634175
+Response Time (Successful requests):
+[max] 121ms, [min] 0ms
+[avg] 0.3560666752810441 ms, [stdev] 0.8285216994341764ms
+Throughput: 1291.6284728587857 requests per second
+Goodput: 1289.8118364693921 requests per second
+Retry Rate (Successful requests): 1.0022193834759159
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.011 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.002 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (2 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for localhost:5000
+[ ... Completed in 0.002 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.171 seconds ]
+Stage 0 Single Front-End: Test Status: TEST_PASSED
+Clients: 2
+Total Requests (without replies): 118950
+Total Requests (including replies): 119378
+Successful Responses: 118779
+Timeout Responses: 26
+Total Failed Responses: 145
+% Success: 99.8562421185372
+% Timeout: 0.02185792349726776
+% Failed: 0.12189995796553174
+Response Time (Successful requests):
+[max] 280ms, [min] 0ms
+[avg] 0.5365510738430194 ms, [stdev] 3.488911832582485ms
+Throughput: 1980.948257198528 requests per second
+Goodput: 1978.100487951105 requests per second
+Retry Rate (Successful requests): 1.0035981504833964
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.019 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.005 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (8 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for localhost:5000
+[ ... Completed in 0.004 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.92 seconds ]
+Stage 0 Single Front-End: Test Status: TEST_PASSED
+Clients: 8
+Total Requests (without replies): 119638
+Total Requests (including replies): 121177
+Successful Responses: 119396
+Timeout Responses: 17
+Total Failed Responses: 225
+% Success: 99.79772313144653
+% Timeout: 0.014209532088466875
+% Failed: 0.18806733646500276
+Response Time (Successful requests):
+[max] 955ms, [min] 0ms
+[avg] 2.856209588260913 ms, [stdev] 21.60472342394215ms
+Throughput: 1965.6611461619348 requests per second
+Goodput: 1961.6850683491061 requests per second
+Retry Rate (Successful requests): 1.012863805814206
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.002 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (32 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for localhost:5000
+[ ... Completed in 1.978 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 63.06 seconds ]
+Stage 0 Single Front-End: Test Status: TEST_PASSED
+Clients: 32
+Total Requests (without replies): 174228
+Total Requests (including replies): 176626
+Successful Responses: 173767
+Timeout Responses: 434
+Total Failed Responses: 27
+% Success: 99.73540418302454
+% Timeout: 0.24909888192483412
+% Failed: 0.015496935050623321
+Response Time (Successful requests):
+[max] 943ms, [min] 5ms
+[avg] 8.516496227707217 ms, [stdev] 12.937872320910149ms
+Throughput: 2856.009442003803 requests per second
+Goodput: 2848.4525604878368 requests per second
+Retry Rate (Successful requests): 1.0137635741671833
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.017 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.002 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (128 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for localhost:5000
+[ ... Completed in 1.133 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 62.007 seconds ]
+Stage 0 Single Front-End: Test Status: TEST_PASSED
+Clients: 128
+Total Requests (without replies): 143929
+Total Requests (including replies): 196169
+Successful Responses: 142022
+Timeout Responses: 1875
+Total Failed Responses: 32
+% Success: 98.67504116613053
+% Timeout: 1.3027256494521604
+% Failed: 0.02223318441731687
+Response Time (Successful requests):
+[max] 982ms, [min] 7ms
+[avg] 41.33756741913225 ms, [stdev] 37.409174001414854ms
+Throughput: 2367.253289473684 requests per second
+Goodput: 2335.8881578947367 requests per second
+Retry Rate (Successful requests): 1.362956735612698
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.012 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.002 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for localhost:5001
+[Test isAlive] for localhost:5003
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5004
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5007
+[Test isAlive] for localhost:5008
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5011
+[Test isAlive] for localhost:5013
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5017
+[Test isAlive] for localhost:5018
+[Test isAlive] for localhost:5019
+[Test isAlive] for localhost:5005
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5016
+[ ... Completed in 0.003 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.021 seconds ]
+Stage 0 Random Front-End: Test Status: TEST_PASSED
+Clients: 1
+Total Requests (without replies): 98411
+Total Requests (including replies): 98487
+Successful Responses: 98392
+Timeout Responses: 19
+Total Failed Responses: 0
+% Success: 99.98069321518936
+% Timeout: 0.019306784810641086
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 33ms, [min] 0ms
+[avg] 0.38813114887389216 ms, [stdev] 0.6245956457298326ms
+Throughput: 1640.1559974000434 requests per second
+Goodput: 1639.8393360110665 requests per second
+Retry Rate (Successful requests): 1.0007722713924256
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.006 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.002 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (2 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5001
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5003
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5007
+[Test isAlive] for localhost:5008
+[Test isAlive] for localhost:5011
+[Test isAlive] for localhost:5013
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5017
+[Test isAlive] for localhost:5004
+[Test isAlive] for localhost:5005
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5016
+[Test isAlive] for localhost:5018
+[Test isAlive] for localhost:5019
+[ ... Completed in 0.008 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.123 seconds ]
+Stage 0 Random Front-End: Test Status: TEST_PASSED
+Clients: 2
+Total Requests (without replies): 142833
+Total Requests (including replies): 143123
+Successful Responses: 142651
+Timeout Responses: 25
+Total Failed Responses: 157
+% Success: 99.87257846576071
+% Timeout: 0.017502957999901984
+% Failed: 0.10991857623938446
+Response Time (Successful requests):
+[max] 132ms, [min] 0ms
+[avg] 0.5115982362549159 ms, [stdev] 1.4732654113779429ms
+Throughput: 2377.459302906222 requests per second
+Goodput: 2374.429907786544 requests per second
+Retry Rate (Successful requests): 1.0020303431279887
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.002 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (8 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5001
+[Test isAlive] for localhost:5005
+[Test isAlive] for localhost:5004
+[Test isAlive] for localhost:5003
+[Test isAlive] for localhost:5007
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5008
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5011
+[Test isAlive] for localhost:5013
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5016
+[Test isAlive] for localhost:5017
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5018
+[Test isAlive] for localhost:5019
+[ ... Completed in 0.008 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.169 seconds ]
+Stage 0 Random Front-End: Test Status: TEST_PASSED
+Clients: 8
+Total Requests (without replies): 76693
+Total Requests (including replies): 79745
+Successful Responses: 75011
+Timeout Responses: 14
+Total Failed Responses: 1668
+% Success: 97.8068402592153
+% Timeout: 0.018254599507125813
+% Failed: 2.174905141277561
+Response Time (Successful requests):
+[max] 479ms, [min] 0ms
+[avg] 3.068723253922758 ms, [stdev] 13.99226410729884ms
+Throughput: 1275.4107629880928 requests per second
+Goodput: 1247.4389676046032 requests per second
+Retry Rate (Successful requests): 1.0397950269255343
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (32 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5001
+[Test isAlive] for localhost:5003
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5004
+[Test isAlive] for localhost:5005
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5007
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5008
+[Test isAlive] for localhost:5011
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5016
+[Test isAlive] for localhost:5018
+[Test isAlive] for localhost:5019
+[Test isAlive] for localhost:5013
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5017
+[ ... Completed in 0.008 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.384 seconds ]
+Stage 0 Random Front-End: Test Status: TEST_PASSED
+Clients: 32
+Total Requests (without replies): 73751
+Total Requests (including replies): 85468
+Successful Responses: 69605
+Timeout Responses: 35
+Total Failed Responses: 4111
+% Success: 94.37838131008394
+% Timeout: 0.047456983634120216
+% Failed: 5.574161706281949
+Response Time (Successful requests):
+[max] 1004ms, [min] 0ms
+[avg] 13.99162416493068 ms, [stdev] 40.01812823116049ms
+Throughput: 1222.1964436637224 requests per second
+Goodput: 1153.489219959233 requests per second
+Retry Rate (Successful requests): 1.1588724220688533
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.005 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.004 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (128 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for localhost:5001
+[Test isAlive] for localhost:5003
+[Test isAlive] for localhost:5007
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5004
+[Test isAlive] for localhost:5005
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5008
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5011
+[Test isAlive] for localhost:5013
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5016
+[Test isAlive] for localhost:5017
+[Test isAlive] for localhost:5019
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5018
+[ ... Completed in 0.836 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 61.865 seconds ]
+Stage 0 Random Front-End: Test Status: TEST_PASSED
+Clients: 128
+Total Requests (without replies): 79970
+Total Requests (including replies): 123131
+Successful Responses: 72630
+Timeout Responses: 3138
+Total Failed Responses: 4202
+% Success: 90.8215580842816
+% Timeout: 3.9239714893084905
+% Failed: 5.254470426409903
+Response Time (Successful requests):
+[max] 1004ms, [min] 0ms
+[avg] 40.69319840286383 ms, [stdev] 131.57505262218905ms
+Throughput: 1310.9621153751577 requests per second
+Goodput: 1190.6362190783757 requests per second
+Retry Rate (Successful requests): 1.539714893084907
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+
+[ TEST Concurrent Store/Load (Clients = 10, Value Size = 1000 bytes, Limit = 2000 PUTs, ~1.91 MiB) ]
+Issuing puts... 
+[DONE in 1.237s]
+Confirming... 
+[DONE in 0.528s]
+TEST_PASSED
+[Info] To shutdown - 3 nodes.
+
+[ TEST Crash; Key Recovery ]
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5017
+[Test isAlive] for localhost:5003
+[ ... Completed in 0.0 seconds ]
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5016
+[Test isAlive] for localhost:5001
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5004
+[Test isAlive] for localhost:5013
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5019
+[Test isAlive] for localhost:5007
+[Test isAlive] for localhost:5011
+[Test isAlive] for localhost:5008
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5018
+[Test isAlive] for localhost:5005
+[ ... Completed in 0.005 seconds ]
+Determining if storage was successful... 
+[DONE in 1.225s]
+Sending SHUTDOWN to 3 servers.
+[ ... Completed in 0.009 seconds ]
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5017
+[Test isAlive] for localhost:5003
+>>> Server node localhost:5010 is not down as expected.
+>>> Server node localhost:5017 is not down as expected.
+>>> Server node localhost:5003 is not down as expected.
+[ ... Completed in 0.004 seconds ]
+Error: Servers are still up after being issued shutdown command!
+TEST_FAILED
+[Error] Crash test failed. Aborting.
+Test aborted!
+Testing completed in 759.556s
