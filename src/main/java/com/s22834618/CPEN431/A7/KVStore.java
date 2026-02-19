@@ -5,7 +5,10 @@ import ca.NetSysLab.ProtocolBuffers.KeyValueResponse.KVResponse;
 import com.google.protobuf.ByteString;
 import com.google.protobuf.InvalidProtocolBufferException;
 
-import java.util.HashMap;
+import java.net.DatagramSocket;
+import java.util.Arrays;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.atomic.AtomicLong;
 
 /**
  * Key-Value Store - Application Layer
@@ -15,7 +18,7 @@ public class KVStore {
 
     private static final int MAX_KEY_SIZE = 32;
     private static final int MAX_VALUE_SIZE = 10000;
-    private static final long MAX_KVSTORE_MEMORY = 55 * 1024 * 1024;
+    private static final long MAX_KVSTORE_MEMORY = 45 * 1024 * 1024;
 
     // Pre-built response objects (reused to avoid allocations)
     private static final KVResponse ERROR_NON_EXISTENT =
@@ -41,29 +44,46 @@ public class KVStore {
     private static final byte[] ERROR_UNRECOGNIZED_BYTES = ERROR_UNRECOGNIZED.toByteArray();
     private static final byte[] SUCCESS_BYTES = SUCCESS.toByteArray();
 
-    private final HashMap<ByteString, byte[]> store;
-    private long kvStoreMemoryUsed = 0;
+    private final ConcurrentHashMap<ByteString, byte[]> store;
     private final RequestCache cache;
 
     private final long PID;
     private final ConsistentHashRing hashRing;
     private final String myAddress;
 
+    private final AtomicLong kvStoreMemoryUsed = new AtomicLong(0);
+    private  NodeServer nodeServer;
+    private  RequestReplyHandler handler;
+    private EpidemicMembership epidemicMembership;
+
     public KVStore(RequestCache cache, long pid, ConsistentHashRing hashRing, String myAddress) {
-        this.store = new HashMap<>(16000, 0.75f);
+        this.store = new ConcurrentHashMap<>(16000);
         this.cache = cache;
         this.PID = pid;
         this.hashRing = hashRing;
         this.myAddress = myAddress;
+
     }
 
-    /**
-     * Process request - handles both routing and execution
-     * @param payload Raw KVRequest bytes
-     * @return Raw KVResponse bytes
-     */
+
+    public void setShutdownTargets(
+            RequestReplyHandler handler,
+            NodeServer nodeServer,
+            EpidemicMembership epidemicMembership) {
+
+        this.handler = handler;
+        this.nodeServer = nodeServer;
+        this.epidemicMembership = epidemicMembership;
+
+    }
+
+        /**
+         * Process request - handles both routing and execution
+         * @param payload Raw KVRequest bytes
+         * @return Raw KVResponse bytes
+         */
     public byte[] processRequest(byte[] payload) {
-        System.out.println("[KVStore] myAddress = '" + myAddress + "'");
+
         try {
             KVRequest request = KVRequest.parseFrom(payload);
             int command = request.getCommand();
@@ -87,7 +107,7 @@ public class KVStore {
 
                 // Check ownership
                 ByteString key = request.getKey();
-                String responsibleNode = hashRing.getResponsibleNode(key);
+                String responsibleNode = hashRing.getNode(key.toByteArray());
 
                 if (responsibleNode.equals(myAddress)) {
                     // I own this key - process locally
@@ -113,39 +133,16 @@ public class KVStore {
      * This is called by NodeServer when receiving forwarded requests
      */
     public byte[] processLocalOnly(byte[] payload) {
-        System.out.println("[KVStore.processLocalOnly] ===== CALLED =====");
-        System.out.println("[KVStore.processLocalOnly] Payload length: " + payload.length);
-        System.out.println("[KVStore.processLocalOnly] First 20 bytes: " +
-                java.util.Arrays.toString(java.util.Arrays.copyOfRange(payload, 0, Math.min(20, payload.length))));
-
         try {
-            System.out.println("[KVStore.processLocalOnly] Parsing protobuf...");
             KVRequest request = KVRequest.parseFrom(payload);
-
-            System.out.println("[KVStore.processLocalOnly] Parsed successfully");
-            System.out.println("[KVStore.processLocalOnly] Command: 0x" + Integer.toHexString(request.getCommand()));
-
             int command = request.getCommand();
-            System.out.println("[KVStore.processLocalOnly] About to call processLocalRequest with command: " + command);
-
             byte[] result = processLocalRequest(request, command);
-
-            System.out.println("[KVStore.processLocalOnly] Back from processLocalRequest, got: " +
-                    (result == null ? "NULL" : result.length + " bytes"));
-
-            if (result == null) {
-                System.err.println("[KVStore.processLocalOnly] ERROR: Result is NULL!");
-                return new byte[]{0}; // Return something non-empty for debugging
-            }
-
             return result;
 
         } catch (Exception e) {
-            System.err.println("[KVStore.processLocalOnly] ===== EXCEPTION =====");
-            System.err.println("[KVStore.processLocalOnly] Exception type: " + e.getClass().getName());
-            System.err.println("[KVStore.processLocalOnly] Message: " + e.getMessage());
+            System.err.println("[KVStore.processLocalOnly] Exception: " + e.getMessage());
             e.printStackTrace();
-            return new byte[]{1, 2, 3}; // Return something non-empty for debugging
+            return ERROR_INTERNAL_FAILURE_BYTES;  // ← Correct error response
         }
     }
 
@@ -189,7 +186,7 @@ public class KVStore {
      */
     private  byte[] forwardRequest(String targetNode, byte[] payload) {
         try {
-            System.out.println("[KVStore] Forwarding request to " + targetNode);
+
 
             // Simple protocol: just send raw KVRequest bytes, get raw KVResponse bytes
             byte[] response = NodeConnection.forwardRequest(targetNode, payload);
@@ -214,45 +211,45 @@ public class KVStore {
         int keySize = key.size();
         int valueSize = value.size();
 
-        if (keySize == 0 || keySize > MAX_KEY_SIZE) {
-            return ERROR_INVALID_KEY;
-        }
-        if (valueSize > MAX_VALUE_SIZE) {
-            return ERROR_INVALID_VALUE;
-        }
+        if (keySize == 0 || keySize > MAX_KEY_SIZE) return ERROR_INVALID_KEY;
+        if (valueSize > MAX_VALUE_SIZE) return ERROR_INVALID_VALUE;
 
         int version = request.hasVersion() ? request.getVersion() : 0;
 
-        // Build byte array with version prepended
-        byte[] storedValue = new byte[4 + valueSize];
-        storedValue[0] = (byte) (version >>> 24);
-        storedValue[1] = (byte) (version >>> 16);
-        storedValue[2] = (byte) (version >>> 8);
-        storedValue[3] = (byte) version;
+        byte[] newStoredValue = new byte[4 + valueSize];
+        newStoredValue[0] = (byte) (version >>> 24);
+        newStoredValue[1] = (byte) (version >>> 16);
+        newStoredValue[2] = (byte) (version >>> 8);
+        newStoredValue[3] = (byte) version;
+        value.copyTo(newStoredValue, 4);
 
-        // Copy value after version
-        value.copyTo(storedValue, 4);
+        long newSize = keySize + newStoredValue.length + 48;
 
-        byte[] oldValue = store.get(key);
-        boolean isNewKey = (oldValue == null);
+        // Use atomic compute to avoid race condition
+        final boolean[] outOfSpace = {false};
 
-        long newSize = keySize + storedValue.length + 48;
-
-        if (isNewKey) {
-            if (kvStoreMemoryUsed + newSize > MAX_KVSTORE_MEMORY) {
-                return ERROR_OUT_OF_SPACE;
+        store.compute(key, (k, oldValue) -> {
+            if (oldValue == null) {
+                // New key
+                if (kvStoreMemoryUsed.get() + newSize > MAX_KVSTORE_MEMORY) {
+                    outOfSpace[0] = true;
+                    return null;  // Don't store
+                }
+                kvStoreMemoryUsed.addAndGet(newSize);
+            } else {
+                // Existing key
+                long oldSize = keySize + oldValue.length + 48;
+                long delta = newSize - oldSize;
+                if (delta > 0 && kvStoreMemoryUsed.get() + delta > MAX_KVSTORE_MEMORY) {
+                    outOfSpace[0] = true;
+                    return oldValue;  // Keep old value
+                }
+                kvStoreMemoryUsed.addAndGet(delta);
             }
-            kvStoreMemoryUsed += newSize;
-        } else {
-            long oldSize = keySize + oldValue.length + 48;
-            long delta = newSize - oldSize;
-            if (delta > 0 && kvStoreMemoryUsed + delta > MAX_KVSTORE_MEMORY) {
-                return ERROR_OUT_OF_SPACE;
-            }
-            kvStoreMemoryUsed += delta;
-        }
+            return newStoredValue;
+        });
 
-        store.put(key, storedValue);
+        if (outOfSpace[0]) return ERROR_OUT_OF_SPACE;
         return SUCCESS;
     }
 
@@ -297,7 +294,7 @@ public class KVStore {
     /**
      * Handle REMOVE
      */
-    private KVResponse handleRemove(KVRequest request) {
+    private synchronized KVResponse handleRemove(KVRequest request) {
         if (!request.hasKey()) return ERROR_INVALID_KEY;
 
         ByteString key = request.getKey();
@@ -317,28 +314,61 @@ public class KVStore {
         }
 
         long freedMemory = keySize + removed.length + 48;
-        kvStoreMemoryUsed -= freedMemory;
+        kvStoreMemoryUsed.addAndGet(-freedMemory);
 
         return SUCCESS;
     }
 
+//    private KVResponse handleShutdown() {
+//        System.err.println("[SHUTDOWN] Received at " + System.currentTimeMillis());
+//        System.err.flush();
+//
+//        // Test if we can even spawn a thread
+//        Thread testThread = new Thread(() -> {
+//            System.err.println("[SHUTDOWN] Thread started!");
+//            System.err.flush();
+//
+//            for (int i = 5; i > 0; i--) {
+//                System.err.println("[SHUTDOWN] Exiting in " + i + "...");
+//                System.err.flush();
+//                try { Thread.sleep(200); } catch (Exception e) {}
+//            }
+//
+//            System.err.println("[SHUTDOWN] Calling System.exit(0) NOW");
+//            System.err.flush();
+//            System.exit(0);
+//
+//            System.err.println("[SHUTDOWN] This should NEVER print!");
+//            System.err.flush();
+//        });
+//        testThread.setDaemon(false);
+//        testThread.start();
+//
+//        System.err.println("[SHUTDOWN] Thread spawned, returning SUCCESS");
+//        System.err.flush();
+//
+//        return SUCCESS;
+//    }
+
     private KVResponse handleShutdown() {
-        KVResponse response = SUCCESS;
         new Thread(() -> {
             try {
-                Thread.sleep(100);
-            } catch (InterruptedException e) {
-                Thread.currentThread().interrupt();
-            }
-            System.exit(0);
+                if (handler != null) handler.stop();
+                if (nodeServer != null) nodeServer.stop();
+                if (epidemicMembership != null) epidemicMembership.stop();
+
+            } catch (Exception ignored) {}
+
+            Runtime.getRuntime().halt(0); // immediate termination
         }).start();
-        return response;
+
+        return SUCCESS;
     }
 
-    private void handleWipeout() {
+    private synchronized void handleWipeout() {
         store.clear();
         cache.clear();
-        kvStoreMemoryUsed = 0;
+        kvStoreMemoryUsed.set(0);
     }
 
     private KVResponse handleGetPID() {
@@ -347,7 +377,7 @@ public class KVStore {
 
     // NEW: Updated to use hash ring
     private KVResponse handleGetMembershipCount() {
-        int nodeCount = hashRing.size();
+        int nodeCount = hashRing.getPhysicalNodeCount();
         return KVResponse.newBuilder()
                 .setErrCode(0x00)
                 .setMembershipCount(nodeCount)

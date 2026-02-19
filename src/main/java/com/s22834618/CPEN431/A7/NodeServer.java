@@ -2,6 +2,9 @@ package com.s22834618.CPEN431.A7;
 
 import java.io.*;
 import java.net.*;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.Semaphore;
 
 public class NodeServer implements Runnable {
 
@@ -9,6 +12,14 @@ public class NodeServer implements Runnable {
     private final KVStore store;
     private ServerSocket serverSocket;
     private volatile boolean running = false;
+
+    // Fixed pool of 32 threads ready to handle connections
+    private final ExecutorService threadPool = Executors.newThreadPerTaskExecutor(
+            Thread.ofVirtual().factory()
+    );
+
+    // Semaphore to limit concurrent connections to 32
+    private final Semaphore connectionLimit = new Semaphore(32);
 
     public NodeServer(int udpPort, KVStore store) {
         this.tcpPort = udpPort + 10000;
@@ -28,17 +39,27 @@ public class NodeServer implements Runnable {
         System.out.println("[NodeServer] TCP server started on port " + tcpPort);
     }
 
+
     @Override
     public void run() {
         while (running) {
             try {
                 Socket clientSocket = serverSocket.accept();
-                System.out.println("[NodeServer] Accepted TCP connection from " +
-                        clientSocket.getInetAddress() + ":" + clientSocket.getPort());
 
-                Thread handler = new Thread(() -> handleConnection(clientSocket));
-                handler.setDaemon(true);
-                handler.start();
+                // Submit to thread pool instead of creating new thread!
+                threadPool.submit(() -> {
+                    try {
+                        // Acquire permit (blocks if 32 already running)
+                        connectionLimit.acquire();
+                        try {
+                            handleConnection(clientSocket);
+                        } finally {
+                            connectionLimit.release();  // Always release
+                        }
+                    } catch (InterruptedException e) {
+                        Thread.currentThread().interrupt();
+                    }
+                });
 
             } catch (IOException e) {
                 if (running) {
@@ -49,80 +70,35 @@ public class NodeServer implements Runnable {
     }
 
     private void handleConnection(Socket socket) {
-        System.out.println("[NodeServer] ============ NEW CONNECTION ============");
-        DataInputStream in = null;
-        DataOutputStream out = null;
-
         try {
-            socket.setSoTimeout(2000);
+            socket.setSoTimeout(5000);  // Increase timeout too
 
-            in = new DataInputStream(socket.getInputStream());
-            out = new DataOutputStream(socket.getOutputStream());
+            DataInputStream in = new DataInputStream(socket.getInputStream());
+            DataOutputStream out = new DataOutputStream(socket.getOutputStream());
 
-            System.out.println("[NodeServer] Streams created, reading length...");
             int requestLength = in.readInt();
-            System.out.println("[NodeServer] Request length: " + requestLength);
-
-            if (requestLength <= 0 || requestLength > 20000) {
-                System.err.println("[NodeServer] INVALID LENGTH, aborting");
-                return;
-            }
+            if (requestLength <= 0 || requestLength > 20000) return;
 
             byte[] appPayload = new byte[requestLength];
-            System.out.println("[NodeServer] Reading " + requestLength + " bytes...");
             in.readFully(appPayload);
-            System.out.println("[NodeServer] Successfully read " + requestLength + " bytes");
 
-            System.out.println("[NodeServer] Calling store.processLocalOnly()...");
             byte[] appResponse = store.processLocalOnly(appPayload);
-            System.out.println("[NodeServer] Got response: " + appResponse.length + " bytes");
+//            if (appResponse == null) appResponse = ERROR_INTERNAL_FAILURE_BYTES;
 
-            if (appResponse == null) {
-                System.err.println("[NodeServer] ERROR: Response is NULL!");
-                appResponse = new byte[0];
-            }
-
-            if (appResponse.length == 0) {
-                System.err.println("[NodeServer] ERROR: Response is EMPTY!");
-            }
-
-            System.out.println("[NodeServer] Writing response length: " + appResponse.length);
             out.writeInt(appResponse.length);
-
-            System.out.println("[NodeServer] Writing response bytes...");
             out.write(appResponse);
-
-            System.out.println("[NodeServer] Flushing...");
             out.flush();
 
-            System.out.println("[NodeServer] ============ SUCCESS ============");
-
         } catch (Exception e) {
-            System.err.println("[NodeServer] ============ EXCEPTION ============");
-            System.err.println("[NodeServer] Exception: " + e.getClass().getName());
-            System.err.println("[NodeServer] Message: " + e.getMessage());
-            e.printStackTrace();
+            // Silent fail under load
         } finally {
-            try {
-                if (out != null) {
-                    System.out.println("[NodeServer] Closing output stream...");
-                    out.close();
-                }
-                if (in != null) {
-                    System.out.println("[NodeServer] Closing input stream...");
-                    in.close();
-                }
-                System.out.println("[NodeServer] Closing socket...");
-                socket.close();
-                System.out.println("[NodeServer] ============ CONNECTION CLOSED ============");
-            } catch (IOException e) {
-                System.err.println("[NodeServer] Error closing: " + e.getMessage());
-            }
+            try { socket.close(); } catch (IOException ignored) {}
         }
     }
 
     public void stop() {
         running = false;
+        threadPool.shutdownNow();
         try {
             if (serverSocket != null) {
                 serverSocket.close();

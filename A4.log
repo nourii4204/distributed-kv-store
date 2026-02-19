@@ -1,0 +1,527 @@
+CPEN 431 EVALUATION test Client
+Time: Tue Feb 17 08:00:35 PST 2026
+Build Date: Tue Jan 27 14:08:27 PST 2026
+Java process ID: 65388
+
+[Info] A4 Client running in TEST mode.
+
+
+[Info] Created server list successfully.
+
+[Test isAlive]
+TEST PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 2048 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 10000 Bytes ]
+TEST_PASSED
+
+
+[ TEST Checksum verification ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+Checksum verification passed!
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 2048 Bytes ]
+TEST_PASSED
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 10000 Bytes ]
+TEST_PASSED
+
+[ TEST Basic REMOVE (PUT -> GET -> REM -> GET). Value Length = 32 Bytes. ]
+TEST_PASSED
+
+[ TEST Double remove (PUT -> REM -> REM). Value Length = 32 Bytes. ]
+TEST_PASSED
+
+[ TEST Invalid Command. ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> REM). Value length =  32 Bytes ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy Empty REMs (EMPTY -> REM -> REM) ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy Error Return Code (REM -> PUT -> REM) ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> many PUT -> REM). Value length =  32 Bytes ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy For PUTs (PUT1 -> PUT2 -> PUT1 -> GET2) ]
+TEST_PASSED
+
+[ TEST Multi Client Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+Test time limit reached: 60.0s.
+Test completed after 84194 closed loops.
+[Test] Checking if server is up ...
+Test Passed. Server is ok.
+Test Status: TEST_PASSED
+Clients: 1
+Total Requests (without replies): 168388
+Total Requests (including replies): 168516
+Successful Responses: 168356
+Timeout Responses: 32
+Total Failed Responses: 0
+% Success: 99.98099627051809
+% Timeout: 0.019003729481910824
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 24ms, [min] 0ms
+[avg] 0.14281641283945923 ms, [stdev] 0.38895666223399394ms
+Throughput: 2778.588165407082 requests per second
+Goodput: 2778.060130028712 requests per second
+Retry Rate (Successful requests): 1.0007601491792764
+
+[ TEST Multi Client Performance (2 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+Test time limit reached: 60.0s.
+Test completed after 89746 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 74142 closed loops.
+[Test] Checking if server is up ...
+Test Passed. Server is ok.
+Test Status: TEST_PASSED
+Clients: 2
+Total Requests (without replies): 327776
+Total Requests (including replies): 327998
+Successful Responses: 327721
+Timeout Responses: 55
+Total Failed Responses: 0
+% Success: 99.98322024797423
+% Timeout: 0.016779752025773698
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 53ms, [min] 0ms
+[avg] 0.17113032121835342 ms, [stdev] 0.47192404220114814ms
+Throughput: 5408.577133145224 requests per second
+Goodput: 5407.66958731416 requests per second
+Retry Rate (Successful requests): 1.0006772918090403
+
+[ TEST Multi Client Performance (8 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+Test time limit reached: 60.0s.
+Test time limit reached: 60.0s.
+Test time limit reached: 60.0s.
+Test completed after 36907 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 30263 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 36177 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 34449 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 36508 closed loops.
+Test completed after 33187 closed loops.
+Test completed after 35351 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 38634 closed loops.
+[Test] Checking if server is up ...
+Test Passed. Server is ok.
+Test Status: TEST_PASSED
+Clients: 8
+Total Requests (without replies): 562952
+Total Requests (including replies): 563321
+Successful Responses: 562890
+Timeout Responses: 62
+Total Failed Responses: 0
+% Success: 99.98898662763433
+% Timeout: 0.011013372365672383
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 66ms, [min] 0ms
+[avg] 0.6878981683810336 ms, [stdev] 1.176564780101348ms
+Throughput: 9382.064230121827 requests per second
+Goodput: 9381.030948452577 requests per second
+Retry Rate (Successful requests): 1.0006554732907957
+
+[ TEST Multi Client Performance (32 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+Test time limit reached: 60.0s.
+Test time limit reached: 60.0s.
+Test completed after 8551 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8971 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9061 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8576 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9286 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8278 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9578 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8874 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9174 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9329 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9227 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8991 closed loops.
+Test completed after 8868 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9128 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8940 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9462 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9002 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8848 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8923 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8909 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9133 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9410 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9019 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8729 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9191 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8936 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8896 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8512 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9131 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8978 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 9223 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 8923 closed loops.
+[Test] Checking if server is up ...
+Test Passed. Server is ok.
+Test Status: TEST_PASSED
+Clients: 32
+Total Requests (without replies): 576114
+Total Requests (including replies): 577969
+Successful Responses: 576046
+Timeout Responses: 68
+Total Failed Responses: 0
+% Success: 99.9881967804983
+% Timeout: 0.011803219501695845
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 218ms, [min] 0ms
+[avg] 3.1562548824225845 ms, [stdev] 4.197788958386068ms
+Throughput: 9600.459931010348 requests per second
+Goodput: 9599.326767651519 requests per second
+Retry Rate (Successful requests): 1.0032198488493598
+
+[ TEST Multi Client Performance (128 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+Test time limit reached: 60.0s.
+Test time limit reached: 60.0s.
+Test completed after 2238 closed loops.
+Test time limit reached: 60.0s.
+Test time limit reached: 60.0s.
+Test time limit reached: 60.0s.
+Test completed after 2200 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2151 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2189 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2212 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2102 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2303 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2240 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2103 closed loops.
+Test completed after 2141 closed loops.
+Test completed after 2208 closed loops.
+Test completed after 2175 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2219 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2172 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2140 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2237 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2186 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2150 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2197 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2181 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2072 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2215 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2023 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2192 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2179 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2204 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2161 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2144 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2264 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2213 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2137 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2263 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2226 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2194 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2172 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2200 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2094 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2096 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2095 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2190 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2166 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2232 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2249 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2195 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2189 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2212 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2158 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2219 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2111 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2223 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2203 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2171 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2172 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2196 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2105 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2169 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2204 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2169 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2117 closed loops.
+Test time limit reached: 60.0s.
+Test time limit reached: 60.0s.
+Test completed after 2206 closed loops.
+Test completed after 2123 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2218 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2281 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2127 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2178 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2260 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2191 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2258 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2178 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2194 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2204 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2173 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2138 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2200 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2187 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2246 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2196 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2077 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2169 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2217 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2099 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2168 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2176 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2190 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2168 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2267 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2233 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2259 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2165 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2163 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2169 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2148 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2217 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2184 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2243 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2278 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2181 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2264 closed loops.
+Test time limit reached: 60.0s.
+Test time limit reached: 60.0s.
+Test completed after 2225 closed loops.
+Test completed after 2252 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2241 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2206 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2189 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2266 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2157 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2171 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2209 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2079 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2223 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2151 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2159 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2174 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2108 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2182 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2227 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2145 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2076 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2235 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2115 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2256 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2130 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2164 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2129 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2185 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2265 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2173 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2144 closed loops.
+Test time limit reached: 60.0s.
+Test completed after 2186 closed loops.
+[Test] Checking if server is up ...
+Test Passed. Server is ok.
+Test Status: TEST_PASSED
+Clients: 128
+Total Requests (without replies): 559106
+Total Requests (including replies): 608235
+Successful Responses: 559045
+Timeout Responses: 61
+Total Failed Responses: 0
+% Success: 99.98908972538302
+% Timeout: 0.010910274616977819
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 266ms, [min] 0ms
+[avg] 13.569830693414662 ms, [stdev] 20.022743517449577ms
+Throughput: 9315.328223925359 requests per second
+Goodput: 9314.311896034655 requests per second
+Retry Rate (Successful requests): 1.0878706363372956
+
+
+[ TEST Multi Client Crash: PUT -> GET (closed loop) + REM -> WIPEOUT (closed loop) ]
+[Test isAlive]
+Test Passed. Server is ok.
+TEST_PASSED
+Pausing for 10 seconds to wait for the cache to be cleared!
+
+[ TEST Single Client Capacity (Value Size = 10000 bytes, Limit = 7340 PUTs, ~69.99969482421875 MiB) : PUT -> GET (closed loop) ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+PUTs sent = 7340(~69.99969482421875 MiB) , Limit = 7340
+FAIL_IMMEDIATELY
+Your memory usage exceeded 64Mb or is less than 8Mb. Abort
+Testing completed in 373.027s

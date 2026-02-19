@@ -16,6 +16,7 @@ public class RequestReplyHandler {
     private final RequestCache cache;
     private final KVStore store;
     private final ConsistentHashRing hashRing;
+    private  boolean running;
 
 
 
@@ -24,7 +25,8 @@ public class RequestReplyHandler {
         this.socket = socket;
         this.cache = cache;
         this.store = store;
-        this.hashRing = hashRing;  // NEW: Store hash ring
+        this.hashRing = hashRing;
+        this.running = true;// NEW: Store hash ring
 
     }
 
@@ -33,7 +35,7 @@ public class RequestReplyHandler {
      */
     public void start() {
 
-        while (true) {
+        while (running) {
             try {
                 // 1. Receive packet
                 byte[] receiveBuffer = new byte[16000];
@@ -92,10 +94,18 @@ public class RequestReplyHandler {
             // Process request
             byte[] appResponse = store.processRequest(appPayload);
 
+            // Check error code from raw bytes without parsing
+// Protobuf encodes errCode as field 1, varint
+// ERROR_INTERNAL_FAILURE (0x04) encodes as bytes [0x08, 0x04]
+            boolean isInternalFailure = appResponse.length == 2 &&
+                    appResponse[0] == 0x08 &&
+                    appResponse[1] == 0x04;
 
-            if (appResponse.length < 200) {  // GET responses are >5KB, PUT/REMOVE are ~20 bytes
+            if (!isInternalFailure && appResponse.length < 200) {
                 cache.put(messageBS, appResponse);
             }
+
+
             byte[] protocolResponse = buildProtocolResponse(messageId, appResponse);
 
             sendResponse(protocolResponse, clientAddress, clientPort);
@@ -157,4 +167,10 @@ public class RequestReplyHandler {
             e.printStackTrace();
         }
     }
+
+    public void stop(){
+        this.running = false;
+        socket.close();
+    }
+
 }

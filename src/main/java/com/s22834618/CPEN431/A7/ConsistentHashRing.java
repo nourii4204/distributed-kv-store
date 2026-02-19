@@ -58,7 +58,7 @@ public class ConsistentHashRing {
 //        System.out.println("[HashRing] Removed node " + nodeId + " from position " + position);
 //    }
 
-    public void removeNode(String node) {
+    public synchronized void removeNode(String node) {
         for (int i = 0; i < VNODES_PER_NODE; i++) {
             String vnodeName = node + "#vnode" + i;
             int vnodeHash = Hashing.murmur3_32_fixed()
@@ -66,8 +66,7 @@ public class ConsistentHashRing {
                     .asInt();
             ring.remove(vnodeHash);  // Remove all 150 vnodes
         }
-        System.out.println("[HashRing] Removed node " + node +
-                " (all " + VNODES_PER_NODE + " virtual nodes)");
+
     }
 
     /**
@@ -164,5 +163,9 @@ public class ConsistentHashRing {
                 " -> Node " + responsibleNode + " (pos=" + entry.getKey() + ")");
 
         return responsibleNode;
+    }
+
+    public synchronized int  getPhysicalNodeCount() {
+        return (int) ring.values().stream().distinct().count();
     }
 }

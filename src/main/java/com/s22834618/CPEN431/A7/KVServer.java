@@ -2,11 +2,14 @@ package com.s22834618.CPEN431.A7;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
+import java.io.IOException;
 import java.net.DatagramSocket;
 import java.util.ArrayList;
 import java.util.List;
 
 public class KVServer {
+    private static EpidemicMembership epidemic;
+
 
     public static void main(String[] args) {
 
@@ -38,7 +41,9 @@ public class KVServer {
             System.out.println("[KVServer] Bootstrapped with " + nodes.size() + " nodes");
 
             RequestCache requestCache = new RequestCache();
+
             KVStore store = new KVStore(requestCache, pid, hashRing , myAddress);
+
 
             // Pass hashRing and myAddress to handler for routing
             RequestReplyHandler handler = new RequestReplyHandler(
@@ -48,6 +53,17 @@ public class KVServer {
             // START TCP SERVER for receiving forwarded requests from other nodes
             NodeServer nodeServer = new NodeServer(port, store);
             nodeServer.start();
+
+            try {
+                epidemic = new EpidemicMembership(myAddress, nodes, hashRing, port);
+                epidemic.start();
+                System.out.println("[KVServer] Epidemic protocol started");
+            } catch (IOException e) {
+                System.err.println("[KVServer] Failed to start epidemic: " + e.getMessage());
+                System.exit(1);
+            }
+
+            store.setShutdownTargets(handler, nodeServer, epidemic);
 
             // Start handling requests
             handler.start();
