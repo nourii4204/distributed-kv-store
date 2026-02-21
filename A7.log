@@ -1,53 +1,386 @@
 CPEN 431 EVALUATION Client
 Assignment ID: 7
 Client Version: 1
-Current Time: Wed Feb 18 11:57:43 PST 2026
-Build Time: Sun Feb 15 22:28:48 PST 2026
-Process ID: 96515
-OS Version: Mac OS X 26.2 aarch64
-JVM Version: Homebrew OpenJDK 64-Bit Server VM 25.0.2
-Mode: TEST
-Secret Code: null
-Process Command: java -Xmx6g -jar a7_2026_eval_tests_v1.jar --servers-list ./nodes.txt
+Current Time: Sat Feb 21 00:48:56 UTC 2026
+Build Time: Sat Feb 21 00:45:51 UTC 2026
+Process ID: 7341
+OS Version: Linux 6.8.0-1046-aws aarch64
+JVM Version: Ubuntu OpenJDK 64-Bit Server VM 25.0.2+10-Ubuntu-122.04
+Mode: SUBMIT
+Secret Code: 7235289934
+Process Command: java -Xmx6g -jar ../upload/client.jar --servers-list ../upload/client.list --submit --secret-code=7235289934
 
 [Info] Done building nodes' list.
 [Info] Starting A7 Tests
 
+[Info] Correct submission information.
+[Info] Checking if the test client is running on AWS
+[Info] Detected instance type: c8g.xlarge
+
 
 [Info] The deployment has 20 server nodes.
 
-Sending GETPID to all servers... 
-[Info] Server node localhost:5000 has process ID 96449.
-[Info] Server node localhost:5001 has process ID 96451.
-[Info] Server node localhost:5002 has process ID 96453.
-[Info] Server node localhost:5003 has process ID 96455.
-[Info] Server node localhost:5004 has process ID 96457.
-[Info] Server node localhost:5005 has process ID 96459.
-[Info] Server node localhost:5006 has process ID 96461.
-[Info] Server node localhost:5007 has process ID 96463.
-[Info] Server node localhost:5008 has process ID 96467.
-[Info] Server node localhost:5009 has process ID 96469.
-[Info] Server node localhost:5010 has process ID 96471.
-[Info] Server node localhost:5011 has process ID 96473.
-[Info] Server node localhost:5012 has process ID 96475.
-[Info] Server node localhost:5013 has process ID 96477.
-[Info] Server node localhost:5014 has process ID 96479.
-[Info] Server node localhost:5015 has process ID 96482.
-[Info] Server node localhost:5016 has process ID 96486.
-[Info] Server node localhost:5017 has process ID 96488.
-[Info] Server node localhost:5018 has process ID 96490.
-[Info] Server node localhost:5019 has process ID 96492.
-[ ... Completed in 0.058 seconds ]
+[Info] Checking SSH connectivity to deployed servers ...
+Hosts to check: 34.213.41.10
+Checking SSH access to 34.213.41.10
+[Info] All SSH checks passed!
+
+[Info] Checking server deployment.
+Deployment information:
+c8g.xlarge 
+ Ubuntu 22.04.5 LTS 
+ qdisc netem 8001: root refcnt 2 limit 1000 delay 5ms loss 2.5% 
+ qdisc netem 8002: root refcnt 5 limit 1000 delay 5ms loss 2.5% 
+ net-tools 1.60+git20181103.0eebece-1ubuntu5.4
+
+Sending GET PID to all servers (v2) ... 
+>>> Server node  34.213.41.10:12000 GETPID from server returned PID = 14729
+>>> Server node  34.213.41.10:12001 GETPID from server returned PID = 14745
+>>> Server node  34.213.41.10:12002 GETPID from server returned PID = 14770
+>>> Server node  34.213.41.10:12003 GETPID from server returned PID = 14802
+>>> Server node  34.213.41.10:12004 GETPID from server returned PID = 14826
+>>> Server node  34.213.41.10:12005 GETPID from server returned PID = 14858
+>>> Server node  34.213.41.10:12006 GETPID from server returned PID = 14872
+>>> Server node  34.213.41.10:12007 GETPID from server returned PID = 14912
+>>> Server node  34.213.41.10:12008 GETPID from server returned PID = 14936
+>>> Server node  34.213.41.10:12009 GETPID from server returned PID = 14987
+>>> Server node  34.213.41.10:12010 GETPID from server returned PID = 15006
+>>> Server node  34.213.41.10:12011 GETPID from server returned PID = 15043
+>>> Server node  34.213.41.10:12012 GETPID from server returned PID = 15084
+>>> Server node  34.213.41.10:12013 GETPID from server returned PID = 15114
+>>> Server node  34.213.41.10:12014 GETPID from server returned PID = 15169
+>>> Server node  34.213.41.10:12015 GETPID from server returned PID = 15183
+>>> Server node  34.213.41.10:12016 GETPID from server returned PID = 15232
+>>> Server node  34.213.41.10:12017 GETPID from server returned PID = 15262
+>>> Server node  34.213.41.10:12018 GETPID from server returned PID = 15299
+>>> Server node  34.213.41.10:12019 GETPID from server returned PID = 15333
+>>> Server node 34.213.41.10:12000 has process ID 14729.
+>>> Server node 34.213.41.10:12001 has process ID 14745.
+>>> Server node 34.213.41.10:12002 has process ID 14770.
+>>> Server node 34.213.41.10:12003 has process ID 14802.
+>>> Server node 34.213.41.10:12004 has process ID 14826.
+>>> Server node 34.213.41.10:12005 has process ID 14858.
+>>> Server node 34.213.41.10:12006 has process ID 14872.
+>>> Server node 34.213.41.10:12007 has process ID 14912.
+>>> Server node 34.213.41.10:12008 has process ID 14936.
+>>> Server node 34.213.41.10:12009 has process ID 14987.
+>>> Server node 34.213.41.10:12010 has process ID 15006.
+>>> Server node 34.213.41.10:12011 has process ID 15043.
+>>> Server node 34.213.41.10:12012 has process ID 15084.
+>>> Server node 34.213.41.10:12013 has process ID 15114.
+>>> Server node 34.213.41.10:12014 has process ID 15169.
+>>> Server node 34.213.41.10:12015 has process ID 15183.
+>>> Server node 34.213.41.10:12016 has process ID 15232.
+>>> Server node 34.213.41.10:12017 has process ID 15262.
+>>> Server node 34.213.41.10:12018 has process ID 15299.
+>>> Server node 34.213.41.10:12019 has process ID 15333.
+[ ... Completed in 28.954 seconds ]
+[OK]
+Testing memory usage 
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12000 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12001 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12002 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12003 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12004 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12005 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12006 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12007 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12008 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12009 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12010 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12011 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12012 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12013 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12014 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12015 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12016 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12017 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12018 has memory limit of 64M.
+Command information:
+c8g.xlarge 
+ Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m Xmx64m
+>>> Server node 34.213.41.10:12019 has memory limit of 64M.
+[ ... Completed in 12.441 seconds ]
 [OK]
 
-[Info] Skipping tests of local deployment since not running in submit mode.
-Sending WIPE-OUT to all servers...
+[Test isAlive] for 127.0.0.1:43100
+Sending GETPID to all servers... 
+[Info] Server node 127.0.0.1:43100 has process ID 7340.
 [ ... Completed in 0.002 seconds ]
 [OK]
-Waiting for 5 seconds for the cache to be cleared!
-[Test isAlive] for localhost:5000
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.018 seconds ]
+[ ... Completed in 0.001 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 2048 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 10000 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 2048 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 10000 Bytes ]
+TEST_PASSED
+
+[ TEST Basic REMOVE (PUT -> GET -> REM -> GET). Value Length = 32 Bytes. ]
+TEST_PASSED
+
+[ TEST Double remove (PUT -> REM -> REM). Value Length = 32 Bytes. ]
+TEST_PASSED
+
+[ TEST Invalid Command. ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> REM). Value length =  32 Bytes ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy Empty REMs (EMPTY -> REM -> REM) ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy Error Return Code (REM -> PUT -> REM) ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> many PUT -> REM). Value length =  32 Bytes ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy For PUTs (PUT1 -> PUT2 -> PUT1 -> GET2) ]
+TEST_PASSED
+
+[TEST Invalid Key ]
+TEST_PASSED
+
+[TEST Invalid Value ]
+TEST_PASSED
+
+[ TEST Single Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 127.0.0.1:43100
+[ ... Completed in 0.001 seconds ]
+Local Single node: Test Status: TEST_PASSED
+Clients: 1
+Total Requests (without replies): 1312751
+Total Requests (including replies): 1312751
+Successful Responses: 1312751
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 22ms, [min] 0ms
+[avg] 0.03541646511790888 ms, [stdev] 0.21830589332089212ms
+Throughput: 21878.81868635523 requests per second
+Goodput: 21878.81868635523 requests per second
+Retry Rate (Successful requests): 1.0
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[ ... TEST Completed in 65.423 seconds ]
+
+[ TEST Single Front-End Performance (16 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Test isAlive] for 127.0.0.1:43100
+[ ... Completed in 0.001 seconds ]
+Local Single node: Test Status: TEST_PASSED
+Clients: 16
+Total Requests (without replies): 3295781
+Total Requests (including replies): 3295781
+Successful Responses: 3295781
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 47ms, [min] 0ms
+[avg] 0.27589818619623085 ms, [stdev] 0.7573337612259942ms
+Throughput: 54928.7678538691 requests per second
+Goodput: 54928.7678538691 requests per second
+Retry Rate (Successful requests): 1.0
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[ ... TEST Completed in 65.895 seconds ]
+
+[ TEST Single Front-End Performance (64 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Info] Received OVERLOAD from the server. Sleeping for [100] ms.
+[Test isAlive] for 127.0.0.1:43100
+[ ... Completed in 0.001 seconds ]
+Local Single node: Test Status: TEST_PASSED
+Clients: 64
+Total Requests (without replies): 3302395
+Total Requests (including replies): 3302395
+Successful Responses: 3302395
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 121ms, [min] 0ms
+[avg] 1.1440157824851358 ms, [stdev] 1.5048827233244908ms
+Throughput: 55037.16480842625 requests per second
+Goodput: 55037.16480842625 requests per second
+Retry Rate (Successful requests): 1.0
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.003 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[ ... TEST Completed in 65.864 seconds ]
+
+[ TEST Single Client Capacity (Value Size = 500 bytes, Limit = 146800 PUTs, ~69.99969482421875 MiB) : PUT -> GET (closed loop) ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.0 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+ERROR_OUT_OF_SPACE
+Received error code after 84867 closed loops (~40.46773910522461 MiB).
+PUTs sent = 84867(~40.46773910522461 MiB) , Limit = 146800
+[Test isAlive]
+Test Passed. Server is ok.
+TEST_PASSED
+[Info] Shutting down local server(s)!
+[Test isAlive] for 127.0.0.1:43100
+[ ... Completed in 10.014 seconds ]
+[Info] Local tests completed in 246.029 seconds
+[Info] Finished tests for the local deployment!
+[Info] Collecting disk usage statistics on the server.
+Number of block devices on server: 1
+BlockDeviceName SectorSize SectorsRead SectorsWritten
+nvme0n1 512 778579 2949514
+
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.046 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[Test isAlive] for 34.213.41.10:12000
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.046 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
@@ -68,7 +401,7 @@ Pausing for 10 seconds to wait for the cache to be cleared!
 Checksum verification passed!
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.018 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
@@ -88,42 +421,42 @@ TEST_PASSED
 [ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 1024 Bytes ]
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.004 seconds ]
+[ ... Completed in 0.009 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Basic REMOVE (PUT -> GET -> REM -> GET). Value Length = 32 Bytes. ]
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.006 seconds ]
+[ ... Completed in 0.009 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Double remove (PUT -> REM -> REM). Value Length = 32 Bytes. ]
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.006 seconds ]
+[ ... Completed in 0.009 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Invalid Command. ]
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.007 seconds ]
+[ ... Completed in 0.009 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST At-Most-Once Client Policy (PUT -> REM -> REM). Value length =  32 Bytes ]
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.005 seconds ]
+[ ... Completed in 0.047 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST At-Most-Once Client Policy Empty REMs (EMPTY -> REM -> REM) ]
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.008 seconds ]
+[ ... Completed in 0.047 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
@@ -134,28 +467,28 @@ TEST_PASSED
 [ TEST At-Most-Once Client Policy Error Return Code (REM -> PUT -> REM) ]
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.006 seconds ]
+[ ... Completed in 0.012 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST At-Most-Once Client Policy For PUTs (PUT1 -> PUT2 -> PUT1 -> GET2) ]
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.01 seconds ]
+[ ... Completed in 0.017 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [TEST Invalid Key ]
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.012 seconds ]
+[ ... Completed in 0.009 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [TEST Invalid Value ]
 TEST_PASSED
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.01 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
@@ -163,9 +496,9 @@ Waiting for 5 seconds for the cache to be cleared!
 [Test isAlive]
 Test Passed. Server is ok.
 TEST_PASSED
-[ ... TEST Completed in 87.245 seconds ]
+[ ... TEST Completed in 93.527 seconds ]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.007 seconds ]
+[ ... Completed in 0.01 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
@@ -180,481 +513,483 @@ TEST_PASSED
 
 [ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 1024 Bytes ]
 TEST_PASSED
-[ ... TEST Completed in 0.269 seconds ]
+[ ... TEST Completed in 0.788 seconds ]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.011 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Single Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[ ... Completed in 0.002 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[ ... Completed in 0.005 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.097 seconds ]
+[ ... TEST Completed in 60.011 seconds ]
 Stage 0 Single Front-End: Test Status: TEST_PASSED
 Clients: 1
-Total Requests (without replies): 165044
-Total Requests (including replies): 165152
-Successful Responses: 165017
-Timeout Responses: 27
+Total Requests (without replies): 1410
+Total Requests (including replies): 1697
+Successful Responses: 1410
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.9836407261094
-% Timeout: 0.01635927389059887
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 33ms, [min] 0ms
-[avg] 0.1780180223855724 ms, [stdev] 0.4732910853877617ms
-Throughput: 2750.6874885418574 requests per second
-Goodput: 2750.237496041733 requests per second
-Retry Rate (Successful requests): 1.000654370955624
+[max] 332ms, [min] 5ms
+[avg] 42.53900709219858 ms, [stdev] 25.987481364430597ms
+Throughput: 23.49921669277691 requests per second
+Goodput: 23.49921669277691 requests per second
+Retry Rate (Successful requests): 1.20354609929078
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.028 seconds ]
+[ ... Completed in 0.01 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.006 seconds ]
+[ ... Completed in 0.015 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Single Front-End Performance (2 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[ ... Completed in 0.002 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[ ... Completed in 0.005 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.355 seconds ]
+[ ... TEST Completed in 60.024 seconds ]
 Stage 0 Single Front-End: Test Status: TEST_PASSED
 Clients: 2
-Total Requests (without replies): 296965
-Total Requests (including replies): 297197
-Successful Responses: 296922
-Timeout Responses: 43
+Total Requests (without replies): 2872
+Total Requests (including replies): 3436
+Successful Responses: 2872
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.9855201791457
-% Timeout: 0.01447982085430943
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 566ms, [min] 0ms
-[avg] 0.2370487872235806 ms, [stdev] 2.606566602673317ms
-Throughput: 4929.94339027508 requests per second
-Goodput: 4929.229543303949 requests per second
-Retry Rate (Successful requests): 1.0007812368460929
+[max] 302ms, [min] 5ms
+[avg] 41.776114206128135 ms, [stdev] 24.89842206069079ms
+Throughput: 47.85629780214287 requests per second
+Goodput: 47.85629780214287 requests per second
+Retry Rate (Successful requests): 1.1963788300835654
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.048 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.004 seconds ]
+[ ... Completed in 0.125 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Single Front-End Performance (8 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[ ... Completed in 0.003 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[ ... Completed in 0.005 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.567 seconds ]
+[ ... TEST Completed in 60.158 seconds ]
 Stage 0 Single Front-End: Test Status: TEST_PASSED
 Clients: 8
-Total Requests (without replies): 322352
-Total Requests (including replies): 323442
-Successful Responses: 322302
-Timeout Responses: 50
+Total Requests (without replies): 6169
+Total Requests (including replies): 12164
+Successful Responses: 6169
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.98448900580732
-% Timeout: 0.015510994192683774
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 1005ms, [min] 0ms
-[avg] 1.3181084821068438 ms, [stdev] 13.862336999977117ms
-Throughput: 5330.158572680523 requests per second
-Goodput: 5329.331812093854 requests per second
-Retry Rate (Successful requests): 1.003381396734005
+[max] 475ms, [min] 5ms
+[avg] 77.89690387420976 ms, [stdev] 46.819458221529715ms
+Throughput: 102.56197110508903 requests per second
+Goodput: 102.56197110508903 requests per second
+Retry Rate (Successful requests): 1.9717944561517264
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.076 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.001 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Single Front-End Performance (32 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[ ... Completed in 0.003 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[ ... Completed in 0.005 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.133 seconds ]
+[ ... TEST Completed in 60.45 seconds ]
 Stage 0 Single Front-End: Test Status: TEST_PASSED
 Clients: 32
-Total Requests (without replies): 319196
-Total Requests (including replies): 323225
-Successful Responses: 319095
-Timeout Responses: 101
+Total Requests (without replies): 4467
+Total Requests (including replies): 18418
+Successful Responses: 4467
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.96835799947368
-% Timeout: 0.031642000526322385
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 929ms, [min] 2ms
-[avg] 5.675801877183911 ms, [stdev] 26.21915154283454ms
-Throughput: 5314.618714618715 requests per second
-Goodput: 5312.937062937063 requests per second
-Retry Rate (Successful requests): 1.0126223386257973
+[max] 952ms, [min] 35ms
+[avg] 431.0868591896127 ms, [stdev] 133.73198264827633ms
+Throughput: 73.90433962576311 requests per second
+Goodput: 73.90433962576311 requests per second
+Retry Rate (Successful requests): 4.123125139914932
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.059 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Single Front-End Performance (128 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[ ... Completed in 0.002 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[ ... Completed in 6.195 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 61.054 seconds ]
+[ ... TEST Completed in 67.202 seconds ]
 Stage 0 Single Front-End: Test Status: TEST_PASSED
 Clients: 128
-Total Requests (without replies): 314233
-Total Requests (including replies): 333060
-Successful Responses: 313685
-Timeout Responses: 546
-Total Failed Responses: 2
-% Success: 99.82560711319307
-% Timeout: 0.17375641641711723
-% Failed: 6.364703898062902E-4
+Total Requests (without replies): 7888
+Total Requests (including replies): 39141
+Successful Responses: 215
+Timeout Responses: 7635
+Total Failed Responses: 38
+% Success: 2.725659229208925
+% Timeout: 96.79259634888439
+% Failed: 0.4817444219066937
 Response Time (Successful requests):
-[max] 970ms, [min] 3ms
-[avg] 22.69485311698041 ms, [stdev] 49.966876107182976ms
-Throughput: 5156.0095167774225 requests per second
-Goodput: 5147.0178029370745 requests per second
-Retry Rate (Successful requests): 1.0599141401444152
+[max] 994ms, [min] 35ms
+[avg] 381.4651162790698 ms, [stdev] 280.23137855585003ms
+Throughput: 129.3093555843347 requests per second
+Goodput: 3.5245323847150045 requests per second
+Retry Rate (Successful requests): 4.962094320486815
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.022 seconds ]
+[ ... Completed in 0.047 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.007 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Random Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5007
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5002
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5016
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5013
-[Test isAlive] for localhost:5015
-[ ... Completed in 0.015 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12002
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12006
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12010
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12015
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12019
+[ ... Completed in 0.048 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.601 seconds ]
+[ ... TEST Completed in 60.084 seconds ]
 Stage 0 Random Front-End: Test Status: TEST_PASSED
 Clients: 1
-Total Requests (without replies): 146802
-Total Requests (including replies): 146890
-Successful Responses: 146780
-Timeout Responses: 22
+Total Requests (without replies): 1412
+Total Requests (including replies): 1700
+Successful Responses: 1412
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.98501382814948
-% Timeout: 0.014986171850519748
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 38ms, [min] 0ms
-[avg] 0.23979424989780623 ms, [stdev] 0.5936540560028474ms
-Throughput: 2425.7576258303316 requests per second
-Goodput: 2425.3940976238473 requests per second
-Retry Rate (Successful requests): 1.0005994468740207
+[max] 291ms, [min] 5ms
+[avg] 42.506373937677054 ms, [stdev] 26.445530939682627ms
+Throughput: 23.520788912579956 requests per second
+Goodput: 23.520788912579956 requests per second
+Retry Rate (Successful requests): 1.2039660056657224
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.018 seconds ]
+[ ... Completed in 0.007 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.007 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Random Front-End Performance (2 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5002
-[Test isAlive] for localhost:5007
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5013
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5015
-[Test isAlive] for localhost:5016
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5017
-[ ... Completed in 0.007 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12002
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12006
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12010
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12015
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12019
+[ ... Completed in 0.008 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.041 seconds ]
+[ ... TEST Completed in 60.066 seconds ]
 Stage 0 Random Front-End: Test Status: TEST_PASSED
 Clients: 2
-Total Requests (without replies): 225718
-Total Requests (including replies): 225892
-Successful Responses: 225675
-Timeout Responses: 43
+Total Requests (without replies): 2828
+Total Requests (including replies): 3393
+Successful Responses: 2828
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.98094968057488
-% Timeout: 0.019050319425123384
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 46ms, [min] 0ms
-[avg] 0.31617591669436135 ms, [stdev] 0.6931620944811047ms
-Throughput: 3761.9039682671955 requests per second
-Goodput: 3761.187313544774 requests per second
-Retry Rate (Successful requests): 1.000770873390691
+[max] 300ms, [min] 5ms
+[avg] 42.44837340876945 ms, [stdev] 25.418376607260544ms
+Throughput: 47.08859916412741 requests per second
+Goodput: 47.08859916412741 requests per second
+Retry Rate (Successful requests): 1.1997878359264498
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.006 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.007 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Random Front-End Performance (8 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5002
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5015
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5016
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5007
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5013
-[Test isAlive] for localhost:5018
-[ ... Completed in 0.006 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12002
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12006
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12010
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12015
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12019
+[ ... Completed in 0.008 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.065 seconds ]
+[ ... TEST Completed in 60.127 seconds ]
 Stage 0 Random Front-End: Test Status: TEST_PASSED
 Clients: 8
-Total Requests (without replies): 313815
-Total Requests (including replies): 314948
-Successful Responses: 313763
-Timeout Responses: 52
+Total Requests (without replies): 11245
+Total Requests (including replies): 13506
+Successful Responses: 11245
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.98342972770581
-% Timeout: 0.016570272294186065
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 697ms, [min] 0ms
-[avg] 1.3228169032040107 ms, [stdev] 9.109449715436334ms
-Throughput: 5230.16283061949 requests per second
-Goodput: 5229.296178397027 requests per second
-Retry Rate (Successful requests): 1.0036104074056371
+[max] 316ms, [min] 5ms
+[avg] 42.690973766118276 ms, [stdev] 27.232195155490313ms
+Throughput: 187.06125029111354 requests per second
+Goodput: 187.06125029111354 requests per second
+Retry Rate (Successful requests): 1.201067140951534
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.004 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.002 seconds ]
+[ ... Completed in 0.045 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Random Front-End Performance (32 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5002
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5007
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5013
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5015
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5016
-[ ... Completed in 0.006 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12002
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12006
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12010
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12015
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12019
+[ ... Completed in 0.007 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.545 seconds ]
+[ ... TEST Completed in 60.079 seconds ]
+[ CPU load (loadavg, last one minute) 0.03 ]
 Stage 0 Random Front-End: Test Status: TEST_PASSED
 Clients: 32
-Total Requests (without replies): 313411
-Total Requests (including replies): 318097
-Successful Responses: 313369
-Timeout Responses: 42
+Total Requests (without replies): 45217
+Total Requests (including replies): 54260
+Successful Responses: 45217
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.98659906640162
-% Timeout: 0.01340093359837402
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 914ms, [min] 0ms
-[avg] 5.96718565014408 ms, [stdev] 22.767513208276934ms
-Throughput: 5184.631927212572 requests per second
-Goodput: 5183.937138130686 requests per second
-Retry Rate (Successful requests): 1.0149516130576144
+[max] 382ms, [min] 5ms
+[avg] 42.4623482318597 ms, [stdev] 25.781822079386426ms
+Throughput: 752.8136654235482 requests per second
+Goodput: 752.8136654235482 requests per second
+Retry Rate (Successful requests): 1.1999911537696
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.014 seconds ]
+[ ... Completed in 0.012 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Random Front-End Performance (128 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5002
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5007
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5013
-[Test isAlive] for localhost:5015
-[Test isAlive] for localhost:5016
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5019
-[ ... Completed in 0.004 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12002
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12006
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12010
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12015
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12019
+[ ... Completed in 1.497 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.585 seconds ]
+[ ... TEST Completed in 62.536 seconds ]
+[ CPU load (loadavg, last one minute) 0.05 ]
 Stage 0 Random Front-End: Test Status: TEST_PASSED
 Clients: 128
-Total Requests (without replies): 292975
-Total Requests (including replies): 347238
-Successful Responses: 292518
-Timeout Responses: 452
-Total Failed Responses: 5
-% Success: 99.84401399436813
-% Timeout: 0.15427937537332537
-% Failed: 0.0017066302585544842
+Total Requests (without replies): 81860
+Total Requests (including replies): 118596
+Successful Responses: 77940
+Timeout Responses: 3898
+Total Failed Responses: 22
+% Success: 95.21133642804789
+% Timeout: 4.761788419252382
+% Failed: 0.026875152699731248
 Response Time (Successful requests):
-[max] 1005ms, [min] 0ms
-[avg] 24.837965526907745 ms, [stdev] 93.21082738995298ms
-Throughput: 4842.00175186342 requests per second
-Goodput: 4834.448906738064 requests per second
-Retry Rate (Successful requests): 1.185213755439884
+[max] 1000ms, [min] 5ms
+[avg] 48.81819348216577 ms, [stdev] 53.40782516721666ms
+Throughput: 1342.121227026052 requests per second
+Goodput: 1277.851556736019 requests per second
+Retry Rate (Successful requests): 1.4487661861715124
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.007 seconds ]
 [OK]
 
 [ TEST Concurrent Store/Load (Clients = 10, Value Size = 1000 bytes, Limit = 2000 PUTs, ~1.91 MiB) ]
 Issuing puts... 
-[DONE in 1.178s]
+[DONE in 8.903s]
 Confirming... 
-[DONE in 1.112s]
+[DONE in 8.919s]
 TEST_PASSED
 [Info] To shutdown - 3 nodes.
 
 [ TEST Crash; Key Recovery ]
-[Test isAlive] for localhost:5013
-[Test isAlive] for localhost:5015
-[Test isAlive] for localhost:5002
-[ ... Completed in 0.001 seconds ]
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5016
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5007
-[ ... Completed in 0.001 seconds ]
-Determining if storage was successful... 
-[DONE in 1.02s]
-Sending SHUTDOWN to 3 servers.
+[Test isAlive] for 34.213.41.10:12002
+[Test isAlive] for 34.213.41.10:12015
+[Test isAlive] for 34.213.41.10:12010
 [ ... Completed in 0.005 seconds ]
-[Test isAlive] for localhost:5013
-[Test isAlive] for localhost:5015
-[Test isAlive] for localhost:5002
-[ ... Completed in 10.061 seconds ]
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5016
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5007
-[ ... Completed in 0.003 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12019
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12006
+[ ... Completed in 0.006 seconds ]
+Determining if storage was successful... 
+[DONE in 8.879s]
+Sending SHUTDOWN to 3 servers.
+[ ... Completed in 0.007 seconds ]
+[Test isAlive] for 34.213.41.10:12002
+[Test isAlive] for 34.213.41.10:12015
+[Test isAlive] for 34.213.41.10:12010
+[ ... Completed in 10.011 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12019
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12006
+[ ... Completed in 0.046 seconds ]
 Attempting retrieval of keys... 
-[DONE in 0.991s]
-[Test isAlive] for localhost:5013
-[Test isAlive] for localhost:5015
-[Test isAlive] for localhost:5002
-[ ... Completed in 10.057 seconds ]
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5016
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5007
-[ ... Completed in 0.003 seconds ]
+[DONE in 12.698s]
+[Test isAlive] for 34.213.41.10:12002
+[Test isAlive] for 34.213.41.10:12015
+[Test isAlive] for 34.213.41.10:12010
+[ ... Completed in 10.011 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12019
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12006
+[ ... Completed in 0.007 seconds ]
 Of 2000 usable puts:
-Failed: 288 Timed out: 0 Invalid value: 0
-Expecting 15.0% keys to fail. Actual failed: 14.4%
+Failed: 287 Timed out: 0 Invalid value: 0
+Expecting 15.0% keys to fail. Actual failed: 14.35%
 TEST_PASSED
-[ ... TEST Completed in 22.145 seconds ]
+[ ... TEST Completed in 41.675 seconds ]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.002 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
@@ -669,394 +1004,506 @@ TEST_PASSED
 
 [ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 1024 Bytes ]
 TEST_PASSED
-[ ... TEST Completed in 0.027 seconds ]
+[ ... TEST Completed in 0.621 seconds ]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.002 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Single Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[ ... Completed in 0.002 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[ ... Completed in 0.006 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.057 seconds ]
+[ ... TEST Completed in 60.028 seconds ]
 Stage 2 Single Front-End: Test Status: TEST_PASSED
 Clients: 1
-Total Requests (without replies): 176778
-Total Requests (including replies): 176874
-Successful Responses: 176754
-Timeout Responses: 24
+Total Requests (without replies): 1450
+Total Requests (including replies): 1726
+Successful Responses: 1450
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.9864236500017
-% Timeout: 0.013576349998302956
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 40ms, [min] 0ms
-[avg] 0.18139334894825576 ms, [stdev] 0.4872415607200103ms
-Throughput: 2946.250895818403 requests per second
-Goodput: 2945.8509024849586 requests per second
-Retry Rate (Successful requests): 1.000543053999932
+[max] 252ms, [min] 5ms
+[avg] 41.37724137931035 ms, [stdev] 24.52906297274825ms
+Throughput: 24.158211292714217 requests per second
+Goodput: 24.158211292714217 requests per second
+Retry Rate (Successful requests): 1.190344827586207
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.045 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Single Front-End Performance (2 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[ ... Completed in 0.001 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[ ... Completed in 0.005 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.087 seconds ]
+[ ... TEST Completed in 60.032 seconds ]
 Stage 2 Single Front-End: Test Status: TEST_PASSED
 Clients: 2
-Total Requests (without replies): 261206
-Total Requests (including replies): 261419
-Successful Responses: 261154
-Timeout Responses: 52
+Total Requests (without replies): 2846
+Total Requests (including replies): 3418
+Successful Responses: 2846
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.980092340911
-% Timeout: 0.019907659088994892
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 47ms, [min] 0ms
-[avg] 0.2366534688344808 ms, [stdev] 0.6909474443039357ms
-Throughput: 4353.360777320378 requests per second
-Goodput: 4352.4941250979155 requests per second
-Retry Rate (Successful requests): 1.000815448343453
+[max] 316ms, [min] 5ms
+[avg] 42.16338721011947 ms, [stdev] 27.301439453936425ms
+Throughput: 47.41357767596835 requests per second
+Goodput: 47.41357767596835 requests per second
+Retry Rate (Successful requests): 1.2009838369641603
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.029 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Single Front-End Performance (8 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[ ... Completed in 0.003 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[ ... Completed in 0.005 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.705 seconds ]
+[ ... TEST Completed in 60.073 seconds ]
 Stage 2 Single Front-End: Test Status: TEST_PASSED
 Clients: 8
-Total Requests (without replies): 334954
-Total Requests (including replies): 335831
-Successful Responses: 334911
-Timeout Responses: 43
+Total Requests (without replies): 6216
+Total Requests (including replies): 12239
+Successful Responses: 6216
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.9871624163318
-% Timeout: 0.012837583668205187
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 907ms, [min] 0ms
-[avg] 1.2916924197771946 ms, [stdev] 11.01007462811005ms
-Throughput: 5528.388459761009 requests per second
-Goodput: 5527.678748266983 requests per second
-Retry Rate (Successful requests): 1.002618269971399
+[max] 540ms, [min] 5ms
+[avg] 77.259009009009 ms, [stdev] 49.0913723286805ms
+Throughput: 103.48788812120203 requests per second
+Goodput: 103.48788812120203 requests per second
+Retry Rate (Successful requests): 1.968951093951094
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.027 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.01 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Single Front-End Performance (32 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[ ... Completed in 0.002 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[ ... Completed in 0.112 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.693 seconds ]
+[ ... TEST Completed in 60.578 seconds ]
 Stage 2 Single Front-End: Test Status: TEST_PASSED
 Clients: 32
-Total Requests (without replies): 334684
-Total Requests (including replies): 338326
-Successful Responses: 334614
-Timeout Responses: 70
-Total Failed Responses: 0
-% Success: 99.97908474859868
-% Timeout: 0.020915251401321843
-% Failed: 0.0
+Total Requests (without replies): 4611
+Total Requests (including replies): 18787
+Successful Responses: 4608
+Timeout Responses: 2
+Total Failed Responses: 1
+% Success: 99.93493819128172
+% Timeout: 0.04337453914552158
+% Failed: 0.02168726957276079
 Response Time (Successful requests):
-[max] 928ms, [min] 2ms
-[avg] 5.556967132277789 ms, [stdev] 23.24522605706632ms
-Throughput: 5524.479218249645 requests per second
-Goodput: 5523.3237595325345 requests per second
-Retry Rate (Successful requests): 1.010881906514802
+[max] 996ms, [min] 5ms
+[avg] 417.474609375 ms, [stdev] 143.48701111525176ms
+Throughput: 76.26151530688189 requests per second
+Goodput: 76.21189818566727 requests per second
+Retry Rate (Successful requests): 4.07438733463457
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.017 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Single Front-End Performance (128 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5000
-[ ... Completed in 0.001 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[ ... Completed in 8.35 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.347 seconds ]
+[ ... TEST Completed in 69.318 seconds ]
 Stage 2 Single Front-End: Test Status: TEST_PASSED
 Clients: 128
-Total Requests (without replies): 328521
-Total Requests (including replies): 345616
-Successful Responses: 328478
-Timeout Responses: 43
-Total Failed Responses: 0
-% Success: 99.98691103460662
-% Timeout: 0.01308896539338429
-% Failed: 0.0
+Total Requests (without replies): 7929
+Total Requests (including replies): 39223
+Successful Responses: 275
+Timeout Responses: 7630
+Total Failed Responses: 24
+% Success: 3.4682809938201538
+% Timeout: 96.229032664901
+% Failed: 0.3026863412788498
 Response Time (Successful requests):
-[max] 969ms, [min] 3ms
-[avg] 23.311235455646955 ms, [stdev] 47.532670586543546ms
-Throughput: 5453.173760042494 requests per second
-Goodput: 5452.4599960162 requests per second
-Retry Rate (Successful requests): 1.0520362473023033
+[max] 1000ms, [min] 5ms
+[avg] 342.83272727272725 ms, [stdev] 244.8964776126994ms
+Throughput: 130.05609684086212 requests per second
+Goodput: 4.5107108880359545 requests per second
+Retry Rate (Successful requests): 4.9467776516584685
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.01 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.002 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Random Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5016
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5007
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5003
-[ ... Completed in 0.004 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12019
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12006
+[ ... Completed in 0.007 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.037 seconds ]
+[ ... TEST Completed in 60.009 seconds ]
 Stage 2 Random Front-End: Test Status: TEST_PASSED
 Clients: 1
-Total Requests (without replies): 146313
-Total Requests (including replies): 146402
-Successful Responses: 146291
-Timeout Responses: 22
+Total Requests (without replies): 1428
+Total Requests (including replies): 1705
+Successful Responses: 1428
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.9849637421145
-% Timeout: 0.01503625788549206
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 46ms, [min] 0ms
-[avg] 0.2373898599367015 ms, [stdev] 0.5837922098249884ms
-Throughput: 2438.5093581773635 requests per second
-Goodput: 2438.1426976217062 requests per second
-Retry Rate (Successful requests): 1.0006082849780948
+[max] 316ms, [min] 5ms
+[avg] 42.00560224089636 ms, [stdev] 23.98955122662074ms
+Throughput: 23.79920669311023 requests per second
+Goodput: 23.79920669311023 requests per second
+Retry Rate (Successful requests): 1.1939775910364145
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.002 seconds ]
+[ ... Completed in 0.046 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Random Front-End Performance (2 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5007
-[Test isAlive] for localhost:5016
-[ ... Completed in 0.004 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12019
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12006
+[ ... Completed in 0.006 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.042 seconds ]
+[ ... TEST Completed in 60.023 seconds ]
 Stage 2 Random Front-End: Test Status: TEST_PASSED
 Clients: 2
-Total Requests (without replies): 250846
-Total Requests (including replies): 251020
-Successful Responses: 250804
-Timeout Responses: 42
+Total Requests (without replies): 2818
+Total Requests (including replies): 3404
+Successful Responses: 2818
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.98325665946437
-% Timeout: 0.016743340535627437
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 45ms, [min] 0ms
-[avg] 0.28680563308400187 ms, [stdev] 0.6752153461721329ms
-Throughput: 4180.696988383527 requests per second
-Goodput: 4179.997000049999 requests per second
-Retry Rate (Successful requests): 1.000693652679333
+[max] 540ms, [min] 5ms
+[avg] 42.58232789212207 ms, [stdev] 28.68616683123611ms
+Throughput: 46.954927934683 requests per second
+Goodput: 46.954927934683 requests per second
+Retry Rate (Successful requests): 1.2079488999290278
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.004 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Random Front-End Performance (8 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5007
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5016
-[ ... Completed in 0.004 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12019
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12006
+[ ... Completed in 0.006 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.109 seconds ]
+[ ... TEST Completed in 60.049 seconds ]
 Stage 2 Random Front-End: Test Status: TEST_PASSED
 Clients: 8
-Total Requests (without replies): 327476
-Total Requests (including replies): 328877
-Successful Responses: 327430
-Timeout Responses: 46
+Total Requests (without replies): 11424
+Total Requests (including replies): 13703
+Successful Responses: 11424
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.9859531690872
-% Timeout: 0.014046830912799716
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 800ms, [min] 0ms
-[avg] 1.2874385364810799 ms, [stdev] 10.94180135689343ms
-Throughput: 5456.1146284571805 requests per second
-Goodput: 5455.348217260913 requests per second
-Retry Rate (Successful requests): 1.0042781761106157
+[max] 332ms, [min] 5ms
+[avg] 42.0140056022409 ms, [stdev] 25.87496153379354ms
+Throughput: 190.27632039174537 requests per second
+Goodput: 190.27632039174537 requests per second
+Retry Rate (Successful requests): 1.1994922969187676
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.008 seconds ]
+[ ... Completed in 0.045 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Random Front-End Performance (32 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5005
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5007
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5016
-[ ... Completed in 0.005 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12019
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12006
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12007
+[ ... Completed in 0.007 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 60.336 seconds ]
+[ ... TEST Completed in 60.128 seconds ]
+[ CPU load (loadavg, last one minute) 0.13 ]
 Stage 2 Random Front-End: Test Status: TEST_PASSED
 Clients: 32
-Total Requests (without replies): 328651
-Total Requests (including replies): 334123
-Successful Responses: 328595
-Timeout Responses: 56
+Total Requests (without replies): 45688
+Total Requests (including replies): 54706
+Successful Responses: 45688
+Timeout Responses: 0
 Total Failed Responses: 0
-% Success: 99.98296064822563
-% Timeout: 0.017039351774374642
+% Success: 100.0
+% Timeout: 0.0
 % Failed: 0.0
 Response Time (Successful requests):
-[max] 943ms, [min] 0ms
-[avg] 5.6321276951870844 ms, [stdev] 24.893279249795473ms
-Throughput: 5457.143331562168 requests per second
-Goodput: 5456.213469713071 requests per second
-Retry Rate (Successful requests): 1.0166498808766746
+[max] 556ms, [min] 5ms
+[avg] 42.031452460164594 ms, [stdev] 25.895395813033588ms
+Throughput: 760.0479105669417 requests per second
+Goodput: 760.0479105669417 requests per second
+Retry Rate (Successful requests): 1.1973822447907547
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.003 seconds ]
+[ ... Completed in 0.007 seconds ]
 [OK]
 Sending WIPE-OUT to all servers...
-[ ... Completed in 0.002 seconds ]
+[ ... Completed in 0.006 seconds ]
 [OK]
 Waiting for 5 seconds for the cache to be cleared!
 
 [ TEST Random Front-End Performance (128 clients, 60.0 seconds): PUT -> GET (closed loop) ]
-[Test isAlive] for localhost:5009
-[Test isAlive] for localhost:5000
-[Test isAlive] for localhost:5004
-[Test isAlive] for localhost:5012
-[Test isAlive] for localhost:5017
-[Test isAlive] for localhost:5016
-[Test isAlive] for localhost:5006
-[Test isAlive] for localhost:5019
-[Test isAlive] for localhost:5011
-[Test isAlive] for localhost:5001
-[Test isAlive] for localhost:5007
-[Test isAlive] for localhost:5014
-[Test isAlive] for localhost:5010
-[Test isAlive] for localhost:5008
-[Test isAlive] for localhost:5018
-[Test isAlive] for localhost:5003
-[Test isAlive] for localhost:5005
-[ ... Completed in 0.006 seconds ]
+[Test isAlive] for 34.213.41.10:12000
+[Test isAlive] for 34.213.41.10:12005
+[Test isAlive] for 34.213.41.10:12019
+[Test isAlive] for 34.213.41.10:12001
+[Test isAlive] for 34.213.41.10:12016
+[Test isAlive] for 34.213.41.10:12004
+[Test isAlive] for 34.213.41.10:12014
+[Test isAlive] for 34.213.41.10:12011
+[Test isAlive] for 34.213.41.10:12009
+[Test isAlive] for 34.213.41.10:12008
+[Test isAlive] for 34.213.41.10:12013
+[Test isAlive] for 34.213.41.10:12007
+[Test isAlive] for 34.213.41.10:12012
+[Test isAlive] for 34.213.41.10:12003
+[Test isAlive] for 34.213.41.10:12018
+[Test isAlive] for 34.213.41.10:12017
+[Test isAlive] for 34.213.41.10:12006
+[ ... Completed in 0.894 seconds ]
 TEST_PASSED
-[ ... TEST Completed in 107.348 seconds ]
+[ ... TEST Completed in 61.899 seconds ]
+[ CPU load (loadavg, last one minute) 0.04 ]
 Stage 2 Random Front-End: Test Status: TEST_PASSED
 Clients: 128
-Total Requests (without replies): 156337
-Total Requests (including replies): 182693
-Successful Responses: 156189
-Timeout Responses: 147
-Total Failed Responses: 1
-% Success: 99.90533271074666
-% Timeout: 0.09402764540703736
-% Failed: 6.396438463063766E-4
+Total Requests (without replies): 74401
+Total Requests (including replies): 112456
+Successful Responses: 70248
+Timeout Responses: 4141
+Total Failed Responses: 12
+% Success: 94.41808577841695
+% Timeout: 5.565785406110133
+% Failed: 0.01612881547291031
 Response Time (Successful requests):
-[max] 78419ms, [min] 0ms
-[avg] 43.904897271894946 ms, [stdev] 1283.7282701480474ms
-Throughput: 1458.2179067446436 requests per second
-Goodput: 1456.8374513809217 requests per second
-Retry Rate (Successful requests): 1.1685845321325086
-Sending WIPE-OUT to all servers...
-[ ... Completed in 0.038 seconds ]
-[OK]
-
-[Test isAlive] for localhost:5013
-[Test isAlive] for localhost:5015
-[Test isAlive] for localhost:5002
-[ ... Completed in 10.05 seconds ]
-
+[max] 997ms, [min] 5ms
+[avg] 50.831496982120484 ms, [stdev] 58.1547522413879ms
+Throughput: 1219.8885063125103 requests per second
+Goodput: 1151.7953762911952 requests per second
+Retry Rate (Successful requests): 1.5114850606846681
 Sending WIPE-OUT to all servers...
 [ ... Completed in 0.007 seconds ]
 [OK]
 
+[Test isAlive] for 34.213.41.10:12010
+[Test isAlive] for 34.213.41.10:12002
+[Test isAlive] for 34.213.41.10:12015
+[ ... Completed in 10.012 seconds ]
+
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.006 seconds ]
+[OK]
+[Info] Collecting disk usage statistics on the server.
+Number of block devices on server: 1
+BlockDeviceName SectorSize SectorsRead SectorsWritten
+nvme0n1 512 778579 3086122
+
+[Info] Collecting a list of running processing processes on the server.
+UID PID PPID C STIME TTY TIME CMD
+ root 1 0 0 00:11 ? 00:00:02 /sbin/init
+ root 212 1 0 00:11 ? 00:00:00 /lib/systemd/systemd-journald
+ root 253 1 0 00:11 ? 00:00:00 /sbin/multipathd -d -s
+ root 257 1 0 00:11 ? 00:00:00 /lib/systemd/systemd-udevd
+ systemd+ 438 1 0 00:11 ? 00:00:00 /lib/systemd/systemd-networkd
+ systemd+ 440 1 0 00:11 ? 00:00:00 /lib/systemd/systemd-resolved
+ root 491 1 0 00:11 ? 00:00:00 /usr/sbin/acpid
+ root 495 1 0 00:11 ? 00:00:00 /usr/sbin/cron -f -P
+ message+ 496 1 0 00:11 ? 00:00:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+ root 503 1 0 00:11 ? 00:00:00 /usr/sbin/irqbalance --foreground
+ root 505 1 0 00:11 ? 00:00:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+ syslog 508 1 0 00:11 ? 00:00:00 /usr/sbin/rsyslogd -n -iNONE
+ root 511 1 0 00:11 ? 00:00:00 /usr/lib/snapd/snapd
+ root 512 1 0 00:11 ? 00:00:00 /lib/systemd/systemd-logind
+ _chrony 525 1 0 00:11 ? 00:00:00 /usr/sbin/chronyd -F 1
+ _chrony 535 525 0 00:11 ? 00:00:00 /usr/sbin/chronyd -F 1
+ root 599 1 0 00:11 ttyS0 00:00:00 /sbin/agetty -o -p -- \u --keep-baud 115200,57600,38400,9600 ttyS0 vt220
+ root 607 1 0 00:11 ? 00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+ root 620 1 0 00:11 tty1 00:00:00 /sbin/agetty -o -p -- \u --noclear tty1 linux
+ root 635 1 0 00:11 ? 00:00:00 /usr/libexec/polkitd --no-debug
+ root 742 1 0 00:11 ? 00:00:00 sshd: /usr/sbin/sshd -D -o AuthorizedKeysCommand /usr/share/ec2-instance-connect/eic_run_authorized_keys %u %f -o AuthorizedKeysCommandUser ec2-instance-connect [listener] 0 of 10-100 startups
+ root 1333 1 0 00:11 ? 00:00:00 /snap/amazon-ssm-agent/12323/amazon-ssm-agent
+ root 1925 1 0 00:11 ? 00:00:00 /usr/libexec/packagekitd
+ ubuntu 3971 1 0 00:12 ? 00:00:00 /lib/systemd/systemd --user
+ ubuntu 3972 3971 0 00:12 ? 00:00:00 (sd-pam)
+ ubuntu 14729 1 1 00:46 ? 00:00:30 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 0
+ ubuntu 14745 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 1
+ ubuntu 14802 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 3
+ ubuntu 14826 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 4
+ ubuntu 14858 1 0 00:46 ? 00:00:14 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 5
+ ubuntu 14872 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 6
+ ubuntu 14912 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 7
+ ubuntu 14936 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 8
+ ubuntu 14987 1 0 00:46 ? 00:00:16 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 9
+ ubuntu 15043 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 11
+ ubuntu 15084 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 12
+ ubuntu 15114 1 0 00:46 ? 00:00:16 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 13
+ ubuntu 15169 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 14
+ ubuntu 15232 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 16
+ ubuntu 15262 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 17
+ ubuntu 15299 1 0 00:46 ? 00:00:15 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 18
+ ubuntu 15333 1 0 00:46 ? 00:00:17 java -Xmx64m -jar upload/server.jar --servers-list upload/server.list --index 19
+ root 18210 742 0 01:18 ? 00:00:00 sshd: ubuntu [priv]
+ ubuntu 18256 18210 0 01:18 ? 00:00:00 sshd: ubuntu@notty
+ ubuntu 18257 18256 0 01:18 ? 00:00:00 bash -s eval ps --ppid 2 -p 2 -N -f | sed 's/$/@@/g'
+ ubuntu 18259 18257 0 01:18 ? 00:00:00 bash -s eval ps --ppid 2 -p 2 -N -f | sed 's/$/@@/g'
+ ubuntu 18260 18259 0 01:18 ? 00:00:00 ps --ppid 2 -p 2 -N -f
+ ubuntu 18261 18259 0 01:18 ? 00:00:00 sed s/$/@@/g
+
+
 Results Summary:
-Client Local Hostname : Nours-MacBook-Pro.local
-Client Local IP : Nours-MacBook-Pro.local/127.0.0.1
+Client AWS Instance Type : c8g.xlarge
+Client Local Hostname : ip-172-31-4-103
+Client Local IP : ip-172-31-4-103/172.31.4.103
 Concurrent Store/Load (MiB) : 1.91
 Concurrent Store/Load Test : 2.0
+Local At-Most-Once Policy : 2.0
+Local At-Most-Once Policy Empty REMs : 2.0
+Local At-Most-Once Policy Error Return Code : 2.0
+Local At-Most-Once Policy Full Test : 2.0
+Local Basic PUT GET  : 2.0
+Local Client Capacity Test : 2.0
+Local Double PUT with version : 2.0
+Local Double Remove : 2.0
+Local Invalid Command : 2.0
+Local Invalid Key Test : 2.0
+Local Invalid Value Test : 2.0
+Local Remove Operation : 2.0
+Local Shutdown Test : 2.0
+Local Single node: 1 Client(s) % Failed : 0.0
+Local Single node: 1 Client(s) % Success : 100.0
+Local Single node: 1 Client(s) % Timeout : 0.0
+Local Single node: 1 Client(s) Average Response Time (ms) : 1.0
+Local Single node: 1 Client(s) Goodput (Requests per Second) : 21879.0
+Local Single node: 1 Client(s) Maximum Response Time (ms) : 22.0
+Local Single node: 1 Client(s) STDEV Response Time (ms) : 1.0
+Local Single node: 1 Client(s) Successful Responses : 1312751
+Local Single node: 1 Client(s) Throughput (Requests per Second) : 21879.0
+Local Single node: 1 Client(s) Timeout Responses : 0
+Local Single node: 1 Client(s) Total Failed Responses : 0
+Local Single node: 1 Client(s) Total Requests (including retries) : 1312751
+Local Single node: 1 Client(s) Total Requests (without retries) : 1312751
+Local Single node: 16 Client(s) % Failed : 0.0
+Local Single node: 16 Client(s) % Success : 100.0
+Local Single node: 16 Client(s) % Timeout : 0.0
+Local Single node: 16 Client(s) Average Response Time (ms) : 1.0
+Local Single node: 16 Client(s) Goodput (Requests per Second) : 54929.0
+Local Single node: 16 Client(s) Maximum Response Time (ms) : 47.0
+Local Single node: 16 Client(s) STDEV Response Time (ms) : 1.0
+Local Single node: 16 Client(s) Successful Responses : 3295781
+Local Single node: 16 Client(s) Throughput (Requests per Second) : 54929.0
+Local Single node: 16 Client(s) Timeout Responses : 0
+Local Single node: 16 Client(s) Total Failed Responses : 0
+Local Single node: 16 Client(s) Total Requests (including retries) : 3295781
+Local Single node: 16 Client(s) Total Requests (without retries) : 3295781
+Local Single node: 64 Client(s) % Failed : 0.0
+Local Single node: 64 Client(s) % Success : 100.0
+Local Single node: 64 Client(s) % Timeout : 0.0
+Local Single node: 64 Client(s) Average Response Time (ms) : 2.0
+Local Single node: 64 Client(s) Goodput (Requests per Second) : 55038.0
+Local Single node: 64 Client(s) Maximum Response Time (ms) : 121.0
+Local Single node: 64 Client(s) STDEV Response Time (ms) : 2.0
+Local Single node: 64 Client(s) Successful Responses : 3302395
+Local Single node: 64 Client(s) Throughput (Requests per Second) : 55038.0
+Local Single node: 64 Client(s) Timeout Responses : 0
+Local Single node: 64 Client(s) Total Failed Responses : 0
+Local Single node: 64 Client(s) Total Requests (including retries) : 3302395
+Local Single node: 64 Client(s) Total Requests (without retries) : 3302395
 Server Count : 20
-Server List : localhost_5000_localhost_5001_localhost_5002_localhost_5003_localhost_5004_localhost_5005_localhost_5006_localhost_5007_localhost_5008_localhost_5009_localhost_5010_localhost_5011_localhost_5012_localhost_5013_localhost_5014_localhost_5015_localhost_5016_localhost_5017_localhost_5018_localhost_5019_
+Server List : 34.213.41.10_12000_34.213.41.10_12001_34.213.41.10_12002_34.213.41.10_12003_34.213.41.10_12004_34.213.41.10_12005_34.213.41.10_12006_34.213.41.10_12007_34.213.41.10_12008_34.213.41.10_12009_34.213.41.10_12010_34.213.41.10_12011_34.213.41.10_12012_34.213.41.10_12013_34.213.41.10_12014_34.213.41.10_12015_34.213.41.10_12016_34.213.41.10_12017_34.213.41.10_12018_34.213.41.10_12019_
+Single Client Capacity (MiB) for value size of 500 : 41.0
 Single Front Node (At-Most-Once) Policy : 2.0
 Single Front Node At-Most-Once Policy Empty REMs : 2.0
 Single Front Node At-Most-Once Policy Error Return Code : 2.0
@@ -1071,276 +1518,278 @@ Single Front Node Multi-Client Crash : 2.0
 Single Front Node Remove Operation : 2.0
 Stage 0 Random Front-End Basic : 2.0
 Stage 0 Random Front-End: 1 Client(s) % Failed : 0.0
-Stage 0 Random Front-End: 1 Client(s) % Success : 99.98501382814948
-Stage 0 Random Front-End: 1 Client(s) % Timeout : 0.014986171850519748
-Stage 0 Random Front-End: 1 Client(s) Average Response Time (ms) : 1.0
-Stage 0 Random Front-End: 1 Client(s) Goodput (Requests per Second) : 2426.0
-Stage 0 Random Front-End: 1 Client(s) Maximum Response Time (ms) : 38.0
-Stage 0 Random Front-End: 1 Client(s) STDEV Response Time (ms) : 1.0
-Stage 0 Random Front-End: 1 Client(s) Successful Responses : 146780
-Stage 0 Random Front-End: 1 Client(s) Throughput (Requests per Second) : 2426.0
-Stage 0 Random Front-End: 1 Client(s) Timeout Responses : 22
+Stage 0 Random Front-End: 1 Client(s) % Success : 100.0
+Stage 0 Random Front-End: 1 Client(s) % Timeout : 0.0
+Stage 0 Random Front-End: 1 Client(s) Average Response Time (ms) : 43.0
+Stage 0 Random Front-End: 1 Client(s) Goodput (Requests per Second) : 24.0
+Stage 0 Random Front-End: 1 Client(s) Maximum Response Time (ms) : 291.0
+Stage 0 Random Front-End: 1 Client(s) STDEV Response Time (ms) : 27.0
+Stage 0 Random Front-End: 1 Client(s) Successful Responses : 1412
+Stage 0 Random Front-End: 1 Client(s) Throughput (Requests per Second) : 24.0
+Stage 0 Random Front-End: 1 Client(s) Timeout Responses : 0
 Stage 0 Random Front-End: 1 Client(s) Total Failed Responses : 0
-Stage 0 Random Front-End: 1 Client(s) Total Requests (including replies) : 146890
-Stage 0 Random Front-End: 1 Client(s) Total Requests (without replies) : 146802
-Stage 0 Random Front-End: 128 Client(s) % Failed : 0.0017066302585544842
-Stage 0 Random Front-End: 128 Client(s) % Success : 99.84401399436813
-Stage 0 Random Front-End: 128 Client(s) % Timeout : 0.15427937537332537
-Stage 0 Random Front-End: 128 Client(s) Average Response Time (ms) : 25.0
-Stage 0 Random Front-End: 128 Client(s) CPU load (loadavg - last one minute) : Not a Linux System.
-Stage 0 Random Front-End: 128 Client(s) Goodput (Requests per Second) : 4835.0
-Stage 0 Random Front-End: 128 Client(s) Maximum Response Time (ms) : 1005.0
-Stage 0 Random Front-End: 128 Client(s) STDEV Response Time (ms) : 94.0
-Stage 0 Random Front-End: 128 Client(s) Successful Responses : 292518
-Stage 0 Random Front-End: 128 Client(s) Throughput (Requests per Second) : 4843.0
-Stage 0 Random Front-End: 128 Client(s) Timeout Responses : 452
-Stage 0 Random Front-End: 128 Client(s) Total Failed Responses : 5
-Stage 0 Random Front-End: 128 Client(s) Total Requests (including replies) : 347238
-Stage 0 Random Front-End: 128 Client(s) Total Requests (without replies) : 292975
+Stage 0 Random Front-End: 1 Client(s) Total Requests (including replies) : 1700
+Stage 0 Random Front-End: 1 Client(s) Total Requests (without replies) : 1412
+Stage 0 Random Front-End: 128 Client(s) % Failed : 0.026875152699731248
+Stage 0 Random Front-End: 128 Client(s) % Success : 95.21133642804789
+Stage 0 Random Front-End: 128 Client(s) % Timeout : 4.761788419252382
+Stage 0 Random Front-End: 128 Client(s) Average Response Time (ms) : 49.0
+Stage 0 Random Front-End: 128 Client(s) CPU load (loadavg - last one minute) : 0.05
+Stage 0 Random Front-End: 128 Client(s) Goodput (Requests per Second) : 1278.0
+Stage 0 Random Front-End: 128 Client(s) Maximum Response Time (ms) : 1000.0
+Stage 0 Random Front-End: 128 Client(s) STDEV Response Time (ms) : 54.0
+Stage 0 Random Front-End: 128 Client(s) Successful Responses : 77940
+Stage 0 Random Front-End: 128 Client(s) Throughput (Requests per Second) : 1343.0
+Stage 0 Random Front-End: 128 Client(s) Timeout Responses : 3898
+Stage 0 Random Front-End: 128 Client(s) Total Failed Responses : 22
+Stage 0 Random Front-End: 128 Client(s) Total Requests (including replies) : 118596
+Stage 0 Random Front-End: 128 Client(s) Total Requests (without replies) : 81860
 Stage 0 Random Front-End: 2 Client(s) % Failed : 0.0
-Stage 0 Random Front-End: 2 Client(s) % Success : 99.98094968057488
-Stage 0 Random Front-End: 2 Client(s) % Timeout : 0.019050319425123384
-Stage 0 Random Front-End: 2 Client(s) Average Response Time (ms) : 1.0
-Stage 0 Random Front-End: 2 Client(s) Goodput (Requests per Second) : 3762.0
-Stage 0 Random Front-End: 2 Client(s) Maximum Response Time (ms) : 46.0
-Stage 0 Random Front-End: 2 Client(s) STDEV Response Time (ms) : 1.0
-Stage 0 Random Front-End: 2 Client(s) Successful Responses : 225675
-Stage 0 Random Front-End: 2 Client(s) Throughput (Requests per Second) : 3762.0
-Stage 0 Random Front-End: 2 Client(s) Timeout Responses : 43
+Stage 0 Random Front-End: 2 Client(s) % Success : 100.0
+Stage 0 Random Front-End: 2 Client(s) % Timeout : 0.0
+Stage 0 Random Front-End: 2 Client(s) Average Response Time (ms) : 43.0
+Stage 0 Random Front-End: 2 Client(s) Goodput (Requests per Second) : 48.0
+Stage 0 Random Front-End: 2 Client(s) Maximum Response Time (ms) : 300.0
+Stage 0 Random Front-End: 2 Client(s) STDEV Response Time (ms) : 26.0
+Stage 0 Random Front-End: 2 Client(s) Successful Responses : 2828
+Stage 0 Random Front-End: 2 Client(s) Throughput (Requests per Second) : 48.0
+Stage 0 Random Front-End: 2 Client(s) Timeout Responses : 0
 Stage 0 Random Front-End: 2 Client(s) Total Failed Responses : 0
-Stage 0 Random Front-End: 2 Client(s) Total Requests (including replies) : 225892
-Stage 0 Random Front-End: 2 Client(s) Total Requests (without replies) : 225718
+Stage 0 Random Front-End: 2 Client(s) Total Requests (including replies) : 3393
+Stage 0 Random Front-End: 2 Client(s) Total Requests (without replies) : 2828
 Stage 0 Random Front-End: 32 Client(s) % Failed : 0.0
-Stage 0 Random Front-End: 32 Client(s) % Success : 99.98659906640162
-Stage 0 Random Front-End: 32 Client(s) % Timeout : 0.01340093359837402
-Stage 0 Random Front-End: 32 Client(s) Average Response Time (ms) : 6.0
-Stage 0 Random Front-End: 32 Client(s) CPU load (loadavg - last one minute) : Not a Linux System.
-Stage 0 Random Front-End: 32 Client(s) Goodput (Requests per Second) : 5184.0
-Stage 0 Random Front-End: 32 Client(s) Maximum Response Time (ms) : 914.0
-Stage 0 Random Front-End: 32 Client(s) STDEV Response Time (ms) : 23.0
-Stage 0 Random Front-End: 32 Client(s) Successful Responses : 313369
-Stage 0 Random Front-End: 32 Client(s) Throughput (Requests per Second) : 5185.0
-Stage 0 Random Front-End: 32 Client(s) Timeout Responses : 42
+Stage 0 Random Front-End: 32 Client(s) % Success : 100.0
+Stage 0 Random Front-End: 32 Client(s) % Timeout : 0.0
+Stage 0 Random Front-End: 32 Client(s) Average Response Time (ms) : 43.0
+Stage 0 Random Front-End: 32 Client(s) CPU load (loadavg - last one minute) : 0.03
+Stage 0 Random Front-End: 32 Client(s) Goodput (Requests per Second) : 753.0
+Stage 0 Random Front-End: 32 Client(s) Maximum Response Time (ms) : 382.0
+Stage 0 Random Front-End: 32 Client(s) STDEV Response Time (ms) : 26.0
+Stage 0 Random Front-End: 32 Client(s) Successful Responses : 45217
+Stage 0 Random Front-End: 32 Client(s) Throughput (Requests per Second) : 753.0
+Stage 0 Random Front-End: 32 Client(s) Timeout Responses : 0
 Stage 0 Random Front-End: 32 Client(s) Total Failed Responses : 0
-Stage 0 Random Front-End: 32 Client(s) Total Requests (including replies) : 318097
-Stage 0 Random Front-End: 32 Client(s) Total Requests (without replies) : 313411
+Stage 0 Random Front-End: 32 Client(s) Total Requests (including replies) : 54260
+Stage 0 Random Front-End: 32 Client(s) Total Requests (without replies) : 45217
 Stage 0 Random Front-End: 8 Client(s) % Failed : 0.0
-Stage 0 Random Front-End: 8 Client(s) % Success : 99.98342972770581
-Stage 0 Random Front-End: 8 Client(s) % Timeout : 0.016570272294186065
-Stage 0 Random Front-End: 8 Client(s) Average Response Time (ms) : 2.0
-Stage 0 Random Front-End: 8 Client(s) Goodput (Requests per Second) : 5230.0
-Stage 0 Random Front-End: 8 Client(s) Maximum Response Time (ms) : 697.0
-Stage 0 Random Front-End: 8 Client(s) STDEV Response Time (ms) : 10.0
-Stage 0 Random Front-End: 8 Client(s) Successful Responses : 313763
-Stage 0 Random Front-End: 8 Client(s) Throughput (Requests per Second) : 5231.0
-Stage 0 Random Front-End: 8 Client(s) Timeout Responses : 52
+Stage 0 Random Front-End: 8 Client(s) % Success : 100.0
+Stage 0 Random Front-End: 8 Client(s) % Timeout : 0.0
+Stage 0 Random Front-End: 8 Client(s) Average Response Time (ms) : 43.0
+Stage 0 Random Front-End: 8 Client(s) Goodput (Requests per Second) : 188.0
+Stage 0 Random Front-End: 8 Client(s) Maximum Response Time (ms) : 316.0
+Stage 0 Random Front-End: 8 Client(s) STDEV Response Time (ms) : 28.0
+Stage 0 Random Front-End: 8 Client(s) Successful Responses : 11245
+Stage 0 Random Front-End: 8 Client(s) Throughput (Requests per Second) : 188.0
+Stage 0 Random Front-End: 8 Client(s) Timeout Responses : 0
 Stage 0 Random Front-End: 8 Client(s) Total Failed Responses : 0
-Stage 0 Random Front-End: 8 Client(s) Total Requests (including replies) : 314948
-Stage 0 Random Front-End: 8 Client(s) Total Requests (without replies) : 313815
+Stage 0 Random Front-End: 8 Client(s) Total Requests (including replies) : 13506
+Stage 0 Random Front-End: 8 Client(s) Total Requests (without replies) : 11245
 Stage 0 Single Front-End: 1 Client(s) % Failed : 0.0
-Stage 0 Single Front-End: 1 Client(s) % Success : 99.9836407261094
-Stage 0 Single Front-End: 1 Client(s) % Timeout : 0.01635927389059887
-Stage 0 Single Front-End: 1 Client(s) Average Response Time (ms) : 1.0
-Stage 0 Single Front-End: 1 Client(s) Goodput (Requests per Second) : 2751.0
-Stage 0 Single Front-End: 1 Client(s) Maximum Response Time (ms) : 33.0
-Stage 0 Single Front-End: 1 Client(s) STDEV Response Time (ms) : 1.0
-Stage 0 Single Front-End: 1 Client(s) Successful Responses : 165017
-Stage 0 Single Front-End: 1 Client(s) Throughput (Requests per Second) : 2751.0
-Stage 0 Single Front-End: 1 Client(s) Timeout Responses : 27
+Stage 0 Single Front-End: 1 Client(s) % Success : 100.0
+Stage 0 Single Front-End: 1 Client(s) % Timeout : 0.0
+Stage 0 Single Front-End: 1 Client(s) Average Response Time (ms) : 43.0
+Stage 0 Single Front-End: 1 Client(s) Goodput (Requests per Second) : 24.0
+Stage 0 Single Front-End: 1 Client(s) Maximum Response Time (ms) : 332.0
+Stage 0 Single Front-End: 1 Client(s) STDEV Response Time (ms) : 26.0
+Stage 0 Single Front-End: 1 Client(s) Successful Responses : 1410
+Stage 0 Single Front-End: 1 Client(s) Throughput (Requests per Second) : 24.0
+Stage 0 Single Front-End: 1 Client(s) Timeout Responses : 0
 Stage 0 Single Front-End: 1 Client(s) Total Failed Responses : 0
-Stage 0 Single Front-End: 1 Client(s) Total Requests (including retries) : 165152
-Stage 0 Single Front-End: 1 Client(s) Total Requests (without retries) : 165044
-Stage 0 Single Front-End: 128 Client(s) % Failed : 6.364703898062902E-4
-Stage 0 Single Front-End: 128 Client(s) % Success : 99.82560711319307
-Stage 0 Single Front-End: 128 Client(s) % Timeout : 0.17375641641711723
-Stage 0 Single Front-End: 128 Client(s) Average Response Time (ms) : 23.0
-Stage 0 Single Front-End: 128 Client(s) Goodput (Requests per Second) : 5148.0
-Stage 0 Single Front-End: 128 Client(s) Maximum Response Time (ms) : 970.0
-Stage 0 Single Front-End: 128 Client(s) STDEV Response Time (ms) : 50.0
-Stage 0 Single Front-End: 128 Client(s) Successful Responses : 313685
-Stage 0 Single Front-End: 128 Client(s) Throughput (Requests per Second) : 5157.0
-Stage 0 Single Front-End: 128 Client(s) Timeout Responses : 546
-Stage 0 Single Front-End: 128 Client(s) Total Failed Responses : 2
-Stage 0 Single Front-End: 128 Client(s) Total Requests (including retries) : 333060
-Stage 0 Single Front-End: 128 Client(s) Total Requests (without retries) : 314233
+Stage 0 Single Front-End: 1 Client(s) Total Requests (including retries) : 1697
+Stage 0 Single Front-End: 1 Client(s) Total Requests (without retries) : 1410
+Stage 0 Single Front-End: 128 Client(s) % Failed : 0.4817444219066937
+Stage 0 Single Front-End: 128 Client(s) % Success : 2.725659229208925
+Stage 0 Single Front-End: 128 Client(s) % Timeout : 96.79259634888439
+Stage 0 Single Front-End: 128 Client(s) Average Response Time (ms) : 382.0
+Stage 0 Single Front-End: 128 Client(s) Goodput (Requests per Second) : 4.0
+Stage 0 Single Front-End: 128 Client(s) Maximum Response Time (ms) : 994.0
+Stage 0 Single Front-End: 128 Client(s) STDEV Response Time (ms) : 281.0
+Stage 0 Single Front-End: 128 Client(s) Successful Responses : 215
+Stage 0 Single Front-End: 128 Client(s) Throughput (Requests per Second) : 130.0
+Stage 0 Single Front-End: 128 Client(s) Timeout Responses : 7635
+Stage 0 Single Front-End: 128 Client(s) Total Failed Responses : 38
+Stage 0 Single Front-End: 128 Client(s) Total Requests (including retries) : 39141
+Stage 0 Single Front-End: 128 Client(s) Total Requests (without retries) : 7888
 Stage 0 Single Front-End: 2 Client(s) % Failed : 0.0
-Stage 0 Single Front-End: 2 Client(s) % Success : 99.9855201791457
-Stage 0 Single Front-End: 2 Client(s) % Timeout : 0.01447982085430943
-Stage 0 Single Front-End: 2 Client(s) Average Response Time (ms) : 1.0
-Stage 0 Single Front-End: 2 Client(s) Goodput (Requests per Second) : 4930.0
-Stage 0 Single Front-End: 2 Client(s) Maximum Response Time (ms) : 566.0
-Stage 0 Single Front-End: 2 Client(s) STDEV Response Time (ms) : 3.0
-Stage 0 Single Front-End: 2 Client(s) Successful Responses : 296922
-Stage 0 Single Front-End: 2 Client(s) Throughput (Requests per Second) : 4930.0
-Stage 0 Single Front-End: 2 Client(s) Timeout Responses : 43
+Stage 0 Single Front-End: 2 Client(s) % Success : 100.0
+Stage 0 Single Front-End: 2 Client(s) % Timeout : 0.0
+Stage 0 Single Front-End: 2 Client(s) Average Response Time (ms) : 42.0
+Stage 0 Single Front-End: 2 Client(s) Goodput (Requests per Second) : 48.0
+Stage 0 Single Front-End: 2 Client(s) Maximum Response Time (ms) : 302.0
+Stage 0 Single Front-End: 2 Client(s) STDEV Response Time (ms) : 25.0
+Stage 0 Single Front-End: 2 Client(s) Successful Responses : 2872
+Stage 0 Single Front-End: 2 Client(s) Throughput (Requests per Second) : 48.0
+Stage 0 Single Front-End: 2 Client(s) Timeout Responses : 0
 Stage 0 Single Front-End: 2 Client(s) Total Failed Responses : 0
-Stage 0 Single Front-End: 2 Client(s) Total Requests (including retries) : 297197
-Stage 0 Single Front-End: 2 Client(s) Total Requests (without retries) : 296965
+Stage 0 Single Front-End: 2 Client(s) Total Requests (including retries) : 3436
+Stage 0 Single Front-End: 2 Client(s) Total Requests (without retries) : 2872
 Stage 0 Single Front-End: 32 Client(s) % Failed : 0.0
-Stage 0 Single Front-End: 32 Client(s) % Success : 99.96835799947368
-Stage 0 Single Front-End: 32 Client(s) % Timeout : 0.031642000526322385
-Stage 0 Single Front-End: 32 Client(s) Average Response Time (ms) : 6.0
-Stage 0 Single Front-End: 32 Client(s) Goodput (Requests per Second) : 5313.0
-Stage 0 Single Front-End: 32 Client(s) Maximum Response Time (ms) : 929.0
-Stage 0 Single Front-End: 32 Client(s) STDEV Response Time (ms) : 27.0
-Stage 0 Single Front-End: 32 Client(s) Successful Responses : 319095
-Stage 0 Single Front-End: 32 Client(s) Throughput (Requests per Second) : 5315.0
-Stage 0 Single Front-End: 32 Client(s) Timeout Responses : 101
+Stage 0 Single Front-End: 32 Client(s) % Success : 100.0
+Stage 0 Single Front-End: 32 Client(s) % Timeout : 0.0
+Stage 0 Single Front-End: 32 Client(s) Average Response Time (ms) : 432.0
+Stage 0 Single Front-End: 32 Client(s) Goodput (Requests per Second) : 74.0
+Stage 0 Single Front-End: 32 Client(s) Maximum Response Time (ms) : 952.0
+Stage 0 Single Front-End: 32 Client(s) STDEV Response Time (ms) : 134.0
+Stage 0 Single Front-End: 32 Client(s) Successful Responses : 4467
+Stage 0 Single Front-End: 32 Client(s) Throughput (Requests per Second) : 74.0
+Stage 0 Single Front-End: 32 Client(s) Timeout Responses : 0
 Stage 0 Single Front-End: 32 Client(s) Total Failed Responses : 0
-Stage 0 Single Front-End: 32 Client(s) Total Requests (including retries) : 323225
-Stage 0 Single Front-End: 32 Client(s) Total Requests (without retries) : 319196
+Stage 0 Single Front-End: 32 Client(s) Total Requests (including retries) : 18418
+Stage 0 Single Front-End: 32 Client(s) Total Requests (without retries) : 4467
 Stage 0 Single Front-End: 8 Client(s) % Failed : 0.0
-Stage 0 Single Front-End: 8 Client(s) % Success : 99.98448900580732
-Stage 0 Single Front-End: 8 Client(s) % Timeout : 0.015510994192683774
-Stage 0 Single Front-End: 8 Client(s) Average Response Time (ms) : 2.0
-Stage 0 Single Front-End: 8 Client(s) Goodput (Requests per Second) : 5330.0
-Stage 0 Single Front-End: 8 Client(s) Maximum Response Time (ms) : 1005.0
-Stage 0 Single Front-End: 8 Client(s) STDEV Response Time (ms) : 14.0
-Stage 0 Single Front-End: 8 Client(s) Successful Responses : 322302
-Stage 0 Single Front-End: 8 Client(s) Throughput (Requests per Second) : 5331.0
-Stage 0 Single Front-End: 8 Client(s) Timeout Responses : 50
+Stage 0 Single Front-End: 8 Client(s) % Success : 100.0
+Stage 0 Single Front-End: 8 Client(s) % Timeout : 0.0
+Stage 0 Single Front-End: 8 Client(s) Average Response Time (ms) : 78.0
+Stage 0 Single Front-End: 8 Client(s) Goodput (Requests per Second) : 103.0
+Stage 0 Single Front-End: 8 Client(s) Maximum Response Time (ms) : 475.0
+Stage 0 Single Front-End: 8 Client(s) STDEV Response Time (ms) : 47.0
+Stage 0 Single Front-End: 8 Client(s) Successful Responses : 6169
+Stage 0 Single Front-End: 8 Client(s) Throughput (Requests per Second) : 103.0
+Stage 0 Single Front-End: 8 Client(s) Timeout Responses : 0
 Stage 0 Single Front-End: 8 Client(s) Total Failed Responses : 0
-Stage 0 Single Front-End: 8 Client(s) Total Requests (including retries) : 323442
-Stage 0 Single Front-End: 8 Client(s) Total Requests (without retries) : 322352
+Stage 0 Single Front-End: 8 Client(s) Total Requests (including retries) : 12164
+Stage 0 Single Front-End: 8 Client(s) Total Requests (without retries) : 6169
 Stage 2 Distributed Shutdown Honoured : 2.0
 Stage 2 Random Front-End Basic : 2.0
 Stage 2 Random Front-End: 1 Client(s) % Failed : 0.0
-Stage 2 Random Front-End: 1 Client(s) % Success : 99.9849637421145
-Stage 2 Random Front-End: 1 Client(s) % Timeout : 0.01503625788549206
-Stage 2 Random Front-End: 1 Client(s) Average Response Time (ms) : 1.0
-Stage 2 Random Front-End: 1 Client(s) Goodput (Requests per Second) : 2439.0
-Stage 2 Random Front-End: 1 Client(s) Maximum Response Time (ms) : 46.0
-Stage 2 Random Front-End: 1 Client(s) STDEV Response Time (ms) : 1.0
-Stage 2 Random Front-End: 1 Client(s) Successful Responses : 146291
-Stage 2 Random Front-End: 1 Client(s) Throughput (Requests per Second) : 2439.0
-Stage 2 Random Front-End: 1 Client(s) Timeout Responses : 22
+Stage 2 Random Front-End: 1 Client(s) % Success : 100.0
+Stage 2 Random Front-End: 1 Client(s) % Timeout : 0.0
+Stage 2 Random Front-End: 1 Client(s) Average Response Time (ms) : 43.0
+Stage 2 Random Front-End: 1 Client(s) Goodput (Requests per Second) : 24.0
+Stage 2 Random Front-End: 1 Client(s) Maximum Response Time (ms) : 316.0
+Stage 2 Random Front-End: 1 Client(s) STDEV Response Time (ms) : 24.0
+Stage 2 Random Front-End: 1 Client(s) Successful Responses : 1428
+Stage 2 Random Front-End: 1 Client(s) Throughput (Requests per Second) : 24.0
+Stage 2 Random Front-End: 1 Client(s) Timeout Responses : 0
 Stage 2 Random Front-End: 1 Client(s) Total Failed Responses : 0
-Stage 2 Random Front-End: 1 Client(s) Total Requests (including replies) : 146402
-Stage 2 Random Front-End: 1 Client(s) Total Requests (without replies) : 146313
-Stage 2 Random Front-End: 128 Client(s) % Failed : 6.396438463063766E-4
-Stage 2 Random Front-End: 128 Client(s) % Success : 99.90533271074666
-Stage 2 Random Front-End: 128 Client(s) % Timeout : 0.09402764540703736
-Stage 2 Random Front-End: 128 Client(s) Average Response Time (ms) : 44.0
-Stage 2 Random Front-End: 128 Client(s) CPU load (loadavg - last one minute) : Not a Linux System.
-Stage 2 Random Front-End: 128 Client(s) Goodput (Requests per Second) : 1457.0
-Stage 2 Random Front-End: 128 Client(s) Maximum Response Time (ms) : 78419.0
-Stage 2 Random Front-End: 128 Client(s) STDEV Response Time (ms) : 1284.0
-Stage 2 Random Front-End: 128 Client(s) Successful Responses : 156189
-Stage 2 Random Front-End: 128 Client(s) Throughput (Requests per Second) : 1459.0
-Stage 2 Random Front-End: 128 Client(s) Timeout Responses : 147
-Stage 2 Random Front-End: 128 Client(s) Total Failed Responses : 1
-Stage 2 Random Front-End: 128 Client(s) Total Requests (including replies) : 182693
-Stage 2 Random Front-End: 128 Client(s) Total Requests (without replies) : 156337
+Stage 2 Random Front-End: 1 Client(s) Total Requests (including replies) : 1705
+Stage 2 Random Front-End: 1 Client(s) Total Requests (without replies) : 1428
+Stage 2 Random Front-End: 128 Client(s) % Failed : 0.01612881547291031
+Stage 2 Random Front-End: 128 Client(s) % Success : 94.41808577841695
+Stage 2 Random Front-End: 128 Client(s) % Timeout : 5.565785406110133
+Stage 2 Random Front-End: 128 Client(s) Average Response Time (ms) : 51.0
+Stage 2 Random Front-End: 128 Client(s) CPU load (loadavg - last one minute) : 0.04
+Stage 2 Random Front-End: 128 Client(s) Goodput (Requests per Second) : 1152.0
+Stage 2 Random Front-End: 128 Client(s) Maximum Response Time (ms) : 997.0
+Stage 2 Random Front-End: 128 Client(s) STDEV Response Time (ms) : 59.0
+Stage 2 Random Front-End: 128 Client(s) Successful Responses : 70248
+Stage 2 Random Front-End: 128 Client(s) Throughput (Requests per Second) : 1220.0
+Stage 2 Random Front-End: 128 Client(s) Timeout Responses : 4141
+Stage 2 Random Front-End: 128 Client(s) Total Failed Responses : 12
+Stage 2 Random Front-End: 128 Client(s) Total Requests (including replies) : 112456
+Stage 2 Random Front-End: 128 Client(s) Total Requests (without replies) : 74401
 Stage 2 Random Front-End: 2 Client(s) % Failed : 0.0
-Stage 2 Random Front-End: 2 Client(s) % Success : 99.98325665946437
-Stage 2 Random Front-End: 2 Client(s) % Timeout : 0.016743340535627437
-Stage 2 Random Front-End: 2 Client(s) Average Response Time (ms) : 1.0
-Stage 2 Random Front-End: 2 Client(s) Goodput (Requests per Second) : 4180.0
-Stage 2 Random Front-End: 2 Client(s) Maximum Response Time (ms) : 45.0
-Stage 2 Random Front-End: 2 Client(s) STDEV Response Time (ms) : 1.0
-Stage 2 Random Front-End: 2 Client(s) Successful Responses : 250804
-Stage 2 Random Front-End: 2 Client(s) Throughput (Requests per Second) : 4181.0
-Stage 2 Random Front-End: 2 Client(s) Timeout Responses : 42
+Stage 2 Random Front-End: 2 Client(s) % Success : 100.0
+Stage 2 Random Front-End: 2 Client(s) % Timeout : 0.0
+Stage 2 Random Front-End: 2 Client(s) Average Response Time (ms) : 43.0
+Stage 2 Random Front-End: 2 Client(s) Goodput (Requests per Second) : 47.0
+Stage 2 Random Front-End: 2 Client(s) Maximum Response Time (ms) : 540.0
+Stage 2 Random Front-End: 2 Client(s) STDEV Response Time (ms) : 29.0
+Stage 2 Random Front-End: 2 Client(s) Successful Responses : 2818
+Stage 2 Random Front-End: 2 Client(s) Throughput (Requests per Second) : 47.0
+Stage 2 Random Front-End: 2 Client(s) Timeout Responses : 0
 Stage 2 Random Front-End: 2 Client(s) Total Failed Responses : 0
-Stage 2 Random Front-End: 2 Client(s) Total Requests (including replies) : 251020
-Stage 2 Random Front-End: 2 Client(s) Total Requests (without replies) : 250846
+Stage 2 Random Front-End: 2 Client(s) Total Requests (including replies) : 3404
+Stage 2 Random Front-End: 2 Client(s) Total Requests (without replies) : 2818
 Stage 2 Random Front-End: 32 Client(s) % Failed : 0.0
-Stage 2 Random Front-End: 32 Client(s) % Success : 99.98296064822563
-Stage 2 Random Front-End: 32 Client(s) % Timeout : 0.017039351774374642
-Stage 2 Random Front-End: 32 Client(s) Average Response Time (ms) : 6.0
-Stage 2 Random Front-End: 32 Client(s) CPU load (loadavg - last one minute) : Not a Linux System.
-Stage 2 Random Front-End: 32 Client(s) Goodput (Requests per Second) : 5457.0
-Stage 2 Random Front-End: 32 Client(s) Maximum Response Time (ms) : 943.0
-Stage 2 Random Front-End: 32 Client(s) STDEV Response Time (ms) : 25.0
-Stage 2 Random Front-End: 32 Client(s) Successful Responses : 328595
-Stage 2 Random Front-End: 32 Client(s) Throughput (Requests per Second) : 5458.0
-Stage 2 Random Front-End: 32 Client(s) Timeout Responses : 56
+Stage 2 Random Front-End: 32 Client(s) % Success : 100.0
+Stage 2 Random Front-End: 32 Client(s) % Timeout : 0.0
+Stage 2 Random Front-End: 32 Client(s) Average Response Time (ms) : 43.0
+Stage 2 Random Front-End: 32 Client(s) CPU load (loadavg - last one minute) : 0.13
+Stage 2 Random Front-End: 32 Client(s) Goodput (Requests per Second) : 761.0
+Stage 2 Random Front-End: 32 Client(s) Maximum Response Time (ms) : 556.0
+Stage 2 Random Front-End: 32 Client(s) STDEV Response Time (ms) : 26.0
+Stage 2 Random Front-End: 32 Client(s) Successful Responses : 45688
+Stage 2 Random Front-End: 32 Client(s) Throughput (Requests per Second) : 761.0
+Stage 2 Random Front-End: 32 Client(s) Timeout Responses : 0
 Stage 2 Random Front-End: 32 Client(s) Total Failed Responses : 0
-Stage 2 Random Front-End: 32 Client(s) Total Requests (including replies) : 334123
-Stage 2 Random Front-End: 32 Client(s) Total Requests (without replies) : 328651
+Stage 2 Random Front-End: 32 Client(s) Total Requests (including replies) : 54706
+Stage 2 Random Front-End: 32 Client(s) Total Requests (without replies) : 45688
 Stage 2 Random Front-End: 8 Client(s) % Failed : 0.0
-Stage 2 Random Front-End: 8 Client(s) % Success : 99.9859531690872
-Stage 2 Random Front-End: 8 Client(s) % Timeout : 0.014046830912799716
-Stage 2 Random Front-End: 8 Client(s) Average Response Time (ms) : 2.0
-Stage 2 Random Front-End: 8 Client(s) Goodput (Requests per Second) : 5456.0
-Stage 2 Random Front-End: 8 Client(s) Maximum Response Time (ms) : 800.0
-Stage 2 Random Front-End: 8 Client(s) STDEV Response Time (ms) : 11.0
-Stage 2 Random Front-End: 8 Client(s) Successful Responses : 327430
-Stage 2 Random Front-End: 8 Client(s) Throughput (Requests per Second) : 5457.0
-Stage 2 Random Front-End: 8 Client(s) Timeout Responses : 46
+Stage 2 Random Front-End: 8 Client(s) % Success : 100.0
+Stage 2 Random Front-End: 8 Client(s) % Timeout : 0.0
+Stage 2 Random Front-End: 8 Client(s) Average Response Time (ms) : 43.0
+Stage 2 Random Front-End: 8 Client(s) Goodput (Requests per Second) : 191.0
+Stage 2 Random Front-End: 8 Client(s) Maximum Response Time (ms) : 332.0
+Stage 2 Random Front-End: 8 Client(s) STDEV Response Time (ms) : 26.0
+Stage 2 Random Front-End: 8 Client(s) Successful Responses : 11424
+Stage 2 Random Front-End: 8 Client(s) Throughput (Requests per Second) : 191.0
+Stage 2 Random Front-End: 8 Client(s) Timeout Responses : 0
 Stage 2 Random Front-End: 8 Client(s) Total Failed Responses : 0
-Stage 2 Random Front-End: 8 Client(s) Total Requests (including replies) : 328877
-Stage 2 Random Front-End: 8 Client(s) Total Requests (without replies) : 327476
+Stage 2 Random Front-End: 8 Client(s) Total Requests (including replies) : 13703
+Stage 2 Random Front-End: 8 Client(s) Total Requests (without replies) : 11424
 Stage 2 Single Front-End: 1 Client(s) % Failed : 0.0
-Stage 2 Single Front-End: 1 Client(s) % Success : 99.9864236500017
-Stage 2 Single Front-End: 1 Client(s) % Timeout : 0.013576349998302956
-Stage 2 Single Front-End: 1 Client(s) Average Response Time (ms) : 1.0
-Stage 2 Single Front-End: 1 Client(s) Goodput (Requests per Second) : 2946.0
-Stage 2 Single Front-End: 1 Client(s) Maximum Response Time (ms) : 40.0
-Stage 2 Single Front-End: 1 Client(s) STDEV Response Time (ms) : 1.0
-Stage 2 Single Front-End: 1 Client(s) Successful Responses : 176754
-Stage 2 Single Front-End: 1 Client(s) Throughput (Requests per Second) : 2947.0
-Stage 2 Single Front-End: 1 Client(s) Timeout Responses : 24
+Stage 2 Single Front-End: 1 Client(s) % Success : 100.0
+Stage 2 Single Front-End: 1 Client(s) % Timeout : 0.0
+Stage 2 Single Front-End: 1 Client(s) Average Response Time (ms) : 42.0
+Stage 2 Single Front-End: 1 Client(s) Goodput (Requests per Second) : 25.0
+Stage 2 Single Front-End: 1 Client(s) Maximum Response Time (ms) : 252.0
+Stage 2 Single Front-End: 1 Client(s) STDEV Response Time (ms) : 25.0
+Stage 2 Single Front-End: 1 Client(s) Successful Responses : 1450
+Stage 2 Single Front-End: 1 Client(s) Throughput (Requests per Second) : 25.0
+Stage 2 Single Front-End: 1 Client(s) Timeout Responses : 0
 Stage 2 Single Front-End: 1 Client(s) Total Failed Responses : 0
-Stage 2 Single Front-End: 1 Client(s) Total Requests (including retries) : 176874
-Stage 2 Single Front-End: 1 Client(s) Total Requests (without retries) : 176778
-Stage 2 Single Front-End: 128 Client(s) % Failed : 0.0
-Stage 2 Single Front-End: 128 Client(s) % Success : 99.98691103460662
-Stage 2 Single Front-End: 128 Client(s) % Timeout : 0.01308896539338429
-Stage 2 Single Front-End: 128 Client(s) Average Response Time (ms) : 24.0
-Stage 2 Single Front-End: 128 Client(s) Goodput (Requests per Second) : 5453.0
-Stage 2 Single Front-End: 128 Client(s) Maximum Response Time (ms) : 969.0
-Stage 2 Single Front-End: 128 Client(s) STDEV Response Time (ms) : 48.0
-Stage 2 Single Front-End: 128 Client(s) Successful Responses : 328478
-Stage 2 Single Front-End: 128 Client(s) Throughput (Requests per Second) : 5454.0
-Stage 2 Single Front-End: 128 Client(s) Timeout Responses : 43
-Stage 2 Single Front-End: 128 Client(s) Total Failed Responses : 0
-Stage 2 Single Front-End: 128 Client(s) Total Requests (including retries) : 345616
-Stage 2 Single Front-End: 128 Client(s) Total Requests (without retries) : 328521
+Stage 2 Single Front-End: 1 Client(s) Total Requests (including retries) : 1726
+Stage 2 Single Front-End: 1 Client(s) Total Requests (without retries) : 1450
+Stage 2 Single Front-End: 128 Client(s) % Failed : 0.3026863412788498
+Stage 2 Single Front-End: 128 Client(s) % Success : 3.4682809938201538
+Stage 2 Single Front-End: 128 Client(s) % Timeout : 96.229032664901
+Stage 2 Single Front-End: 128 Client(s) Average Response Time (ms) : 343.0
+Stage 2 Single Front-End: 128 Client(s) Goodput (Requests per Second) : 5.0
+Stage 2 Single Front-End: 128 Client(s) Maximum Response Time (ms) : 1000.0
+Stage 2 Single Front-End: 128 Client(s) STDEV Response Time (ms) : 245.0
+Stage 2 Single Front-End: 128 Client(s) Successful Responses : 275
+Stage 2 Single Front-End: 128 Client(s) Throughput (Requests per Second) : 131.0
+Stage 2 Single Front-End: 128 Client(s) Timeout Responses : 7630
+Stage 2 Single Front-End: 128 Client(s) Total Failed Responses : 24
+Stage 2 Single Front-End: 128 Client(s) Total Requests (including retries) : 39223
+Stage 2 Single Front-End: 128 Client(s) Total Requests (without retries) : 7929
 Stage 2 Single Front-End: 2 Client(s) % Failed : 0.0
-Stage 2 Single Front-End: 2 Client(s) % Success : 99.980092340911
-Stage 2 Single Front-End: 2 Client(s) % Timeout : 0.019907659088994892
-Stage 2 Single Front-End: 2 Client(s) Average Response Time (ms) : 1.0
-Stage 2 Single Front-End: 2 Client(s) Goodput (Requests per Second) : 4353.0
-Stage 2 Single Front-End: 2 Client(s) Maximum Response Time (ms) : 47.0
-Stage 2 Single Front-End: 2 Client(s) STDEV Response Time (ms) : 1.0
-Stage 2 Single Front-End: 2 Client(s) Successful Responses : 261154
-Stage 2 Single Front-End: 2 Client(s) Throughput (Requests per Second) : 4354.0
-Stage 2 Single Front-End: 2 Client(s) Timeout Responses : 52
+Stage 2 Single Front-End: 2 Client(s) % Success : 100.0
+Stage 2 Single Front-End: 2 Client(s) % Timeout : 0.0
+Stage 2 Single Front-End: 2 Client(s) Average Response Time (ms) : 43.0
+Stage 2 Single Front-End: 2 Client(s) Goodput (Requests per Second) : 48.0
+Stage 2 Single Front-End: 2 Client(s) Maximum Response Time (ms) : 316.0
+Stage 2 Single Front-End: 2 Client(s) STDEV Response Time (ms) : 28.0
+Stage 2 Single Front-End: 2 Client(s) Successful Responses : 2846
+Stage 2 Single Front-End: 2 Client(s) Throughput (Requests per Second) : 48.0
+Stage 2 Single Front-End: 2 Client(s) Timeout Responses : 0
 Stage 2 Single Front-End: 2 Client(s) Total Failed Responses : 0
-Stage 2 Single Front-End: 2 Client(s) Total Requests (including retries) : 261419
-Stage 2 Single Front-End: 2 Client(s) Total Requests (without retries) : 261206
-Stage 2 Single Front-End: 32 Client(s) % Failed : 0.0
-Stage 2 Single Front-End: 32 Client(s) % Success : 99.97908474859868
-Stage 2 Single Front-End: 32 Client(s) % Timeout : 0.020915251401321843
-Stage 2 Single Front-End: 32 Client(s) Average Response Time (ms) : 6.0
-Stage 2 Single Front-End: 32 Client(s) Goodput (Requests per Second) : 5524.0
-Stage 2 Single Front-End: 32 Client(s) Maximum Response Time (ms) : 928.0
-Stage 2 Single Front-End: 32 Client(s) STDEV Response Time (ms) : 24.0
-Stage 2 Single Front-End: 32 Client(s) Successful Responses : 334614
-Stage 2 Single Front-End: 32 Client(s) Throughput (Requests per Second) : 5525.0
-Stage 2 Single Front-End: 32 Client(s) Timeout Responses : 70
-Stage 2 Single Front-End: 32 Client(s) Total Failed Responses : 0
-Stage 2 Single Front-End: 32 Client(s) Total Requests (including retries) : 338326
-Stage 2 Single Front-End: 32 Client(s) Total Requests (without retries) : 334684
+Stage 2 Single Front-End: 2 Client(s) Total Requests (including retries) : 3418
+Stage 2 Single Front-End: 2 Client(s) Total Requests (without retries) : 2846
+Stage 2 Single Front-End: 32 Client(s) % Failed : 0.02168726957276079
+Stage 2 Single Front-End: 32 Client(s) % Success : 99.93493819128172
+Stage 2 Single Front-End: 32 Client(s) % Timeout : 0.04337453914552158
+Stage 2 Single Front-End: 32 Client(s) Average Response Time (ms) : 418.0
+Stage 2 Single Front-End: 32 Client(s) Goodput (Requests per Second) : 77.0
+Stage 2 Single Front-End: 32 Client(s) Maximum Response Time (ms) : 996.0
+Stage 2 Single Front-End: 32 Client(s) STDEV Response Time (ms) : 144.0
+Stage 2 Single Front-End: 32 Client(s) Successful Responses : 4608
+Stage 2 Single Front-End: 32 Client(s) Throughput (Requests per Second) : 77.0
+Stage 2 Single Front-End: 32 Client(s) Timeout Responses : 2
+Stage 2 Single Front-End: 32 Client(s) Total Failed Responses : 1
+Stage 2 Single Front-End: 32 Client(s) Total Requests (including retries) : 18787
+Stage 2 Single Front-End: 32 Client(s) Total Requests (without retries) : 4611
 Stage 2 Single Front-End: 8 Client(s) % Failed : 0.0
-Stage 2 Single Front-End: 8 Client(s) % Success : 99.9871624163318
-Stage 2 Single Front-End: 8 Client(s) % Timeout : 0.012837583668205187
-Stage 2 Single Front-End: 8 Client(s) Average Response Time (ms) : 2.0
-Stage 2 Single Front-End: 8 Client(s) Goodput (Requests per Second) : 5528.0
-Stage 2 Single Front-End: 8 Client(s) Maximum Response Time (ms) : 907.0
-Stage 2 Single Front-End: 8 Client(s) STDEV Response Time (ms) : 12.0
-Stage 2 Single Front-End: 8 Client(s) Successful Responses : 334911
-Stage 2 Single Front-End: 8 Client(s) Throughput (Requests per Second) : 5529.0
-Stage 2 Single Front-End: 8 Client(s) Timeout Responses : 43
+Stage 2 Single Front-End: 8 Client(s) % Success : 100.0
+Stage 2 Single Front-End: 8 Client(s) % Timeout : 0.0
+Stage 2 Single Front-End: 8 Client(s) Average Response Time (ms) : 78.0
+Stage 2 Single Front-End: 8 Client(s) Goodput (Requests per Second) : 104.0
+Stage 2 Single Front-End: 8 Client(s) Maximum Response Time (ms) : 540.0
+Stage 2 Single Front-End: 8 Client(s) STDEV Response Time (ms) : 50.0
+Stage 2 Single Front-End: 8 Client(s) Successful Responses : 6216
+Stage 2 Single Front-End: 8 Client(s) Throughput (Requests per Second) : 104.0
+Stage 2 Single Front-End: 8 Client(s) Timeout Responses : 0
 Stage 2 Single Front-End: 8 Client(s) Total Failed Responses : 0
-Stage 2 Single Front-End: 8 Client(s) Total Requests (including retries) : 335831
-Stage 2 Single Front-End: 8 Client(s) Total Requests (without retries) : 334954
-Test Crash; % Keys Failed : 14.4
+Stage 2 Single Front-End: 8 Client(s) Total Requests (including retries) : 12239
+Stage 2 Single Front-End: 8 Client(s) Total Requests (without retries) : 6216
+Test Crash; % Keys Failed : 14.35
 Test Crash; Key Recovery : 2.0
-Test Start Time : Wed Feb 18 11:57:43 PST 2026
-Result Verification Code : 5FEAA1F6B46A406C417C1CDEF811876D
-[Info] Number of collected result fields: 289
+Test Start Time : Sat Feb 21 00:48:56 UTC 2026
+Result Verification Code : 4B15CB57AD6EEEFA9C46963CE3F5E32D
+[Info] Number of collected result fields: 343
 [Info] The expected number of results is: 343
+[Info] Submission Successful!
+[Info] Results successfully submitted.
 [Info] Completed A7 Tests.
-Testing completed in 1491.742s
+Testing completed in 1793.585s

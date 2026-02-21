@@ -15,12 +15,14 @@ import java.util.concurrent.*;
  * - Runs on separate UDP socket (udpPort + 1000)
  */
 public class EpidemicMembership {
+    //gossip protocol T * log(N+M)
 
     // Timing constants
-    private static final long HEARTBEAT_INTERVAL_MS = 1000;  // Send heartbeat every 1 second
-    private static final long FAILURE_TIMEOUT_MS = 10000;     // No heartbeat for 5s = dead
-    private static final long GOSSIP_INTERVAL_MS = 500;      // Gossip every 500ms
-    private static final long GOSSIP_TTL_MS = 10000;         // Stop gossiping after 10 seconds
+    private static final long HEARTBEAT_INTERVAL_MS = 1000;   // Keep at 1s
+    private static final long FAILURE_TIMEOUT_MS = 40000;     // Change from 10000 to 20000
+    private static final long GOSSIP_INTERVAL_MS = 1000;      // Change from 500 to 1000
+    private static final long GOSSIP_TTL_MS = 40000;
+    private static final long STARTUP_GRACE_PERIOD_MS = 60000;// Stop gossiping after 10 seconds
 
     // Topology constants
     private static final int NEIGHBORS_EACH_SIDE = 3;  // Monitor 3 before, 3 after in ring
@@ -155,15 +157,15 @@ public class EpidemicMembership {
         // Thread 2: Detect failures AFTER grace period
         scheduler.scheduleAtFixedRate(
                 this::detectFailures,
-                FAILURE_TIMEOUT_MS * 2,  // ← Wait 10 seconds before first check
-                500,
+                STARTUP_GRACE_PERIOD_MS,  // ← Wait 10 seconds before first check
+                3000,
                 TimeUnit.MILLISECONDS
         );
 
         // Thread 3: Gossip failures AFTER grace period
         scheduler.scheduleAtFixedRate(
                 this::gossipFailures,
-                FAILURE_TIMEOUT_MS * 2,  // ← Wait 10 seconds before first gossip
+                10000,  // ← Wait 10 seconds before first gossip
                 GOSSIP_INTERVAL_MS,
                 TimeUnit.MILLISECONDS
         );

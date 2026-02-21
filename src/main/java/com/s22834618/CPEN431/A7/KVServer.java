@@ -10,31 +10,62 @@ import java.util.List;
 public class KVServer {
     private static EpidemicMembership epidemic;
 
-
     public static void main(String[] args) {
+        int port = -1;
+        String myAddress = null;
+        String nodesFile = null;
+        int index = -1;
 
-        // port + my-address + nodes-file
-        if (args.length < 3) {
-            System.err.println("Usage: java KVServer <port> <my-address> <nodes-file>");
-            System.err.println("Example: java KVServer 5000 localhost:5000 nodes.txt");
-            System.exit(1);
+        // Parse arguments - support both styles
+        if (args.length >= 3 && !args[0].startsWith("--")) {
+            // Old style: <port> <address> <nodesFile>
+            port = Integer.parseInt(args[0]);
+            myAddress = args[1];
+            nodesFile = args[2];
+        } else {
+            // New style: --servers-list <file> --index <index>
+            for (int i = 0; i < args.length; i++) {
+                if (args[i].equals("--servers-list") && i + 1 < args.length) {
+                    nodesFile = args[i + 1];
+                    i++;
+                } else if (args[i].equals("--index") && i + 1 < args.length) {
+                    index = Integer.parseInt(args[i + 1]);
+                    i++;
+                }
+            }
+
+            if (nodesFile == null || index == -1) {
+                System.err.println("Usage:");
+                System.err.println("  Style 1: java KVServer <port> <my-address> <nodes-file>");
+                System.err.println("  Style 2: java KVServer --servers-list <nodes-file> --index <index>");
+                System.exit(1);
+            }
         }
 
-        int port = Integer.parseInt(args[0]);
-        String myAddress = args[1];      // NEW: "localhost:5000"
-        String nodesFile = args[2];      // NEW: "nodes.txt"
-
         try {
+            // Read all nodes from file
+            List<String> nodes = readNodesFile(nodesFile);
 
-            //get PID now and pass it to the KV store
+            // If using new style, derive port and address from index
+            if (myAddress == null) {
+                if (index < 0 || index >= nodes.size()) {
+                    System.err.println("Error: index " + index + " out of range (0-" + (nodes.size() - 1) + ")");
+                    System.exit(1);
+                }
+                myAddress = nodes.get(index);
+                port = Integer.parseInt(myAddress.split(":")[1]);
+            }
+
+            System.out.println("[KVServer] Starting on " + myAddress + " (port " + port + ")");
+
+            // Get PID and pass it to the KV store
             long pid = ProcessHandle.current().pid();
 
             // Create UDP socket
             DatagramSocket socket = new DatagramSocket(port);
 
-            //Create and bootstrap hash ring
+            // Create and bootstrap hash ring
             ConsistentHashRing hashRing = new ConsistentHashRing();
-            List<String> nodes = readNodesFile(nodesFile);
             for (String node : nodes) {
                 hashRing.addNode(node);
             }
@@ -42,8 +73,7 @@ public class KVServer {
 
             RequestCache requestCache = new RequestCache();
 
-            KVStore store = new KVStore(requestCache, pid, hashRing , myAddress);
-
+            KVStore store = new KVStore(requestCache, pid, hashRing, myAddress);
 
             // Pass hashRing and myAddress to handler for routing
             RequestReplyHandler handler = new RequestReplyHandler(
@@ -74,7 +104,6 @@ public class KVServer {
         }
     }
 
-    // NEW: Helper to read nodes.txt
     private static List<String> readNodesFile(String filepath) throws Exception {
         List<String> nodes = new ArrayList<>();
         try (BufferedReader reader = new BufferedReader(new FileReader(filepath))) {

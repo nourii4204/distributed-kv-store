@@ -9,6 +9,9 @@ import java.io.IOException;
 import java.net.DatagramPacket;
 import java.net.DatagramSocket;
 import java.net.InetAddress;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.Semaphore;
 
 // Ai was used to write this class
 public class RequestReplyHandler {
@@ -16,9 +19,13 @@ public class RequestReplyHandler {
     private final RequestCache cache;
     private final KVStore store;
     private final ConsistentHashRing hashRing;
-    private  boolean running;
+    private volatile boolean running;
 
-
+    // Thread pool for handling requests (including forwarding)
+    private final ExecutorService requestExecutor = Executors.newThreadPerTaskExecutor(
+            Thread.ofVirtual().factory()
+    );
+    private final Semaphore requestLimit = new Semaphore(16);
 
     public RequestReplyHandler(DatagramSocket socket, RequestCache cache, KVStore store,
                                ConsistentHashRing hashRing) {
@@ -26,15 +33,13 @@ public class RequestReplyHandler {
         this.cache = cache;
         this.store = store;
         this.hashRing = hashRing;
-        this.running = true;// NEW: Store hash ring
-
+        this.running = true;
     }
 
     /**
-     * Single-threaded main loop
+     * Main loop - only receives packets, spawns threads for handling
      */
     public void start() {
-
         while (running) {
             try {
                 // 1. Receive packet
@@ -42,18 +47,31 @@ public class RequestReplyHandler {
                 DatagramPacket packet = new DatagramPacket(receiveBuffer, receiveBuffer.length);
                 socket.receive(packet);
 
-                // 2. Copy data
+                // 2. Copy data immediately
                 byte[] packetData = new byte[packet.getLength()];
                 System.arraycopy(packet.getData(), 0, packetData, 0, packet.getLength());
 
                 InetAddress clientAddress = packet.getAddress();
                 int clientPort = packet.getPort();
 
-                // 3. Handle request
-                handleRequest(packetData, clientAddress, clientPort);
+                // 3. Handle in thread pool (don't block receive loop!)
+                requestExecutor.submit(() -> {
+                    try {
+                        requestLimit.acquire();
+                        try {
+                            handleRequest(packetData, clientAddress, clientPort);
+                        } finally {
+                            requestLimit.release();
+                        }
+                    } catch (InterruptedException e) {
+                        Thread.currentThread().interrupt();
+                    }
+                });
 
             } catch (IOException e) {
-                e.printStackTrace();
+                if (running) {
+                    e.printStackTrace();
+                }
             }
         }
     }
@@ -62,7 +80,6 @@ public class RequestReplyHandler {
         try {
             Msg request = Msg.parseFrom(packetData);
             if (request == null) return;
-
 
             ByteString messageBS = request.getMessageID();
             ByteString payloadBS = request.getPayload();
@@ -91,30 +108,45 @@ public class RequestReplyHandler {
                 return;
             }
 
-            // Process request
-            byte[] appResponse = store.processRequest(appPayload);
+            // Process request (BLOCKING - but in thread pool so it's OK!)
+            byte[] response = store.processRequest(appPayload);
 
-            // Check error code from raw bytes without parsing
-// Protobuf encodes errCode as field 1, varint
-// ERROR_INTERNAL_FAILURE (0x04) encodes as bytes [0x08, 0x04]
+            // Extract flag from first byte
+            boolean wasForwarded = (response[0] == 1);
+
+            // Extract actual response (skip first byte)
+            byte[] appResponse = new byte[response.length - 1];
+            System.arraycopy(response, 1, appResponse, 0, appResponse.length);
+
             boolean isInternalFailure = appResponse.length == 2 &&
                     appResponse[0] == 0x08 &&
                     appResponse[1] == 0x04;
 
-            if (!isInternalFailure && appResponse.length < 200) {
-                cache.put(messageBS, appResponse);
+            // Cache logic
+            if (!isInternalFailure) {
+//                if (wasForwarded || appResponse.length < 200) {
+//                    cache.put(messageBS, appResponse);
+//                }
+                if (appResponse.length < 500) {
+                    cache.put(messageBS, appResponse);
+                }
             }
-
 
             byte[] protocolResponse = buildProtocolResponse(messageId, appResponse);
 
+//            // DEBUG
+//            System.err.println("[SEND] Response length: " + protocolResponse.length +
+//                    ", appResponse length: " + appResponse.length +
+//                    ", first bytes: " + String.format("0x%02X 0x%02X 0x%02X",
+//                    appResponse[0] & 0xFF,
+//                    appResponse.length > 1 ? appResponse[1] & 0xFF : 0,
+//                    appResponse.length > 2 ? appResponse[2] & 0xFF : 0));
             sendResponse(protocolResponse, clientAddress, clientPort);
 
         } catch (Exception e) {
             e.printStackTrace();
         }
     }
-
 
     private void handleOverloadResponse(Msg request, InetAddress clientAddress, int clientPort) {
         try {
@@ -168,9 +200,9 @@ public class RequestReplyHandler {
         }
     }
 
-    public void stop(){
+    public void stop() {
         this.running = false;
+        requestExecutor.shutdownNow();
         socket.close();
     }
-
 }
