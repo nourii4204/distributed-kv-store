@@ -68,6 +68,44 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
      * @return The version.
      */
     int getVersion();
+
+    /**
+     * <pre>
+     * 4 bytes IPv4 address
+     * </pre>
+     *
+     * <code>optional bytes original_client_ip = 5;</code>
+     * @return Whether the originalClientIp field is set.
+     */
+    boolean hasOriginalClientIp();
+    /**
+     * <pre>
+     * 4 bytes IPv4 address
+     * </pre>
+     *
+     * <code>optional bytes original_client_ip = 5;</code>
+     * @return The originalClientIp.
+     */
+    com.google.protobuf.ByteString getOriginalClientIp();
+
+    /**
+     * <pre>
+     * Client port
+     * </pre>
+     *
+     * <code>optional int32 original_client_port = 6;</code>
+     * @return Whether the originalClientPort field is set.
+     */
+    boolean hasOriginalClientPort();
+    /**
+     * <pre>
+     * Client port
+     * </pre>
+     *
+     * <code>optional int32 original_client_port = 6;</code>
+     * @return The originalClientPort.
+     */
+    int getOriginalClientPort();
   }
   /**
    * Protobuf type {@code KVRequest}
@@ -93,6 +131,7 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
     private KVRequest() {
       key_ = com.google.protobuf.ByteString.EMPTY;
       value_ = com.google.protobuf.ByteString.EMPTY;
+      originalClientIp_ = com.google.protobuf.ByteString.EMPTY;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -177,6 +216,60 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
       return version_;
     }
 
+    public static final int ORIGINAL_CLIENT_IP_FIELD_NUMBER = 5;
+    private com.google.protobuf.ByteString originalClientIp_ = com.google.protobuf.ByteString.EMPTY;
+    /**
+     * <pre>
+     * 4 bytes IPv4 address
+     * </pre>
+     *
+     * <code>optional bytes original_client_ip = 5;</code>
+     * @return Whether the originalClientIp field is set.
+     */
+    @java.lang.Override
+    public boolean hasOriginalClientIp() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * 4 bytes IPv4 address
+     * </pre>
+     *
+     * <code>optional bytes original_client_ip = 5;</code>
+     * @return The originalClientIp.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString getOriginalClientIp() {
+      return originalClientIp_;
+    }
+
+    public static final int ORIGINAL_CLIENT_PORT_FIELD_NUMBER = 6;
+    private int originalClientPort_ = 0;
+    /**
+     * <pre>
+     * Client port
+     * </pre>
+     *
+     * <code>optional int32 original_client_port = 6;</code>
+     * @return Whether the originalClientPort field is set.
+     */
+    @java.lang.Override
+    public boolean hasOriginalClientPort() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     * Client port
+     * </pre>
+     *
+     * <code>optional int32 original_client_port = 6;</code>
+     * @return The originalClientPort.
+     */
+    @java.lang.Override
+    public int getOriginalClientPort() {
+      return originalClientPort_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -203,6 +296,12 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
       if (((bitField0_ & 0x00000004) != 0)) {
         output.writeInt32(4, version_);
       }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeBytes(5, originalClientIp_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        output.writeInt32(6, originalClientPort_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -227,6 +326,14 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(4, version_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(5, originalClientIp_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, originalClientPort_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -260,6 +367,16 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
         if (getVersion()
             != other.getVersion()) return false;
       }
+      if (hasOriginalClientIp() != other.hasOriginalClientIp()) return false;
+      if (hasOriginalClientIp()) {
+        if (!getOriginalClientIp()
+            .equals(other.getOriginalClientIp())) return false;
+      }
+      if (hasOriginalClientPort() != other.hasOriginalClientPort()) return false;
+      if (hasOriginalClientPort()) {
+        if (getOriginalClientPort()
+            != other.getOriginalClientPort()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -284,6 +401,14 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
       if (hasVersion()) {
         hash = (37 * hash) + VERSION_FIELD_NUMBER;
         hash = (53 * hash) + getVersion();
+      }
+      if (hasOriginalClientIp()) {
+        hash = (37 * hash) + ORIGINAL_CLIENT_IP_FIELD_NUMBER;
+        hash = (53 * hash) + getOriginalClientIp().hashCode();
+      }
+      if (hasOriginalClientPort()) {
+        hash = (37 * hash) + ORIGINAL_CLIENT_PORT_FIELD_NUMBER;
+        hash = (53 * hash) + getOriginalClientPort();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -420,6 +545,8 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
         key_ = com.google.protobuf.ByteString.EMPTY;
         value_ = com.google.protobuf.ByteString.EMPTY;
         version_ = 0;
+        originalClientIp_ = com.google.protobuf.ByteString.EMPTY;
+        originalClientPort_ = 0;
         return this;
       }
 
@@ -469,6 +596,14 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
           result.version_ = version_;
           to_bitField0_ |= 0x00000004;
         }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.originalClientIp_ = originalClientIp_;
+          to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.originalClientPort_ = originalClientPort_;
+          to_bitField0_ |= 0x00000010;
+        }
         result.bitField0_ |= to_bitField0_;
       }
 
@@ -495,6 +630,12 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
         }
         if (other.hasVersion()) {
           setVersion(other.getVersion());
+        }
+        if (other.hasOriginalClientIp()) {
+          setOriginalClientIp(other.getOriginalClientIp());
+        }
+        if (other.hasOriginalClientPort()) {
+          setOriginalClientPort(other.getOriginalClientPort());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -542,6 +683,16 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
+              case 42: {
+                originalClientIp_ = input.readBytes();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 48: {
+                originalClientPort_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -711,6 +862,118 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      private com.google.protobuf.ByteString originalClientIp_ = com.google.protobuf.ByteString.EMPTY;
+      /**
+       * <pre>
+       * 4 bytes IPv4 address
+       * </pre>
+       *
+       * <code>optional bytes original_client_ip = 5;</code>
+       * @return Whether the originalClientIp field is set.
+       */
+      @java.lang.Override
+      public boolean hasOriginalClientIp() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 4 bytes IPv4 address
+       * </pre>
+       *
+       * <code>optional bytes original_client_ip = 5;</code>
+       * @return The originalClientIp.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString getOriginalClientIp() {
+        return originalClientIp_;
+      }
+      /**
+       * <pre>
+       * 4 bytes IPv4 address
+       * </pre>
+       *
+       * <code>optional bytes original_client_ip = 5;</code>
+       * @param value The originalClientIp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOriginalClientIp(com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        originalClientIp_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 4 bytes IPv4 address
+       * </pre>
+       *
+       * <code>optional bytes original_client_ip = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOriginalClientIp() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        originalClientIp_ = getDefaultInstance().getOriginalClientIp();
+        onChanged();
+        return this;
+      }
+
+      private int originalClientPort_ ;
+      /**
+       * <pre>
+       * Client port
+       * </pre>
+       *
+       * <code>optional int32 original_client_port = 6;</code>
+       * @return Whether the originalClientPort field is set.
+       */
+      @java.lang.Override
+      public boolean hasOriginalClientPort() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       * Client port
+       * </pre>
+       *
+       * <code>optional int32 original_client_port = 6;</code>
+       * @return The originalClientPort.
+       */
+      @java.lang.Override
+      public int getOriginalClientPort() {
+        return originalClientPort_;
+      }
+      /**
+       * <pre>
+       * Client port
+       * </pre>
+       *
+       * <code>optional int32 original_client_port = 6;</code>
+       * @param value The originalClientPort to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOriginalClientPort(int value) {
+
+        originalClientPort_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Client port
+       * </pre>
+       *
+       * <code>optional int32 original_client_port = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOriginalClientPort() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        originalClientPort_ = 0;
+        onChanged();
+        return this;
+      }
+
       // @@protoc_insertion_point(builder_scope:KVRequest)
     }
 
@@ -776,11 +1039,14 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\025KeyValueRequest.proto\"v\n\tKVRequest\022\017\n\007" +
-      "command\030\001 \001(\r\022\020\n\003key\030\002 \001(\014H\000\210\001\001\022\022\n\005value" +
-      "\030\003 \001(\014H\001\210\001\001\022\024\n\007version\030\004 \001(\005H\002\210\001\001B\006\n\004_ke" +
-      "yB\010\n\006_valueB\n\n\010_versionB/\n\034ca.NetSysLab." +
-      "ProtocolBuffersB\017KeyValueRequestb\006proto3"
+      "\n\025KeyValueRequest.proto\"\352\001\n\tKVRequest\022\017\n" +
+      "\007command\030\001 \001(\r\022\020\n\003key\030\002 \001(\014H\000\210\001\001\022\022\n\005valu" +
+      "e\030\003 \001(\014H\001\210\001\001\022\024\n\007version\030\004 \001(\005H\002\210\001\001\022\037\n\022or" +
+      "iginal_client_ip\030\005 \001(\014H\003\210\001\001\022!\n\024original_" +
+      "client_port\030\006 \001(\005H\004\210\001\001B\006\n\004_keyB\010\n\006_value" +
+      "B\n\n\010_versionB\025\n\023_original_client_ipB\027\n\025_" +
+      "original_client_portB/\n\034ca.NetSysLab.Pro" +
+      "tocolBuffersB\017KeyValueRequestb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -791,7 +1057,7 @@ public final class KeyValueRequest extends com.google.protobuf.GeneratedFile {
     internal_static_KVRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_KVRequest_descriptor,
-        new java.lang.String[] { "Command", "Key", "Value", "Version", });
+        new java.lang.String[] { "Command", "Key", "Value", "Version", "OriginalClientIp", "OriginalClientPort", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

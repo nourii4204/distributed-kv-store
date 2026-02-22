@@ -6,6 +6,7 @@ import com.google.protobuf.ByteString;
 import com.google.protobuf.InvalidProtocolBufferException;
 
 import java.net.DatagramSocket;
+import java.net.InetAddress;
 import java.util.Arrays;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicLong;
@@ -18,7 +19,7 @@ public class KVStore {
 
     private static final int MAX_KEY_SIZE = 32;
     private static final int MAX_VALUE_SIZE = 10000;
-    private static final long MAX_KVSTORE_MEMORY = 45 * 1024 * 1024;
+    private static final long MAX_KVSTORE_MEMORY = 40 * 1024 * 1024;
 
     // Pre-built response objects (reused to avoid allocations)
     private static final KVResponse ERROR_NON_EXISTENT =
@@ -40,9 +41,9 @@ public class KVStore {
                     .build();
 
     // Pre-serialized byte arrays for common responses
-    private static final byte[] ERROR_INTERNAL_FAILURE_BYTES = ERROR_INTERNAL_FAILURE.toByteArray();
-    private static final byte[] ERROR_UNRECOGNIZED_BYTES = ERROR_UNRECOGNIZED.toByteArray();
-    private static final byte[] SUCCESS_BYTES = SUCCESS.toByteArray();
+    public static final byte[] ERROR_INTERNAL_FAILURE_BYTES = ERROR_INTERNAL_FAILURE.toByteArray();
+    public static final byte[] ERROR_UNRECOGNIZED_BYTES = ERROR_UNRECOGNIZED.toByteArray();
+
 
     private final ConcurrentHashMap<ByteString, byte[]> store;
     private final RequestCache cache;
@@ -52,7 +53,7 @@ public class KVStore {
     private final String myAddress;
 
     private final AtomicLong kvStoreMemoryUsed = new AtomicLong(0);
-    private  NodeServer nodeServer;
+
     private  RequestReplyHandler handler;
     private EpidemicMembership epidemicMembership;
 
@@ -68,101 +69,81 @@ public class KVStore {
 
     public void setShutdownTargets(
             RequestReplyHandler handler,
-            NodeServer nodeServer,
             EpidemicMembership epidemicMembership) {
 
         this.handler = handler;
-        this.nodeServer = nodeServer;
         this.epidemicMembership = epidemicMembership;
 
     }
 
-        /**
-         * Process request - handles both routing and execution
-         * @param payload Raw KVRequest bytes
-         * @return Raw KVResponse bytes
-         */
-        public byte[] processRequest(byte[] payload) {
+//        /**
+//         * Process request - handles both routing and execution
+//         * @param payload Raw KVRequest bytes
+//         * @return Raw KVResponse bytes
+//         */
+//        public byte[] processRequest(byte[] payload) {
+//
+//            try {
+//                KVRequest request = KVRequest.parseFrom(payload);
+//                int command = request.getCommand();
+//
+//                // Commands that are always local (no routing)
+//                if (command == 0x04 || // Shutdown
+//                        command == 0x05 || // Wipeout
+//                        command == 0x06 || // IsAlive
+//                        command == 0x07 || // GetPID
+//                        command == 0x08) { // GetMembershipCount
+//
+//                    byte[] response = processLocalRequest(request, command);
+//                    // Prepend "not forwarded" flag (0)
+//                    return prependFlag(response, false);
+//                }
+//
+//                // Commands that need routing: PUT/GET/REMOVE
+//                if (command == 0x01 || command == 0x02 || command == 0x03) {
+//
+//                    if (!request.hasKey()) {
+//                        byte[] response = processLocalRequest(request, command);
+//                        return prependFlag(response, false);
+//                    }
+//
+//                    // Check ownership
+//                    ByteString key = request.getKey();
+//                    String responsibleNode = hashRing.getNode(key.toByteArray());
+//
+//                    if (responsibleNode.equals(myAddress)) {
+//                        // I own this key - process locally
+//                        byte[] response = processLocalRequest(request, command);
+//                        return prependFlag(response, false);  // NOT forwarded
+//                    } else {
+//                        // Forward to responsible node
+//                        byte[] response = null;   // WAS forwarded
+//                    }
+//                }
+//
+//                // Unknown command
+//                return prependFlag(ERROR_UNRECOGNIZED_BYTES, false);
+//
+//            } catch (InvalidProtocolBufferException e) {
+//                return prependFlag(ERROR_INTERNAL_FAILURE_BYTES, false);
+//            } catch (Exception e) {
+//                return prependFlag(ERROR_INTERNAL_FAILURE_BYTES, false);
+//            }
+//        }
+//
+//    // Helper method to prepend flag byte
+//    private byte[] prependFlag(byte[] response, boolean wasForwarded) {
+//        byte[] result = new byte[response.length + 1];
+//        result[0] = (byte) (wasForwarded ? 1 : 0);
+//        System.arraycopy(response, 0, result, 1, response.length);
+//        return result;
+//    }
 
-            try {
-                KVRequest request = KVRequest.parseFrom(payload);
-                int command = request.getCommand();
-
-                // Commands that are always local (no routing)
-                if (command == 0x04 || // Shutdown
-                        command == 0x05 || // Wipeout
-                        command == 0x06 || // IsAlive
-                        command == 0x07 || // GetPID
-                        command == 0x08) { // GetMembershipCount
-
-                    byte[] response = processLocalRequest(request, command);
-                    // Prepend "not forwarded" flag (0)
-                    return prependFlag(response, false);
-                }
-
-                // Commands that need routing: PUT/GET/REMOVE
-                if (command == 0x01 || command == 0x02 || command == 0x03) {
-
-                    if (!request.hasKey()) {
-                        byte[] response = processLocalRequest(request, command);
-                        return prependFlag(response, false);
-                    }
-
-                    // Check ownership
-                    ByteString key = request.getKey();
-                    String responsibleNode = hashRing.getNode(key.toByteArray());
-
-                    if (responsibleNode.equals(myAddress)) {
-                        // I own this key - process locally
-                        byte[] response = processLocalRequest(request, command);
-                        return prependFlag(response, false);  // NOT forwarded
-                    } else {
-                        // Forward to responsible node
-                        byte[] response = forwardRequest(responsibleNode, payload);
-                        return prependFlag(response, true);   // WAS forwarded
-                    }
-                }
-
-                // Unknown command
-                return prependFlag(ERROR_UNRECOGNIZED_BYTES, false);
-
-            } catch (InvalidProtocolBufferException e) {
-                return prependFlag(ERROR_INTERNAL_FAILURE_BYTES, false);
-            } catch (Exception e) {
-                return prependFlag(ERROR_INTERNAL_FAILURE_BYTES, false);
-            }
-        }
-
-    // Helper method to prepend flag byte
-    private byte[] prependFlag(byte[] response, boolean wasForwarded) {
-        byte[] result = new byte[response.length + 1];
-        result[0] = (byte) (wasForwarded ? 1 : 0);
-        System.arraycopy(response, 0, result, 1, response.length);
-        return result;
-    }
-
-    /**
-     * Process request locally WITHOUT routing checks
-     * This is called by NodeServer when receiving forwarded requests
-     */
-    public byte[] processLocalOnly(byte[] payload) {
-        try {
-            KVRequest request = KVRequest.parseFrom(payload);
-            int command = request.getCommand();
-            byte[] result = processLocalRequest(request, command);
-            return result;
-
-        } catch (Exception e) {
-            System.err.println("[KVStore.processLocalOnly] Exception: " + e.getMessage());
-            e.printStackTrace();
-            return ERROR_INTERNAL_FAILURE_BYTES;  // ← Correct error response
-        }
-    }
 
     /**
      * Process request locally (I own this key or special command)
      */
-    private byte[] processLocalRequest(KVRequest request, int command) {
+    public byte[] processLocalRequest(KVRequest request, int command) {
         switch (command) {
             case 0x01:
                 return handlePut(request).toByteArray();  // ← Just return directly!
@@ -194,25 +175,29 @@ public class KVStore {
         }
     }
 
-    /**
-     * Forward request to another node via TCP
-     */
-    private  byte[] forwardRequest(String targetNode, byte[] payload) {
-        try {
-
-
-            // Simple protocol: just send raw KVRequest bytes, get raw KVResponse bytes
-            byte[] response = NodeConnection.forwardRequest(targetNode, payload);
-
-
-
-            return response;
-
-        } catch (Exception e) {
-            System.err.println("[KVStore] Forward failed: " + e.getMessage());
-            return ERROR_INTERNAL_FAILURE_BYTES;
-        }
-    }
+//    /**
+//     * Forward request to another node via UDP
+//     */
+//    private  byte[] forwardRequest(String targetNode, byte[] payload) {
+//        try {
+//
+//
+////            // Simple protocol: just send raw KVRequest bytes, get raw KVResponse bytes
+////            String[] parts = targetNode.split(":");
+////            InetAddress address = InetAddress.getByName(parts[0]);
+////            int udpClientPort = Integer.parseInt(parts[1]);
+////            NodeConnection nodeConnect = new NodeConnection(address, udpClientPort);
+////            byte[] response = nodeConnect.run(payload);
+//
+//
+//
+//            return null;
+//
+//        } catch (Exception e) {
+//            System.err.println("[KVStore] Forward failed: " + e.getMessage());
+//            return ERROR_INTERNAL_FAILURE_BYTES;
+//        }
+//    }
 
     /**
      * Handle PUT - prepend 4-byte version to value
@@ -381,7 +366,6 @@ public class KVStore {
         new Thread(() -> {
             try {
                 if (handler != null) handler.stop();
-                if (nodeServer != null) nodeServer.stop();
                 if (epidemicMembership != null) epidemicMembership.stop();
 
             } catch (Exception ignored) {}

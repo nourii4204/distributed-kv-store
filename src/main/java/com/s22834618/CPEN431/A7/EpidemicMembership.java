@@ -88,9 +88,9 @@ public class EpidemicMembership {
         // Assign fixed neighbors in bidirectional ring
         assignNeighbors();
 
-        System.out.println("[Epidemic] Initialized on port " + epidemicPort);
-        System.out.println("[Epidemic] Total nodes: " + allNodes.size());
-        System.out.println("[Epidemic] My neighbors: " + myNeighbors);
+//        System.out.println("[Epidemic] Initialized on port " + epidemicPort);
+//        System.out.println("[Epidemic] Total nodes: " + allNodes.size());
+//        System.out.println("[Epidemic] My neighbors: " + myNeighbors);
     }
 
     /**
@@ -254,9 +254,9 @@ public class EpidemicMembership {
         // CRITICAL: Remove from hash ring
         hashRing.removeNode(node);
 
-        System.out.println("[Epidemic] ✗ Node FAILED: " + node);
-        System.out.println("[Epidemic] Hash ring updated, active nodes: " +
-                hashRing.getPhysicalNodeCount());
+//        System.out.println("[Epidemic] ✗ Node FAILED: " + node);
+//        System.out.println("[Epidemic] Hash ring updated, active nodes: " +
+//                hashRing.getPhysicalNodeCount());
     }
 
     /**
@@ -271,7 +271,7 @@ public class EpidemicMembership {
         // Add back to hash ring
         hashRing.addNode(node);
 
-        System.out.println("[Epidemic] ✓ Node RECOVERED: " + node);
+//        System.out.println("[Epidemic] ✓ Node RECOVERED: " + node);
     }
 
     /**

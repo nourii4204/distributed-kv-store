@@ -159,8 +159,8 @@ public class ConsistentHashRing {
         }
 
         String responsibleNode = entry.getValue();
-        System.out.println("[HashRing] Key hash=" + keyHash +
-                " -> Node " + responsibleNode + " (pos=" + entry.getKey() + ")");
+//        System.out.println("[HashRing] Key hash=" + keyHash +
+//                " -> Node " + responsibleNode + " (pos=" + entry.getKey() + ")");
 
         return responsibleNode;
     }

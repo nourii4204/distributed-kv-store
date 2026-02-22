@@ -56,7 +56,7 @@ public class KVServer {
                 port = Integer.parseInt(myAddress.split(":")[1]);
             }
 
-            System.out.println("[KVServer] Starting on " + myAddress + " (port " + port + ")");
+//            System.out.println("[KVServer] Starting on " + myAddress + " (port " + port + ")");
 
             // Get PID and pass it to the KV store
             long pid = ProcessHandle.current().pid();
@@ -69,7 +69,7 @@ public class KVServer {
             for (String node : nodes) {
                 hashRing.addNode(node);
             }
-            System.out.println("[KVServer] Bootstrapped with " + nodes.size() + " nodes");
+//            System.out.println("[KVServer] Bootstrapped with " + nodes.size() + " nodes");
 
             RequestCache requestCache = new RequestCache();
 
@@ -77,23 +77,23 @@ public class KVServer {
 
             // Pass hashRing and myAddress to handler for routing
             RequestReplyHandler handler = new RequestReplyHandler(
-                    socket, requestCache, store, hashRing
+                    socket, requestCache, store, hashRing, myAddress
             );
 
-            // START TCP SERVER for receiving forwarded requests from other nodes
-            NodeServer nodeServer = new NodeServer(port, store);
-            nodeServer.start();
+//            // START TCP SERVER for receiving forwarded requests from other nodes
+//            NodeServer nodeServer = new NodeServer(port, store);
+//            nodeServer.start();
 
             try {
                 epidemic = new EpidemicMembership(myAddress, nodes, hashRing, port);
                 epidemic.start();
-                System.out.println("[KVServer] Epidemic protocol started");
+//                System.out.println("[KVServer] Epidemic protocol started");
             } catch (IOException e) {
                 System.err.println("[KVServer] Failed to start epidemic: " + e.getMessage());
                 System.exit(1);
             }
 
-            store.setShutdownTargets(handler, nodeServer, epidemic);
+            store.setShutdownTargets(handler, epidemic);
 
             // Start handling requests
             handler.start();

@@ -7,4 +7,9 @@ message KVRequest {
     optional bytes key = 2;
     optional bytes value = 3;
     optional int32 version = 4;
+
+    //Forwarding information
+
+    optional bytes original_client_ip = 5;    // 4 bytes IPv4 address
+    optional int32 original_client_port = 6;  // Client port
 }
