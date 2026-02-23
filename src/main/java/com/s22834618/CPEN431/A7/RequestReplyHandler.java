@@ -35,7 +35,7 @@ public class RequestReplyHandler {
     private final ExecutorService requestExecutor = Executors.newThreadPerTaskExecutor(
             Thread.ofVirtual().factory()
     );
-    private final Semaphore requestLimit = new Semaphore(8);
+    private final Semaphore requestLimit = new Semaphore(4);
 
     private final String myAddress;
 

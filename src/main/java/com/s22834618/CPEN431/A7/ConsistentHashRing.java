@@ -32,8 +32,8 @@ public class ConsistentHashRing {
 //        ring.put(position, nodeId);
 //        System.out.println("[HashRing] Added node " + nodeId + " at position " + position);
 //    }
-
-    private static final int VNODES_PER_NODE = 150;
+    //reduced from 32 to 150
+    private static final int VNODES_PER_NODE = 32;
 
     public void addNode(String physicalNode) {
         // Create 150 virtual nodes for this physical node
@@ -47,8 +47,8 @@ public class ConsistentHashRing {
             // Value: physical node address (same for all 150 vnodes)
             ring.put(vnodeHash, physicalNode);
         }
-        System.out.println("[HashRing] Added node " + physicalNode +
-                " with " + VNODES_PER_NODE + " virtual nodes");
+//        System.out.println("[HashRing] Added node " + physicalNode +
+//                " with " + VNODES_PER_NODE + " virtual nodes");
     }
 
 

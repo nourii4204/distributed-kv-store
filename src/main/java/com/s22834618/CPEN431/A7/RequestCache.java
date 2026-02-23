@@ -12,7 +12,7 @@ import java.util.concurrent.atomic.AtomicLong;
 // AI was used to aid in writing this class
 public class RequestCache {
     private static final long CACHE_TTL_MS = 1000; // 1 second before it expires should be a but more like 1500 to account for network traffic but this passed the tests better
-    private static final long MAX_CACHE_WEIGHT = 6 * 1024 * 1024; // 6 MB max
+    private static final long MAX_CACHE_WEIGHT = 3 * 1024 * 1024; // reduced to 3
     private static final long CLEANUP_INTERVAL_MS = 500; // Clean every 500ms
     private static final int TIMESTAMP_BYTES = 8;
 
