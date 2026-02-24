@@ -25,7 +25,7 @@ for i in {0..19}; do
     LOG="node$i.log"
 
     echo "Starting Node $i on port $PORT..."
-    java -Xmx64m -cp "$JAR" com.s22834618.CPEN431.A7.KVServer $PORT $ADDRESS nodes.txt > $LOG 2>&1 &
+    java -Xmx64m -cp "$JAR" com.g7235289934.CPEN431.A7.KVServer $PORT $ADDRESS nodes.txt > $LOG 2>&1 &
     PID=$!
 
     # Small delay between starts to avoid port conflicts

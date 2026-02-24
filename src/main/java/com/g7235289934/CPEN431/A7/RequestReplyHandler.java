@@ -1,4 +1,4 @@
-package com.s22834618.CPEN431.A7;
+package com.g7235289934.CPEN431.A7;
 
 import ca.NetSysLab.ProtocolBuffers.KeyValueRequest;
 import ca.NetSysLab.ProtocolBuffers.KeyValueResponse;
@@ -14,8 +14,8 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.Semaphore;
 
-import static com.s22834618.CPEN431.A7.KVStore.ERROR_INTERNAL_FAILURE_BYTES;
-import static com.s22834618.CPEN431.A7.KVStore.ERROR_UNRECOGNIZED_BYTES;
+import static com.g7235289934.CPEN431.A7.KVStore.ERROR_INTERNAL_FAILURE_BYTES;
+import static com.g7235289934.CPEN431.A7.KVStore.ERROR_UNRECOGNIZED_BYTES;
 
 // Ai was used to write this class
 public class RequestReplyHandler {

@@ -1,13 +1,9 @@
-package com.s22834618.CPEN431.A7;
+package com.g7235289934.CPEN431.A7;
 
 import ca.NetSysLab.ProtocolBuffers.KeyValueRequest.KVRequest;
 import ca.NetSysLab.ProtocolBuffers.KeyValueResponse.KVResponse;
 import com.google.protobuf.ByteString;
-import com.google.protobuf.InvalidProtocolBufferException;
 
-import java.net.DatagramSocket;
-import java.net.InetAddress;
-import java.util.Arrays;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicLong;
 
@@ -363,16 +359,18 @@ public class KVStore {
 //    }
 
     private KVResponse handleShutdown() {
-        new Thread(() -> {
-            try {
-                if (handler != null) handler.stop();
-                if (epidemicMembership != null) epidemicMembership.stop();
-
-            } catch (Exception ignored) {}
-
-            Runtime.getRuntime().halt(0); // immediate termination
-        }).start();
-
+//        new Thread(() -> {
+//            try {
+//                if (handler != null) handler.stop();
+//                if (epidemicMembership != null) epidemicMembership.stop();
+//
+//            } catch (Exception ignored) {}
+//
+//            Runtime.getRuntime().halt(0); // immediate termination
+//        }).start();
+//
+//        return SUCCESS;
+        System.exit(0);
         return SUCCESS;
     }
 
