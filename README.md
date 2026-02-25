@@ -8,13 +8,11 @@
 ```bash
 ./start.sh server remote 20 "-Xmx64m" upload/server.jar ""
 ```
-using the terraform script
-but
-also
-./start_cluster.sh with a nodes.txt that has localhost for all hosts when testing locally
+using the terraform deployment
+The script used server.jar to run the servers which I then copied into A7.jar.
 
 ## Brief Description
-Distributed key-value store with epidemic membership protocol using SWIM-based (ALIVE, SUSPECT, DEAD) failure detection and gossip dissemination across a 20-node cluster.
+Distributed key-value store with epidemic membership protocol for failure detection and gossip dissemination across a 20-node cluster using logical clocks.
 Used three hop routing for node to node forwarding, a consistent hashmap ring with 32 vnodes per physical node.
 
 ## Files
