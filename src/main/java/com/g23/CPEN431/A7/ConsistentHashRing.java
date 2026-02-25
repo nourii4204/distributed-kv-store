@@ -1,4 +1,4 @@
-package com.g7235289934.CPEN431.A7;
+package com.g23.CPEN431.A7;
 
 
 import com.google.common.hash.HashFunction;
@@ -9,6 +9,7 @@ import java.util.TreeMap;
 
 /**
  * Consistent Hash Ring using MurmurHash3 for distributed key-value store
+ * AI was used in implementation
  */
 public class ConsistentHashRing {
 
@@ -18,9 +19,12 @@ public class ConsistentHashRing {
     // MurmurHash3 32-bit function (fast, good distribution)
     private final HashFunction hashFunction;
 
-    public ConsistentHashRing() {
+    private String myAddress;
+
+    public ConsistentHashRing(String myAddress) {
         this.ring = new TreeMap<>();
         this.hashFunction = Hashing.murmur3_32_fixed();
+        this.myAddress = myAddress;
     }
 
 //    /**
@@ -78,6 +82,7 @@ public class ConsistentHashRing {
         if (ring.isEmpty()) {
             return null;
         }
+
 
         int keyHash = hash(key);
 

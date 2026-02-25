@@ -1,4 +1,4 @@
-package com.g7235289934.CPEN431.A7;
+package com.g23.CPEN431.A7;
 
 import ca.NetSysLab.ProtocolBuffers.KeyValueRequest.KVRequest;
 import ca.NetSysLab.ProtocolBuffers.KeyValueResponse.KVResponse;

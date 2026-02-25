@@ -1,4 +1,4 @@
-package com.g7235289934.CPEN431.A7;
+package com.g23.CPEN431.A7;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -65,7 +65,7 @@ public class KVServer {
             DatagramSocket socket = new DatagramSocket(port);
 
             // Create and bootstrap hash ring
-            ConsistentHashRing hashRing = new ConsistentHashRing();
+            ConsistentHashRing hashRing = new ConsistentHashRing(myAddress);
             for (String node : nodes) {
                 hashRing.addNode(node);
             }

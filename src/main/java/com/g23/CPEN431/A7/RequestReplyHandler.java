@@ -1,4 +1,4 @@
-package com.g7235289934.CPEN431.A7;
+package com.g23.CPEN431.A7;
 
 import ca.NetSysLab.ProtocolBuffers.KeyValueRequest;
 import ca.NetSysLab.ProtocolBuffers.KeyValueResponse;
@@ -14,8 +14,8 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.Semaphore;
 
-import static com.g7235289934.CPEN431.A7.KVStore.ERROR_INTERNAL_FAILURE_BYTES;
-import static com.g7235289934.CPEN431.A7.KVStore.ERROR_UNRECOGNIZED_BYTES;
+import static com.g23.CPEN431.A7.KVStore.ERROR_INTERNAL_FAILURE_BYTES;
+import static com.g23.CPEN431.A7.KVStore.ERROR_UNRECOGNIZED_BYTES;
 
 // Ai was used to write this class
 public class RequestReplyHandler {
@@ -102,45 +102,7 @@ public class RequestReplyHandler {
         }
     }
 
-//    /**
-//     * Main loop - only receives packets, spawns threads for handling
-//     */
-//    public void start() {
-//        while (running) {
-//            try {
-//                // 1. Receive packet
-//                byte[] receiveBuffer = new byte[16000];
-//                DatagramPacket packet = new DatagramPacket(receiveBuffer, receiveBuffer.length);
-//                socket.receive(packet);
-//
-//                // 2. Copy data immediately
-//                byte[] packetData = new byte[packet.getLength()];
-//                System.arraycopy(packet.getData(), 0, packetData, 0, packet.getLength());
-//
-//                InetAddress clientAddress = packet.getAddress();
-//                int clientPort = packet.getPort();
-//
-//                // 3. Handle in thread pool (don't block receive loop!)
-//                requestExecutor.submit(() -> {
-//                    try {
-//                        requestLimit.acquire();
-//                        try {
-//                            handleRequest(packetData, clientAddress, clientPort);
-//                        } finally {
-//                            requestLimit.release();
-//                        }
-//                    } catch (InterruptedException e) {
-//                        Thread.currentThread().interrupt();
-//                    }
-//                });
-//
-//            } catch (IOException e) {
-//                if (running) {
-//                    e.printStackTrace();
-//                }
-//            }
-//        }
-//    }
+
 
     private void handleRequest(byte[] packetData, InetAddress clientAddress, int clientPort) {
         try {
@@ -457,3 +419,4 @@ public class RequestReplyHandler {
         }
     }
 }
+

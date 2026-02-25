@@ -1160,7 +1160,7 @@
 //    }
 //}
 
-package com.g7235289934.CPEN431.A7;
+package com.g23.CPEN431.A7;
 
 import java.io.IOException;
 import java.net.*;
@@ -1171,7 +1171,7 @@ import java.util.stream.Collectors;
 
 public class EpidemicMembership {
 
-    // === Adjusted Timing for faster detection during tests ===
+    // AI was used  ===
     private static final long PROTOCOL_INTERVAL_MS = 1000;
     private static final int SUSPECT_THRESHOLD = 30;       // 8s silence = Suspect
     private static final int DEAD_THRESHOLD = 60;        // 18s silence = Dead
