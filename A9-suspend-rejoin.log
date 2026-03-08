@@ -1,0 +1,545 @@
+CPEN 431 EVALUATION Client
+Assignment ID: 9
+Client Version: 1
+Current Time: Fri Feb 27 17:19:52 PST 2026
+Build Time: Thu Feb 26 10:00:19 PST 2026
+Process ID: 15368
+OS Version: Mac OS X 26.2 aarch64
+JVM Version: Homebrew OpenJDK 64-Bit Server VM 25.0.2
+Mode: TEST
+Secret Code: 7235289934
+Process Command: java -Xmx6g -jar a9_2026_eval_tests_v2.jar --secret-code 7235289934 --servers-list ./nodes.txt --only-suspend-rejoin
+
+[Info] Starting Node Suspend/Rejoin Tests
+
+[Info] Done building nodes' list.
+
+[Info] The deployment has 20 server nodes.
+
+Sending GETPID to all servers... 
+[Info] Server node localhost:5000 has process ID 15294.
+[Info] Server node localhost:5001 has process ID 15296.
+[Info] Server node localhost:5002 has process ID 15298.
+[Info] Server node localhost:5003 has process ID 15300.
+[Info] Server node localhost:5004 has process ID 15305.
+[Info] Server node localhost:5005 has process ID 15307.
+[Info] Server node localhost:5006 has process ID 15309.
+[Info] Server node localhost:5007 has process ID 15311.
+[Info] Server node localhost:5008 has process ID 15313.
+[Info] Server node localhost:5009 has process ID 15315.
+[Info] Server node localhost:5010 has process ID 15317.
+[Info] Server node localhost:5011 has process ID 15319.
+[Info] Server node localhost:5012 has process ID 15321.
+[Info] Server node localhost:5013 has process ID 15323.
+[Info] Server node localhost:5014 has process ID 15325.
+[Info] Server node localhost:5015 has process ID 15327.
+[Info] Server node localhost:5016 has process ID 15329.
+[Info] Server node localhost:5017 has process ID 15331.
+[Info] Server node localhost:5018 has process ID 15333.
+[Info] Server node localhost:5019 has process ID 15335.
+[ ... Completed in 0.061 seconds ]
+[OK]
+
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:5001 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5004 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5008 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5000 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5006 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5002 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5009 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5003 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5005 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5010 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5007 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5011 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5012 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5016 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5013 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5014 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5015 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5019 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5017 replied with membership count = 20 (expected count = 20)
+[Info] Server localhost:5018 replied with membership count = 20 (expected count = 20)
+[ ... Completed in 0.006 seconds ]
+[Ok] All servers returned the expected membership count (20)
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.004 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[Test isAlive] for localhost:5000
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.008 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+
+[ TEST Checksum verification ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+Checksum verification passed!
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.014 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.005 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Basic REMOVE (PUT -> GET -> REM -> GET). Value Length = 32 Bytes. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.006 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Double remove (PUT -> REM -> REM). Value Length = 32 Bytes. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.004 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Invalid Command. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.008 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> REM). Value length =  32 Bytes ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.007 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy Empty REMs (EMPTY -> REM -> REM) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.005 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> many PUT -> REM). Value length =  32 Bytes ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy Error Return Code (REM -> PUT -> REM) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.005 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy For PUTs (PUT1 -> PUT2 -> PUT1 -> GET2) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.012 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[TEST Invalid Key ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.014 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[TEST Invalid Value ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.013 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Multi Client Crash: PUT -> GET (closed loop) + REM -> WIPEOUT (closed loop) ]
+[Test isAlive]
+Test Passed. Server is ok.
+TEST_PASSED
+[ ... TEST Completed in 87.161 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+[ ... TEST Completed in 0.06 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.002 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Concurrent Store/Load v2; Stage 0; (Clients = 32, Limit = 40000 PUTs) ]
+Issuing PUTS ... 
+[DONE in 7.136s]
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; Of 40000 stored keys: 39996 SUCCESS, 4 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.01%
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; Total Value Size (MiB): 19.17258071899414 MiB.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; SUCCESS Response Count: 39996.0.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % SUCCESS: 99.99%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % FAILED (Not SUCCESS): 0.01%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % TIMEOUT: 0.01%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.99% Success.(90.0% minimum required).
+Confirming keys were stored correctly.
+Issuing GETs ... 
+[DONE in 7.201s]
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; Of 39996 stored keys: 39994 SUCCESS, 2 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.005000500050005001%
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; Total Value Size (MiB): 19.170774459838867 MiB.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; SUCCESS Response Count: 39994.0.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % SUCCESS: 99.99499949995%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % FAILED (Not SUCCESS): 0.005000500050005001%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % TIMEOUT: 0.005000500050005001%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] GETs % SUCCESS Ok: 99.99499949995% Success.(90.0% minimum required).
+Checking that 20 nodes are alive
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5001
+[Test isAlive] for localhost:5003
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5004
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5005
+[Test isAlive] for localhost:5007
+[Test isAlive] for localhost:5008
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5011
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5013
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5016
+[Test isAlive] for localhost:5017
+[Test isAlive] for localhost:5018
+[Test isAlive] for localhost:5019
+[ ... Completed in 0.004 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 14.351 seconds ]
+
+[Info] Preparing for Stage 1 of the Suspend Test
+[Info] To suspend 9 node(s) in Stage 1.
+[Info] Will suspend localhost:5004
+[Info] Will suspend localhost:5003
+[Info] Will suspend localhost:5013
+[Info] Will suspend localhost:5017
+[Info] Will suspend localhost:5016
+[Info] Will suspend localhost:5010
+[Info] Will suspend localhost:5008
+[Info] Will suspend localhost:5001
+[Info] Will suspend localhost:5007
+[Info] Will keep alive localhost:5019
+[Info] Will keep alive localhost:5015
+[Info] Will keep alive localhost:5002
+[Info] Will keep alive localhost:5009
+[Info] Will keep alive localhost:5018
+[Info] Will keep alive localhost:5006
+[Info] Will keep alive localhost:5014
+[Info] Will keep alive localhost:5005
+[Info] Will keep alive localhost:5000
+[Info] Will keep alive localhost:5012
+[Info] Will keep alive localhost:5011
+Waiting 10 seconds before suspending nodes
+[Info] Suspending 9 servers.
+[ ... Completed in 0.029 seconds ]
+Waiting 30 seconds after suspending nodes
+[Info] Stage 1 Scenario: Alive Nodes: 11. Dead Nodes: 9
+
+
+[ TEST Suspend Verify v2; Stage 1; Key Recovery; ]
+Checking that 9 nodes are suspended
+[Test isAlive] for localhost:5004
+[Test isAlive] for localhost:5003
+[Test isAlive] for localhost:5013
+[Test isAlive] for localhost:5016
+[Test isAlive] for localhost:5017
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5008
+[Test isAlive] for localhost:5001
+[Test isAlive] for localhost:5007
+[ ... Completed in 10.062 seconds ]
+Checking that 11 nodes are alive
+[Test isAlive] for localhost:5019
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5018
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5005
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5011
+[ ... Completed in 0.006 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:5019 replied with membership count = 11 (expected count = 11)
+[Info] Server localhost:5002 replied with membership count = 11 (expected count = 11)
+[Info] Server localhost:5006 replied with membership count = 11 (expected count = 11)
+[Info] Server localhost:5012 replied with membership count = 11 (expected count = 11)
+[Info] Server localhost:5011 replied with membership count = 11 (expected count = 11)
+[Info] Server localhost:5009 replied with membership count = 11 (expected count = 11)
+[Info] Server localhost:5000 replied with membership count = 11 (expected count = 11)
+[Info] Server localhost:5014 replied with membership count = 11 (expected count = 11)
+[Info] Server localhost:5005 replied with membership count = 11 (expected count = 11)
+[Info] Server localhost:5015 replied with membership count = 11 (expected count = 11)
+[Info] Server localhost:5018 replied with membership count = 11 (expected count = 11)
+[ ... Completed in 0.005 seconds ]
+[Ok] All servers returned the expected membership count (11)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 6.684s]
+[Info] Suspend Verify v2; Stage 1; Key Recovery; Of 39996 stored keys: 22147 SUCCESS, 3 TIMEOUT, 17846 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; Expected Key Loss: 45.0%. Actual Key Loss: 44.62696269626963%
+[Info] Suspend Verify v2; Stage 1; Key Recovery; Total Value Size (MiB): 10.656739234924316 MiB.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; SUCCESS Response Count: 22147.0.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % SUCCESS: 55.37303730373037%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % FAILED (Not SUCCESS): 44.62696269626963%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % TIMEOUT: 0.007500750075007501%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % KEY-NOT-FOUND: 44.61946194619462%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % ERROR-UID: 0.0%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % ERROR-OTHER: 0.0%.
+[Info] Minimum GET SUCCESS % Ok: 55.37303730373037% Success.(55.0% SUCCESS expected, 27.5% minimum required).
+TEST_PASSED
+[ ... TEST Completed in 16.761 seconds ]
+
+[Info] Preparing for Stage 2a of the Suspend/Resume Test
+[Info] Stage 2a Scenario: Alive Nodes: 11. Dead Nodes: 9
+
+[ TEST Concurrent Store/Load v2; Stage 2a; (Clients = 32, Limit = 20000 PUTs) ]
+Issuing PUTS ... 
+[DONE in 3.75s]
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; Of 20000 stored keys: 19997 SUCCESS, 3 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.015%
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; Total Value Size (MiB): 9.523029327392578 MiB.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; SUCCESS Response Count: 19997.0.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % SUCCESS: 99.985%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % FAILED (Not SUCCESS): 0.015%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % TIMEOUT: 0.015%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.985% Success.(90.0% minimum required).
+Confirming keys were stored correctly.
+Issuing GETs ... 
+[DONE in 3.941s]
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; Of 19997 stored keys: 19995 SUCCESS, 2 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.010001500225033755%
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; Total Value Size (MiB): 9.522597312927246 MiB.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; SUCCESS Response Count: 19995.0.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % SUCCESS: 99.98999849977497%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % FAILED (Not SUCCESS): 0.010001500225033755%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % TIMEOUT: 0.010001500225033755%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] GETs % SUCCESS Ok: 99.98999849977497% Success.(90.0% minimum required).
+Checking that 11 nodes are alive
+[Test isAlive] for localhost:5019
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5018
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5005
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5011
+[ ... Completed in 0.001 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 7.694 seconds ]
+
+[Info] Preparing for Stage 2b of the Suspend/Resume Test
+[Info] To resume 4 node(s) in Stage 2b.
+[Info] Will resume localhost:5008
+[Info] Will resume localhost:5017
+[Info] Will resume localhost:5003
+[Info] Will resume localhost:5001
+[Info] Will keep suspended localhost:5016
+[Info] Will keep suspended localhost:5004
+[Info] Will keep suspended localhost:5010
+[Info] Will keep suspended localhost:5007
+[Info] Will keep suspended localhost:5013
+Waiting 10 seconds before resuming nodes
+[Info] Resuming 4 servers.
+[ ... Completed in 0.025 seconds ]
+Waiting 60 seconds after resuming nodes
+[Info] Stage 2b Scenario: Alive Nodes: 15. Dead Nodes: 5
+
+
+[ TEST Suspend Verify v2; Stage 2b; Key Recovery; ]
+Checking that 5 nodes are suspended
+[Test isAlive] for localhost:5016
+[Test isAlive] for localhost:5004
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5007
+[Test isAlive] for localhost:5013
+[ ... Completed in 10.058 seconds ]
+Checking that 15 nodes are alive
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5018
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5019
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5005
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5011
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5008
+[Test isAlive] for localhost:5017
+[Test isAlive] for localhost:5003
+[Test isAlive] for localhost:5001
+[ ... Completed in 0.007 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:5006 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5002 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5015 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5014 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5018 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5009 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5019 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5000 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5005 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5011 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5012 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5008 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5017 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5003 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5001 replied with membership count = 15 (expected count = 15)
+[ ... Completed in 0.006 seconds ]
+[Ok] All servers returned the expected membership count (15)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 7.142s]
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; Of 39996 stored keys: 30133 SUCCESS, 1 TIMEOUT, 9862 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; Expected Key Loss: 25.0%. Actual Key Loss: 24.65996599659966%
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; Total Value Size (MiB): 14.476143836975098 MiB.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; SUCCESS Response Count: 30133.0.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % SUCCESS: 75.34003400340033%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % FAILED (Not SUCCESS): 24.65996599659966%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % TIMEOUT: 0.0025002500250025004%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % KEY-NOT-FOUND: 24.65746574657466%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % ERROR-UID: 0.0%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % ERROR-OTHER: 0.0%.
+[Info] Minimum GET SUCCESS % Ok: 75.34003400340033% Success.(75.0% SUCCESS expected, 37.5% minimum required).
+TEST_PASSED
+[ ... TEST Completed in 17.214 seconds ]
+
+[Info] Preparing for Stage 2c of the Suspend/Resume Test
+[Info] Stage 2c Scenario: Alive Nodes: 15. Dead Nodes: 5
+
+
+[ TEST Suspend Verify v2; Stage 2c; Key Recovery; ]
+Checking that 5 nodes are suspended
+[Test isAlive] for localhost:5016
+[Test isAlive] for localhost:5004
+[Test isAlive] for localhost:5010
+[Test isAlive] for localhost:5007
+[Test isAlive] for localhost:5013
+[ ... Completed in 10.056 seconds ]
+Checking that 15 nodes are alive
+[Test isAlive] for localhost:5015
+[Test isAlive] for localhost:5009
+[Test isAlive] for localhost:5006
+[Test isAlive] for localhost:5018
+[Test isAlive] for localhost:5002
+[Test isAlive] for localhost:5019
+[Test isAlive] for localhost:5000
+[Test isAlive] for localhost:5005
+[Test isAlive] for localhost:5014
+[Test isAlive] for localhost:5011
+[Test isAlive] for localhost:5012
+[Test isAlive] for localhost:5008
+[Test isAlive] for localhost:5017
+[Test isAlive] for localhost:5003
+[Test isAlive] for localhost:5001
+[ ... Completed in 0.006 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:5015 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5009 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5006 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5018 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5000 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5002 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5019 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5014 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5005 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5011 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5008 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5012 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5003 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5017 replied with membership count = 15 (expected count = 15)
+[Info] Server localhost:5001 replied with membership count = 15 (expected count = 15)
+[ ... Completed in 0.004 seconds ]
+[Ok] All servers returned the expected membership count (15)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 3.562s]
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; Of 19997 stored keys: 14606 SUCCESS, 2 TIMEOUT, 5389 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; Expected Key Loss: 0.0%. Actual Key Loss: 26.959043856578486%
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; Total Value Size (MiB): 6.94196891784668 MiB.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; SUCCESS Response Count: 14606.0.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % SUCCESS: 73.04095614342151%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % FAILED (Not SUCCESS): 26.959043856578486%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % TIMEOUT: 0.010001500225033755%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % KEY-NOT-FOUND: 26.949042356353452%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % ERROR-UID: 0.0%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % ERROR-OTHER: 0.0%.
+Error: too many failed keys during GETs! 73.04095614342151% Success.(100.0% SUCCESS expected, 90.0% minimum required).
+TEST_FAILED
+[Error] Suspend/Resume test failed at Stage 2c. Aborting.
+Test aborted!
+Testing completed in 282.128s

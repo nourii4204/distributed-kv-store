@@ -8,7 +8,8 @@ message KVRequest {
     optional bytes value = 3;
     optional int32 version = 4;
 
-    //Forwarding information
+    //Forwarding information - want to move this to the message instead
+
 
     optional bytes original_client_ip = 5;    // 4 bytes IPv4 address
     optional int32 original_client_port = 6;  // Client port

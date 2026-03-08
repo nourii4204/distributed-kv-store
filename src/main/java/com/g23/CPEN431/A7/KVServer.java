@@ -84,19 +84,31 @@ public class KVServer {
 //            NodeServer nodeServer = new NodeServer(port, store);
 //            nodeServer.start();
 
+            System.err.println("[KVServer] Before epidemic");
             try {
                 epidemic = new EpidemicMembership(myAddress, nodes, hashRing, port);
+                System.err.println("[KVServer] Epidemic created");
                 epidemic.start();
-//                System.out.println("[KVServer] Epidemic protocol started");
+                System.err.println("[KVServer] Epidemic started");
             } catch (IOException e) {
-                System.err.println("[KVServer] Failed to start epidemic: " + e.getMessage());
+                e.printStackTrace();
+                System.err.println("[KVServer] Failed: " + e);
+                System.exit(1);
+            } catch (Throwable e) {
+                e.printStackTrace();
+                System.err.println("[KVServer] Throwable: " + e);
                 System.exit(1);
             }
+            System.err.println("[KVServer] After epidemic");
 
             store.setShutdownTargets(handler, epidemic);
 
+            System.err.println("[KVServer] After storing");
+
             // Start handling requests
             handler.start();
+
+            Thread.currentThread().join();
 
         } catch (Exception e) {
             e.printStackTrace();
