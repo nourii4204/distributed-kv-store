@@ -1,4 +1,4 @@
-package com.g23.CPEN431.A7;
+package com.g23.CPEN431.A9;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -80,13 +80,16 @@ public class KVServer {
                     socket, requestCache, store, hashRing, myAddress
             );
 
+            MigrationManager migrationManager = new MigrationManager(myAddress, port, store);
+            migrationManager.start();
+
 //            // START TCP SERVER for receiving forwarded requests from other nodes
 //            NodeServer nodeServer = new NodeServer(port, store);
 //            nodeServer.start();
 
             System.err.println("[KVServer] Before epidemic");
             try {
-                epidemic = new EpidemicMembership(myAddress, nodes, hashRing, port);
+                epidemic = new EpidemicMembership(myAddress, nodes, hashRing, port, store, migrationManager);
                 System.err.println("[KVServer] Epidemic created");
                 epidemic.start();
                 System.err.println("[KVServer] Epidemic started");
@@ -104,6 +107,8 @@ public class KVServer {
             store.setShutdownTargets(handler, epidemic);
 
             System.err.println("[KVServer] After storing");
+
+
 
             // Start handling requests
             handler.start();

@@ -1,286 +1,8 @@
-//
-//
-//package com.g23.CPEN431.A7;
-//
-//import java.io.IOException;
-//import java.net.*;
-//import java.nio.ByteBuffer;
-//import java.util.*;
-//import java.util.concurrent.*;
-//import java.util.stream.Collectors;
-//
-//public class EpidemicMembership {
-//
-//    // AI was used  ===
-//    private static final long HEARTBEAT_INTERVAL = 200;
-//    private static final long PROTOCOL_INTERVAL_MS = 1000;
-//    private static final int SUSPECT_THRESHOLD =15;       // 8s silence = Suspect
-//    private static final int DEAD_THRESHOLD = 30;        // 18s silence = Dead
-//    private static final long STARTUP_GRACE_PERIOD_MS = 20000;
-//    private static final long DEFENSE_COOLDOWN_MS = 2000;
-//
-//    private static final byte MSG_GOSSIP = 0x05;
-//    private static final byte MSG_HEART = 0x06;
-////    private static final int GOSSIP_FANOUT = 8;
-//    private static final int GOSSIP_FANOUT = 7; //for 80 nodes
-//
-//    private enum State { ALIVE, SUSPECT, DEAD }
-//
-//    private static class MemberInfo {
-//        State state;
-//        int incarnation;
-//        int roundsSinceLastHeard;
-//        int gossipCount;
-//        final InetAddress cachedIp;
-//        final int port;
-//
-//        MemberInfo(String addr, State state, int incarnation) throws UnknownHostException {
-//            String[] parts = addr.split(":");
-//            this.cachedIp = InetAddress.getByName(parts[0]);
-//            this.port = Integer.parseInt(parts[1]) + 1000;
-//            this.state = state;
-//            this.incarnation = incarnation;
-//            this.roundsSinceLastHeard = 0;
-//            this.gossipCount = 0;
-//        }
-//    }
-//
-//    private final ConcurrentHashMap<String, MemberInfo> members = new ConcurrentHashMap<>();
-//    private final String myAddress;
-//    private final ConsistentHashRing hashRing;
-//    private final DatagramSocket socket;
-//
-//    private int myIncarnation = 0;
-//    private long lastDefenseTime = 0;
-//
-//    private final ScheduledExecutorService scheduler = Executors.newScheduledThreadPool(1);
-//    private volatile boolean running = false;
-//
-//    public EpidemicMembership(String myAddress, List<String> allNodes,
-//                              ConsistentHashRing hashRing, int udpPort) throws IOException {
-//        this.myAddress = myAddress;
-//        this.hashRing = hashRing;
-//        this.socket = new DatagramSocket(udpPort + 1000);
-//
-//        for (String node : allNodes) {
-//            if (!node.equals(myAddress)) {
-//                try {
-//                    members.put(node, new MemberInfo(node, State.ALIVE, 0));
-//                } catch (UnknownHostException e) {
-//                    System.err.println("[ERROR] DNS Resolve failed: " + node);
-//                }
-//            }
-//        }
-//    }
-//
-//    public void start() {
-//        running = true;
-//        Thread.ofVirtual().name("Gossip-Listener").start(this::listenLoop);
-//        scheduler.scheduleAtFixedRate(this::protocolRound, STARTUP_GRACE_PERIOD_MS,
-//                PROTOCOL_INTERVAL_MS, TimeUnit.MILLISECONDS);
-//    }
-//
-//    public void stop() {
-//        running = false;
-//        scheduler.shutdownNow();
-//        socket.close();
-//    }
-//
-//    private void protocolRound() {
-//        if (!running) return;
-//
-//        // The Optimization: Only gossip if there is someone to talk to
-//        // We check for > 1 because 'members' always contains 'myAddress'
-//        if (members.size() <= 1) {
-//            return;
-//        }
-//        try {
-//            int suspectCount = 0;
-//            int deadCount = 0;
-//
-//
-//
-//            for (Map.Entry<String, MemberInfo> entry : members.entrySet()) {
-//                String addr = entry.getKey();
-//                if (addr.equals(myAddress)) continue;
-//
-//                MemberInfo info = entry.getValue();
-//                info.roundsSinceLastHeard++;
-//
-//                // 1. Transition ALIVE -> SUSPECT
-//                if (info.state == State.ALIVE && info.roundsSinceLastHeard >= SUSPECT_THRESHOLD) {
-//                    info.state = State.SUSPECT;
-//                    info.gossipCount = 0; // Ensure we start gossiping this "news"
-//                    System.err.println("[DEBUG] " + addr + " is now SUSPECT (Missed " + info.roundsSinceLastHeard + " rounds)");
-//                }
-//
-//                // 2. Transition SUSPECT -> DEAD (This was the missing/broken part)
-//                // Use the DEAD_THRESHOLD explicitly here
-//                if (info.state == State.SUSPECT && info.roundsSinceLastHeard >= DEAD_THRESHOLD) {
-//                    info.state = State.DEAD;
-//                    info.gossipCount = 0; // Ensure we spread the "death" news
-//                    hashRing.removeNode(addr); // Actually update the ring!
-//                    System.err.println("[DEBUG] " + addr + " is now DEAD - Removed from Ring");
-//                }
-//
-//                // Statistics for your logs
-//                if (info.state == State.SUSPECT) suspectCount++;
-//                if (info.state == State.DEAD) deadCount++;
-//            }
-//
-//            // Print your Status line so you can see the Ring shrinking
-//            System.err.println(String.format("[STATUS] Me: %s | Ring: %d | Suspect: %d | Dead: %d",
-//                    myAddress, hashRing.getPhysicalNodeCount(), suspectCount, deadCount));
-//
-//            broadcastGossip();
-//        } catch (Exception e) {
-//            e.printStackTrace();
-//        }
-//    }
-//
-//    private void broadcastGossip() {
-//        ByteBuffer buf = ByteBuffer.allocate(4096);
-//        buf.put(MSG_GOSSIP);
-//        writeString(buf, myAddress);
-//        buf.putInt(myIncarnation);
-//
-//        // Gossip about nodes that changed state recently
-//        List<Map.Entry<String, MemberInfo>> gossipList = members.entrySet().stream()
-////                .filter(e -> e.getValue().state != State.ALIVE)
-//                .sorted((a,b) -> b.getValue().state.ordinal() - a.getValue().state.ordinal())
-//                .filter(e -> e.getValue().gossipCount < 30)
-//                .limit(40)
-//                .collect(Collectors.toList());
-//
-//        buf.putInt(gossipList.size());
-//        for (Map.Entry<String, MemberInfo> entry : gossipList) {
-//            MemberInfo info = entry.getValue();
-//            writeString(buf, entry.getKey());
-//            buf.put((byte) info.state.ordinal());
-//            buf.putInt(info.incarnation);
-//            info.gossipCount++;
-//        }
-//
-//        byte[] payload = Arrays.copyOf(buf.array(), buf.position());
-//
-//        // Target ALIVE or SUSPECT nodes
-//        List<MemberInfo> targets = members.values().stream()
-//                .filter(m -> m.state != State.DEAD)
-//                .collect(Collectors.toList());
-//        Collections.shuffle(targets);
-//
-//        int sent = 0;
-//        for (MemberInfo target : targets) {
-//            if (sent >= GOSSIP_FANOUT) break;
-//            sendDirect(target, payload);
-//            sent++;
-//        }
-//    }
-//
-//    private void listenLoop() {
-//        byte[] buffer = new byte[8192];
-//        while (running) {
-//            try {
-//                DatagramPacket packet = new DatagramPacket(buffer, buffer.length);
-//                socket.receive(packet);
-//                handleMessage(Arrays.copyOf(packet.getData(), packet.getLength()));
-//            } catch (Exception ignored) {}
-//        }
-//    }
-//
-//    private void handleMessage(byte[] data) {
-//        ByteBuffer buf = ByteBuffer.wrap(data);
-//        if (buf.get() != MSG_GOSSIP) return;
-//
-//        String senderAddr = readString(buf);
-//        int senderInc = buf.getInt();
-//        updateNodeState(senderAddr, State.ALIVE, senderInc);
-//
-//        int numEntries = buf.getInt();
-//        for (int i = 0; i < numEntries; i++) {
-//            String nodeAddr = readString(buf);
-//            State remoteState = State.values()[buf.get()];
-//            int remoteInc = buf.getInt();
-//
-//            if (nodeAddr.equals(myAddress)) {
-//                if (remoteState != State.ALIVE && remoteInc >= myIncarnation) {
-//                    myIncarnation = remoteInc + 1;
-//                    long now = System.currentTimeMillis();
-//                    if (now - lastDefenseTime > DEFENSE_COOLDOWN_MS) {
-//                        lastDefenseTime = now;
-//                        broadcastGossip();
-//                    }
-//                }
-//                continue;
-//            }
-//            updateNodeState(nodeAddr, remoteState, remoteInc);
-//        }
-//    }
-//
-//    private synchronized void updateNodeState(String addr, State remoteState, int remoteInc) {
-//        if (addr.equals(myAddress)) return; // Never update yourself from others' gossip
-//
-//        MemberInfo local = members.get(addr);
-//        if (local == null) return;
-//
-//        // Rule 1: Higher incarnation always wins
-//        // Rule 2: If incarnations are equal, DEAD > SUSPECT > ALIVE
-//        boolean isNewer = (remoteInc > local.incarnation) ||
-//                (remoteInc == local.incarnation && remoteState.ordinal() > local.state.ordinal());
-//
-//        if (isNewer) {
-//            State oldState = local.state;
-//            local.state = remoteState;
-//            local.incarnation = remoteInc;
-//            local.gossipCount = 0;
-//
-//            if (remoteState == State.ALIVE) {
-//                local.roundsSinceLastHeard = 0;
-//                if (oldState == State.DEAD) {
-//                    hashRing.addNode(addr);
-//                    local.gossipCount = 0;
-//                    System.err.println("[DEBUG] RECOVERED: " + addr);
-//                }
-//            } else if (remoteState == State.DEAD && oldState != State.DEAD) {
-//                hashRing.removeNode(addr);
-//                System.err.println("[DEBUG] MARKED DEAD FROM GOSSIP: " + addr);
-//            }
-//        } else if (remoteState == State.ALIVE && remoteInc == local.incarnation) {
-//            // This is a heartbeat for the current incarnation
-//            local.roundsSinceLastHeard = 0;
-//            if (local.state == State.SUSPECT) {
-//                local.state = State.ALIVE;
-//                System.err.println("[DEBUG] SUSPICION CLEARED: " + addr);
-//            }
-//        }
-//    }
-//
-//    private void sendDirect(MemberInfo target, byte[] data) {
-//        try {
-//            socket.send(new DatagramPacket(data, data.length, target.cachedIp, target.port));
-//        } catch (Exception ignored) {}
-//    }
-//
-//    private void writeString(ByteBuffer buf, String s) {
-//        byte[] b = s.getBytes();
-//        buf.putInt(b.length);
-//        buf.put(b);
-//    }
-//
-//    private String readString(ByteBuffer buf) {
-//        int len = buf.getInt();
-//        byte[] b = new byte[len];
-//        buf.get(b);
-//        return new String(b);
-//    }
-//}
-//
-//
-//
-//
-//
 
-package com.g23.CPEN431.A7;
+
+package com.g23.CPEN431.A9;
+
+import com.google.protobuf.ByteString;
 
 import java.io.IOException;
 import java.net.*;
@@ -307,7 +29,7 @@ public class EpidemicMembership {
 
     // ── Timing ────────────────────────────────────────────────────────────────
     private static final long HEARTBEAT_INTERVAL_MS   = 200;   // heartbeat cadence
-    private static final long PROTOCOL_INTERVAL_MS    = 1000;  // gossip round cadence
+    private static final long PROTOCOL_INTERVAL_MS    = 700;  // gossip round cadence
     private static final long STARTUP_GRACE_PERIOD_MS = 20000; // wait before starting
     private static final long DEFENSE_COOLDOWN_MS     = 2000;
 
@@ -329,6 +51,8 @@ public class EpidemicMembership {
 
     // ── Internal state ────────────────────────────────────────────────────────
     private enum NodeState { ALIVE, DEAD }
+
+
 
     private static class MemberInfo {
         volatile NodeState state;
@@ -371,6 +95,8 @@ public class EpidemicMembership {
     private final String             myAddress;
     private final ConsistentHashRing hashRing;
     private final DatagramSocket     socket;
+    private final KVStore          kvStore;
+    private final MigrationManager migrationManager;
 
     private volatile int  myIncarnation   = 0;
     private volatile long lastDefenseTime = 0;
@@ -387,12 +113,15 @@ public class EpidemicMembership {
 
     private volatile boolean running = false;
 
+    ;
     // ── Constructor ───────────────────────────────────────────────────────────
     public EpidemicMembership(String myAddress, List<String> allNodes,
-                              ConsistentHashRing hashRing, int udpPort) throws IOException {
+                              ConsistentHashRing hashRing, int udpPort, KVStore kvStore, MigrationManager migrationManager) throws IOException {
         this.myAddress = myAddress;
         this.hashRing  = hashRing;
         this.socket    = new DatagramSocket(udpPort + 1000);
+        this.kvStore           = kvStore;
+        this.migrationManager  = migrationManager;
 
         // Drain any stale packets from previous run
         socket.setSoTimeout(1);
@@ -711,8 +440,8 @@ public class EpidemicMembership {
                 if (info.state == NodeState.DEAD) {
                     info.state       = NodeState.ALIVE;
                     info.gossipCount = 0;
-                    hashRing.addNode(senderAddr);
-                    addRumor(senderAddr, NodeState.ALIVE, senderInc);
+                    recoverNode(senderAddr,  senderInc);
+//                    addRumor(senderAddr, NodeState.ALIVE, senderInc);
                     System.err.println("[DEBUG] RECOVERED (heartbeat): " + senderAddr);
                 }
             }
@@ -733,8 +462,8 @@ public class EpidemicMembership {
                 if (local.state == NodeState.DEAD) {
                     local.state       = NodeState.ALIVE;
                     local.gossipCount = 0;
-                    hashRing.addNode(addr);
-                    addRumor(addr, NodeState.ALIVE, remoteInc);
+                    recoverNode(addr, remoteInc);
+//                    addRumor(addr, NodeState.ALIVE, remoteInc);
                     System.err.println("[DEBUG] RECOVERED (gossip): " + addr);
                 }
             } else if (remoteState == NodeState.DEAD && local.state != NodeState.DEAD) {
@@ -756,8 +485,9 @@ public class EpidemicMembership {
         if (remoteState == NodeState.ALIVE) {
             local.roundsSinceLastHeard = 0;
             if (oldState == NodeState.DEAD) {
-                hashRing.addNode(addr);
-                addRumor(addr, NodeState.ALIVE, remoteInc);
+               recoverNode(addr, remoteInc);
+
+//                addRumor(addr, NodeState.ALIVE, remoteInc);
                 System.err.println("[DEBUG] RECOVERED (new inc): " + addr);
             }
         } else if (remoteState == NodeState.DEAD && oldState != NodeState.DEAD) {
@@ -787,5 +517,17 @@ public class EpidemicMembership {
         byte[] b = new byte[len];
         buf.get(b);
         return new String(b);
+    }
+
+    private void recoverNode(String addr, int incarnation) {
+        List<int[]> ranges = hashRing.addNodeAndGetMigrationRanges(addr);
+        addRumor(addr, NodeState.ALIVE, incarnation);
+        if (!ranges.isEmpty()) {
+            Map<ByteString, byte[]> toMigrate = kvStore.getKeysInRanges(ranges);
+            if (!toMigrate.isEmpty()) {
+                Thread.ofVirtual().start(() ->
+                        migrationManager.migrate(addr, toMigrate));
+            }
+        }
     }
 }

@@ -1,9 +1,11 @@
-package com.g23.CPEN431.A7;
+package com.g23.CPEN431.A9;
 
 
 import com.google.common.hash.HashFunction;
 import com.google.common.hash.Hashing;
 import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
 
@@ -53,6 +55,32 @@ public class ConsistentHashRing {
         }
 //        System.out.println("[HashRing] Added node " + physicalNode +
 //                " with " + VNODES_PER_NODE + " virtual nodes");
+    }
+
+    //now for rejoins
+    public synchronized List<int[]> addNodeAndGetMigrationRanges(String physicalNode) {
+        List<int[]> ranges = new ArrayList<>();
+
+        for (int i = 0; i < VNODES_PER_NODE; i++) {
+            String vnodeName = physicalNode + "#vnode" + i;
+            int vnodeHash = Hashing.murmur3_32_fixed()
+                    .hashString(vnodeName, StandardCharsets.UTF_8)
+                    .asInt();
+
+            // Before inserting: am I the current successor for this position?
+            Map.Entry<Integer, String> successor = ring.ceilingEntry(vnodeHash);
+            if (successor == null) successor = ring.firstEntry();
+
+            if (successor != null && successor.getValue().equals(myAddress)) {
+                Map.Entry<Integer, String> pred = ring.lowerEntry(vnodeHash);
+                int predHash = (pred == null) ? ring.lastKey() : pred.getKey();
+                ranges.add(new int[]{predHash + 1, vnodeHash});
+            }
+
+            ring.put(vnodeHash, physicalNode);
+        }
+
+        return ranges;
     }
 
 
@@ -173,4 +201,6 @@ public class ConsistentHashRing {
     public synchronized int  getPhysicalNodeCount() {
         return (int) ring.values().stream().distinct().count();
     }
+
+
 }
