@@ -61,8 +61,8 @@ public class KVServer {
             // Get PID and pass it to the KV store
             long pid = ProcessHandle.current().pid();
 
-            // Create UDP socket
-            DatagramSocket socket = new DatagramSocket(port);
+
+
 
             // Create and bootstrap hash ring
             ConsistentHashRing hashRing = new ConsistentHashRing(myAddress);
@@ -77,7 +77,7 @@ public class KVServer {
 
             // Pass hashRing and myAddress to handler for routing
             RequestReplyHandler handler = new RequestReplyHandler(
-                    socket, requestCache, store, hashRing, myAddress
+                     requestCache, store, hashRing, myAddress
             );
 
             MigrationManager migrationManager = new MigrationManager(myAddress, port, store);
