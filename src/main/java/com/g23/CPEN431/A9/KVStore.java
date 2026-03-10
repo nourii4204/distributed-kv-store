@@ -5,6 +5,7 @@ import ca.NetSysLab.ProtocolBuffers.KeyValueResponse.KVResponse;
 import com.google.common.hash.HashFunction;
 import com.google.common.hash.Hashing;
 import com.google.protobuf.ByteString;
+import com.google.protobuf.UnsafeByteOperations;
 
 import java.util.HashMap;
 import java.util.List;
@@ -21,7 +22,7 @@ public class KVStore {
 
     private static final int MAX_KEY_SIZE = 32;
     private static final int MAX_VALUE_SIZE = 10000;
-    private static final long MAX_KVSTORE_MEMORY = 40 * 1024 * 1024;
+    private static final long MAX_KVSTORE_MEMORY = 44 * 1024 * 1024;
 
     // Pre-built response objects (reused to avoid allocations)
     private static final KVResponse ERROR_NON_EXISTENT =
@@ -45,6 +46,11 @@ public class KVStore {
     // Pre-serialized byte arrays for common responses
     public static final byte[] ERROR_INTERNAL_FAILURE_BYTES = ERROR_INTERNAL_FAILURE.toByteArray();
     public static final byte[] ERROR_UNRECOGNIZED_BYTES = ERROR_UNRECOGNIZED.toByteArray();
+    public static final byte[] SUCCESS_BYTES = SUCCESS.toByteArray();
+    public static final byte[] ERROR_NON_EXISTENT_BYTES = ERROR_NON_EXISTENT.toByteArray();
+    public static final byte[] ERROR_OUT_OF_SPACE_BYTES = ERROR_OUT_OF_SPACE.toByteArray();
+    public static final byte[] ERROR_INVALID_KEY_BYTES = ERROR_INVALID_KEY.toByteArray();
+    public static final byte[] ERROR_INVALID_VALUE_BYTES = ERROR_INVALID_VALUE.toByteArray();
 
 
     private final ConcurrentHashMap<ByteString, byte[]> store;
@@ -78,143 +84,72 @@ public class KVStore {
 
     }
 
-//        /**
-//         * Process request - handles both routing and execution
-//         * @param payload Raw KVRequest bytes
-//         * @return Raw KVResponse bytes
-//         */
-//        public byte[] processRequest(byte[] payload) {
-//
-//            try {
-//                KVRequest request = KVRequest.parseFrom(payload);
-//                int command = request.getCommand();
-//
-//                // Commands that are always local (no routing)
-//                if (command == 0x04 || // Shutdown
-//                        command == 0x05 || // Wipeout
-//                        command == 0x06 || // IsAlive
-//                        command == 0x07 || // GetPID
-//                        command == 0x08) { // GetMembershipCount
-//
-//                    byte[] response = processLocalRequest(request, command);
-//                    // Prepend "not forwarded" flag (0)
-//                    return prependFlag(response, false);
-//                }
-//
-//                // Commands that need routing: PUT/GET/REMOVE
-//                if (command == 0x01 || command == 0x02 || command == 0x03) {
-//
-//                    if (!request.hasKey()) {
-//                        byte[] response = processLocalRequest(request, command);
-//                        return prependFlag(response, false);
-//                    }
-//
-//                    // Check ownership
-//                    ByteString key = request.getKey();
-//                    String responsibleNode = hashRing.getNode(key.toByteArray());
-//
-//                    if (responsibleNode.equals(myAddress)) {
-//                        // I own this key - process locally
-//                        byte[] response = processLocalRequest(request, command);
-//                        return prependFlag(response, false);  // NOT forwarded
-//                    } else {
-//                        // Forward to responsible node
-//                        byte[] response = null;   // WAS forwarded
-//                    }
-//                }
-//
-//                // Unknown command
-//                return prependFlag(ERROR_UNRECOGNIZED_BYTES, false);
-//
-//            } catch (InvalidProtocolBufferException e) {
-//                return prependFlag(ERROR_INTERNAL_FAILURE_BYTES, false);
-//            } catch (Exception e) {
-//                return prependFlag(ERROR_INTERNAL_FAILURE_BYTES, false);
-//            }
-//        }
-//
-//    // Helper method to prepend flag byte
-//    private byte[] prependFlag(byte[] response, boolean wasForwarded) {
-//        byte[] result = new byte[response.length + 1];
-//        result[0] = (byte) (wasForwarded ? 1 : 0);
-//        System.arraycopy(response, 0, result, 1, response.length);
-//        return result;
-//    }
-
 
     /**
      * Process request locally (I own this key or special command)
      */
+//    public byte[] processLocalRequest(KVRequest request, int command) {
+//        switch (command) {
+//            case 0x01:
+//                return handlePut(request).toByteArray();  // ← Just return directly!
+//
+//            case 0x02:
+//                return handleGet(request).toByteArray();
+//
+//            case 0x03:
+//                return handleRemove(request).toByteArray();
+//
+//            case 0x04:
+//                return handleShutdown().toByteArray();
+//
+//            case 0x05:
+//                handleWipeout();
+//                return KVResponse.newBuilder().setErrCode(0x00).build().toByteArray();
+//
+//            case 0x06:
+//                return KVResponse.newBuilder().setErrCode(0x00).build().toByteArray();
+//
+//            case 0x07:
+//                return handleGetPID().toByteArray();
+//
+//            case 0x08:
+//                return handleGetMembershipCount().toByteArray();
+//
+//            default:
+//                return KVResponse.newBuilder().setErrCode(0x05).build().toByteArray();
+//        }
+//    }
+
     public byte[] processLocalRequest(KVRequest request, int command) {
         switch (command) {
-            case 0x01:
-                return handlePut(request).toByteArray();  // ← Just return directly!
-
-            case 0x02:
-                return handleGet(request).toByteArray();
-
-            case 0x03:
-                return handleRemove(request).toByteArray();
-
-            case 0x04:
-                return handleShutdown().toByteArray();
-
-            case 0x05:
-                handleWipeout();
-                return KVResponse.newBuilder().setErrCode(0x00).build().toByteArray();
-
-            case 0x06:
-                return KVResponse.newBuilder().setErrCode(0x00).build().toByteArray();
-
-            case 0x07:
-                return handleGetPID().toByteArray();
-
-            case 0x08:
-                return handleGetMembershipCount().toByteArray();
-
-            default:
-                return KVResponse.newBuilder().setErrCode(0x05).build().toByteArray();
+            case 0x01: return handlePut(request);
+            case 0x02: return handleGet(request);
+            case 0x03: return handleRemove(request);
+            case 0x04: return handleShutdown().toByteArray();
+            case 0x05: handleWipeout(); return SUCCESS_BYTES;
+            case 0x06: return SUCCESS_BYTES;
+            case 0x07: return handleGetPID().toByteArray();
+            case 0x08: return handleGetMembershipCount().toByteArray();
+            default:   return ERROR_UNRECOGNIZED_BYTES;
         }
     }
 
-//    /**
-//     * Forward request to another node via UDP
-//     */
-//    private  byte[] forwardRequest(String targetNode, byte[] payload) {
-//        try {
-//
-//
-////            // Simple protocol: just send raw KVRequest bytes, get raw KVResponse bytes
-////            String[] parts = targetNode.split(":");
-////            InetAddress address = InetAddress.getByName(parts[0]);
-////            int udpClientPort = Integer.parseInt(parts[1]);
-////            NodeConnection nodeConnect = new NodeConnection(address, udpClientPort);
-////            byte[] response = nodeConnect.run(payload);
-//
-//
-//
-//            return null;
-//
-//        } catch (Exception e) {
-//            System.err.println("[KVStore] Forward failed: " + e.getMessage());
-//            return ERROR_INTERNAL_FAILURE_BYTES;
-//        }
-//    }
+
 
     /**
      * Handle PUT - prepend 4-byte version to value
      */
-    private KVResponse handlePut(KVRequest request) {
-        if (!request.hasKey()) return ERROR_INVALID_KEY;
-        if (!request.hasValue()) return ERROR_INVALID_VALUE;
+    private byte[] handlePut(KVRequest request) {
+        if (!request.hasKey()) return ERROR_INVALID_KEY_BYTES;
+        if (!request.hasValue()) return ERROR_INVALID_VALUE_BYTES;
 
         ByteString key = request.getKey();
         ByteString value = request.getValue();
         int keySize = key.size();
         int valueSize = value.size();
 
-        if (keySize == 0 || keySize > MAX_KEY_SIZE) return ERROR_INVALID_KEY;
-        if (valueSize > MAX_VALUE_SIZE) return ERROR_INVALID_VALUE;
+        if (keySize == 0 || keySize > MAX_KEY_SIZE) return ERROR_INVALID_KEY_BYTES;
+        if (valueSize > MAX_VALUE_SIZE) return ERROR_INVALID_VALUE_BYTES;
 
         int version = request.hasVersion() ? request.getVersion() : 0;
 
@@ -252,40 +187,33 @@ public class KVStore {
             return newStoredValue;
         });
 
-        if (outOfSpace[0]) return ERROR_OUT_OF_SPACE;
-        return SUCCESS;
+        if (outOfSpace[0]) return ERROR_OUT_OF_SPACE_BYTES;
+        return SUCCESS_BYTES;
     }
 
     /**
      * Handle GET - extract version and value with zero-copy optimization
      */
-    private KVResponse handleGet(KVRequest request) {
-        if (!request.hasKey()) return ERROR_INVALID_KEY;
+    private byte[] handleGet(KVRequest request) {
+        if (!request.hasKey()) return ERROR_INVALID_KEY_BYTES;
 
         ByteString key = request.getKey();
         int keySize = key.size();
 
         if (keySize == 0 || keySize > MAX_KEY_SIZE) {
-            return ERROR_INVALID_KEY;
+            return ERROR_INVALID_KEY_BYTES;
         }
         if (request.hasValue()) {
-            return ERROR_INVALID_VALUE;
+            return ERROR_INVALID_VALUE_BYTES;
         }
 
         byte[] storedValue = store.get(key);
 
         if (storedValue == null) {
-            return ERROR_NON_EXISTENT;
+            return ERROR_NON_EXISTENT_BYTES;
         }
 
-//        // DEBUG
-//        System.err.println("[GET] Stored value length: " + storedValue.length +
-//                ", first bytes: " + String.format("0x%02X 0x%02X 0x%02X 0x%02X 0x%02X",
-//                storedValue[0] & 0xFF,
-//                storedValue[1] & 0xFF,
-//                storedValue[2] & 0xFF,
-//                storedValue[3] & 0xFF,
-//                storedValue.length > 4 ? storedValue[4] & 0xFF : 0));
+
 
         // Extract version (first 4 bytes)
         int version = ((storedValue[0] & 0xFF) << 24) |
@@ -294,7 +222,8 @@ public class KVStore {
                 (storedValue[3] & 0xFF);
 
 
-        ByteString value = ByteString.copyFrom(storedValue, 4, storedValue.length - 4);
+//        ByteString value = ByteString.copyFrom(storedValue, 4, storedValue.length - 4);
+        ByteString value = UnsafeByteOperations.unsafeWrap(storedValue, 4, storedValue.length - 4);
 
 
 
@@ -302,67 +231,39 @@ public class KVStore {
                 .setErrCode(0x00)
                 .setValue(value)
                 .setVersion(version)
-                .build();
+                .build()
+                .toByteArray();
     }
 
     /**
      * Handle REMOVE
      */
-    private synchronized KVResponse handleRemove(KVRequest request) {
-        if (!request.hasKey()) return ERROR_INVALID_KEY;
+    private byte[] handleRemove(KVRequest request) {
+        if (!request.hasKey()) return ERROR_INVALID_KEY_BYTES;
 
         ByteString key = request.getKey();
         int keySize = key.size();
 
         if (keySize == 0 || keySize > MAX_KEY_SIZE) {
-            return ERROR_INVALID_KEY;
+            return ERROR_INVALID_KEY_BYTES;
         }
         if (request.hasValue()) {
-            return ERROR_INVALID_VALUE;
+            return ERROR_INVALID_VALUE_BYTES;
         }
 
         byte[] removed = store.remove(key);
 
         if (removed == null) {
-            return ERROR_NON_EXISTENT;
+            return ERROR_NON_EXISTENT_BYTES;
         }
 
         long freedMemory = keySize + removed.length + 48;
         kvStoreMemoryUsed.addAndGet(-freedMemory);
 
-        return SUCCESS;
+        return SUCCESS_BYTES;
     }
 
-//    private KVResponse handleShutdown() {
-//        System.err.println("[SHUTDOWN] Received at " + System.currentTimeMillis());
-//        System.err.flush();
-//
-//        // Test if we can even spawn a thread
-//        Thread testThread = new Thread(() -> {
-//            System.err.println("[SHUTDOWN] Thread started!");
-//            System.err.flush();
-//
-//            for (int i = 5; i > 0; i--) {
-//                System.err.println("[SHUTDOWN] Exiting in " + i + "...");
-//                System.err.flush();
-//                try { Thread.sleep(200); } catch (Exception e) {}
-//            }
-//
-//            System.err.println("[SHUTDOWN] Calling System.exit(0) NOW");
-//            System.err.flush();
-//            System.exit(0);
-//
-//            System.err.println("[SHUTDOWN] This should NEVER print!");
-//            System.err.flush();
-//        });
-//        testThread.setDaemon(false);
-//        testThread.start();
-//
-//        System.err.println("[SHUTDOWN] Thread spawned, returning SUCCESS");
-//        System.err.flush();
-//
-//        return SUCCESS;
-//    }
+
 
     private KVResponse handleShutdown() {
 //        new Thread(() -> {
@@ -430,13 +331,22 @@ public class KVStore {
         }
     }
 
-    public void bulkPut(Map<ByteString, byte[]> entries) {
-        for (Map.Entry<ByteString, byte[]> entry : entries.entrySet()) {
+//    public void bulkPut(Map<ByteString, byte[]> entries) {
+//        for (Map.Entry<ByteString, byte[]> entry : entries.entrySet()) {
+//            long newSize = entry.getKey().size() + entry.getValue().length + 48;
+//            store.putIfAbsent(entry.getKey(), entry.getValue());
+//            kvStoreMemoryUsed.addAndGet(newSize);
+//        }
+//    }
+public void bulkPut(Map<ByteString, byte[]> entries) {
+    for (Map.Entry<ByteString, byte[]> entry : entries.entrySet()) {
+        byte[] existing = store.putIfAbsent(entry.getKey(), entry.getValue());
+        if (existing == null) {
             long newSize = entry.getKey().size() + entry.getValue().length + 48;
-            store.putIfAbsent(entry.getKey(), entry.getValue());
             kvStoreMemoryUsed.addAndGet(newSize);
         }
     }
+}
 
     public void removeKeys(Set<ByteString> keys) {
         for (ByteString key : keys) {

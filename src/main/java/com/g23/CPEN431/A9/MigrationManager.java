@@ -38,9 +38,9 @@ public class MigrationManager {
 
     // ── Constants ─────────────────────────────────────────────────────────────
     private static final int  MIGRATION_PORT_OFFSET  = 2000;
-    private static final int  MAX_POOL_SIZE          = 5;
-    private static final int  CONNECTION_TIMEOUT_MS  = 3000;
-    private static final int  SOCKET_READ_TIMEOUT_MS = 5000;
+    private static final int  MAX_POOL_SIZE          = 10;
+    private static final int  CONNECTION_TIMEOUT_MS  = 5000;
+    private static final int  SOCKET_READ_TIMEOUT_MS = 15000;
     private static final long MIGRATION_CACHE_TTL_MS = 30_000;
 
     // ── Message types ─────────────────────────────────────────────────────────

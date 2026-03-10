@@ -1,0 +1,3501 @@
+CPEN 431 EVALUATION Client
+Assignment ID: 9
+Client Version: 1
+Current Time: Tue Mar 10 20:51:03 UTC 2026
+Build Time: Tue Mar 10 19:51:10 UTC 2026
+Process ID: 17559
+OS Version: Linux 6.8.0-1046-aws aarch64
+JVM Version: Ubuntu OpenJDK 64-Bit Server VM 25.0.2+10-Ubuntu-122.04
+Mode: SUBMIT
+Secret Code: 8693453033
+Process Command: java -Xmx12g -jar ../upload/client.jar --servers-list ../upload/client.list --submit --secret-code=8693453033
+
+[Info] Done building nodes' list.
+[Info] Starting A9 Tests
+
+[Info] Correct submission information.
+[Info] Checking if the test client is running on AWS
+[Info] Detected instance type: c8g.8xlarge
+
+
+[Info] The deployment has 80 server nodes.
+
+[Info] Checking SSH connectivity to deployed servers ...
+Hosts to check: 54.177.50.147
+Checking SSH access to 54.177.50.147
+[Info] All SSH checks passed!
+
+[Info] Checking server deployment.
+Deployment information:
+c8g.8xlarge 
+ Ubuntu 22.04.5 LTS 
+ qdisc netem 8001: root refcnt 2 limit 1000 delay 5ms loss 0.25% 
+ qdisc netem 8002: root refcnt 33 limit 1000 delay 5ms loss 0.25% 
+ net-tools 1.60+git20181103.0eebece-1ubuntu5.4
+
+Sending GET PID to all servers (v2) ... 
+>>> Server node  54.177.50.147:12000 GETPID from server returned PID = 51280
+>>> Server node  54.177.50.147:12001 GETPID from server returned PID = 51317
+>>> Server node  54.177.50.147:12002 GETPID from server returned PID = 51404
+>>> Server node  54.177.50.147:12003 GETPID from server returned PID = 51466
+>>> Server node  54.177.50.147:12004 GETPID from server returned PID = 51527
+>>> Server node  54.177.50.147:12005 GETPID from server returned PID = 51588
+>>> Server node  54.177.50.147:12006 GETPID from server returned PID = 51650
+>>> Server node  54.177.50.147:12007 GETPID from server returned PID = 51712
+>>> Server node  54.177.50.147:12008 GETPID from server returned PID = 51774
+>>> Server node  54.177.50.147:12009 GETPID from server returned PID = 51836
+>>> Server node  54.177.50.147:12010 GETPID from server returned PID = 51900
+>>> Server node  54.177.50.147:12011 GETPID from server returned PID = 51962
+>>> Server node  54.177.50.147:12012 GETPID from server returned PID = 52025
+>>> Server node  54.177.50.147:12013 GETPID from server returned PID = 52090
+>>> Server node  54.177.50.147:12014 GETPID from server returned PID = 52153
+>>> Server node  54.177.50.147:12015 GETPID from server returned PID = 52215
+>>> Server node  54.177.50.147:12016 GETPID from server returned PID = 52277
+>>> Server node  54.177.50.147:12017 GETPID from server returned PID = 52339
+>>> Server node  54.177.50.147:12018 GETPID from server returned PID = 52401
+>>> Server node  54.177.50.147:12019 GETPID from server returned PID = 52463
+>>> Server node  54.177.50.147:12020 GETPID from server returned PID = 52499
+>>> Server node  54.177.50.147:12021 GETPID from server returned PID = 52585
+>>> Server node  54.177.50.147:12022 GETPID from server returned PID = 52646
+>>> Server node  54.177.50.147:12023 GETPID from server returned PID = 52682
+>>> Server node  54.177.50.147:12024 GETPID from server returned PID = 52770
+>>> Server node  54.177.50.147:12025 GETPID from server returned PID = 52806
+>>> Server node  54.177.50.147:12026 GETPID from server returned PID = 52894
+>>> Server node  54.177.50.147:12027 GETPID from server returned PID = 52958
+>>> Server node  54.177.50.147:12028 GETPID from server returned PID = 53019
+>>> Server node  54.177.50.147:12029 GETPID from server returned PID = 53082
+>>> Server node  54.177.50.147:12030 GETPID from server returned PID = 53144
+>>> Server node  54.177.50.147:12031 GETPID from server returned PID = 53206
+>>> Server node  54.177.50.147:12032 GETPID from server returned PID = 53269
+>>> Server node  54.177.50.147:12033 GETPID from server returned PID = 53331
+>>> Server node  54.177.50.147:12034 GETPID from server returned PID = 53393
+>>> Server node  54.177.50.147:12035 GETPID from server returned PID = 53429
+>>> Server node  54.177.50.147:12036 GETPID from server returned PID = 53518
+>>> Server node  54.177.50.147:12037 GETPID from server returned PID = 53580
+>>> Server node  54.177.50.147:12038 GETPID from server returned PID = 53642
+>>> Server node  54.177.50.147:12039 GETPID from server returned PID = 53678
+>>> Server node  54.177.50.147:12040 GETPID from server returned PID = 53740
+>>> Server node  54.177.50.147:12041 GETPID from server returned PID = 53828
+>>> Server node  54.177.50.147:12042 GETPID from server returned PID = 53891
+>>> Server node  54.177.50.147:12043 GETPID from server returned PID = 53952
+>>> Server node  54.177.50.147:12044 GETPID from server returned PID = 54014
+>>> Server node  54.177.50.147:12045 GETPID from server returned PID = 54076
+>>> Server node  54.177.50.147:12046 GETPID from server returned PID = 54138
+>>> Server node  54.177.50.147:12047 GETPID from server returned PID = 54200
+>>> Server node  54.177.50.147:12048 GETPID from server returned PID = 54263
+>>> Server node  54.177.50.147:12049 GETPID from server returned PID = 54325
+>>> Server node  54.177.50.147:12050 GETPID from server returned PID = 54386
+>>> Server node  54.177.50.147:12051 GETPID from server returned PID = 54449
+>>> Server node  54.177.50.147:12052 GETPID from server returned PID = 54510
+>>> Server node  54.177.50.147:12053 GETPID from server returned PID = 54573
+>>> Server node  54.177.50.147:12054 GETPID from server returned PID = 54635
+>>> Server node  54.177.50.147:12055 GETPID from server returned PID = 54698
+>>> Server node  54.177.50.147:12056 GETPID from server returned PID = 54760
+>>> Server node  54.177.50.147:12057 GETPID from server returned PID = 54822
+>>> Server node  54.177.50.147:12058 GETPID from server returned PID = 54883
+>>> Server node  54.177.50.147:12059 GETPID from server returned PID = 54945
+>>> Server node  54.177.50.147:12060 GETPID from server returned PID = 54981
+>>> Server node  54.177.50.147:12061 GETPID from server returned PID = 55071
+>>> Server node  54.177.50.147:12062 GETPID from server returned PID = 55134
+>>> Server node  54.177.50.147:12063 GETPID from server returned PID = 55196
+>>> Server node  54.177.50.147:12064 GETPID from server returned PID = 55257
+>>> Server node  54.177.50.147:12065 GETPID from server returned PID = 55319
+>>> Server node  54.177.50.147:12066 GETPID from server returned PID = 55380
+>>> Server node  54.177.50.147:12067 GETPID from server returned PID = 55442
+>>> Server node  54.177.50.147:12068 GETPID from server returned PID = 55478
+>>> Server node  54.177.50.147:12069 GETPID from server returned PID = 55566
+>>> Server node  54.177.50.147:12070 GETPID from server returned PID = 55628
+>>> Server node  54.177.50.147:12071 GETPID from server returned PID = 55690
+>>> Server node  54.177.50.147:12072 GETPID from server returned PID = 55751
+>>> Server node  54.177.50.147:12073 GETPID from server returned PID = 55813
+>>> Server node  54.177.50.147:12074 GETPID from server returned PID = 55875
+>>> Server node  54.177.50.147:12075 GETPID from server returned PID = 55938
+>>> Server node  54.177.50.147:12076 GETPID from server returned PID = 56000
+>>> Server node  54.177.50.147:12077 GETPID from server returned PID = 56036
+>>> Server node  54.177.50.147:12078 GETPID from server returned PID = 56126
+>>> Server node  54.177.50.147:12079 GETPID from server returned PID = 56188
+>>> Server node 54.177.50.147:12000 has process ID 51280.
+>>> Server node 54.177.50.147:12001 has process ID 51317.
+>>> Server node 54.177.50.147:12002 has process ID 51404.
+>>> Server node 54.177.50.147:12003 has process ID 51466.
+>>> Server node 54.177.50.147:12004 has process ID 51527.
+>>> Server node 54.177.50.147:12005 has process ID 51588.
+>>> Server node 54.177.50.147:12006 has process ID 51650.
+>>> Server node 54.177.50.147:12007 has process ID 51712.
+>>> Server node 54.177.50.147:12008 has process ID 51774.
+>>> Server node 54.177.50.147:12009 has process ID 51836.
+>>> Server node 54.177.50.147:12010 has process ID 51900.
+>>> Server node 54.177.50.147:12011 has process ID 51962.
+>>> Server node 54.177.50.147:12012 has process ID 52025.
+>>> Server node 54.177.50.147:12013 has process ID 52090.
+>>> Server node 54.177.50.147:12014 has process ID 52153.
+>>> Server node 54.177.50.147:12015 has process ID 52215.
+>>> Server node 54.177.50.147:12016 has process ID 52277.
+>>> Server node 54.177.50.147:12017 has process ID 52339.
+>>> Server node 54.177.50.147:12018 has process ID 52401.
+>>> Server node 54.177.50.147:12019 has process ID 52463.
+>>> Server node 54.177.50.147:12020 has process ID 52499.
+>>> Server node 54.177.50.147:12021 has process ID 52585.
+>>> Server node 54.177.50.147:12022 has process ID 52646.
+>>> Server node 54.177.50.147:12023 has process ID 52682.
+>>> Server node 54.177.50.147:12024 has process ID 52770.
+>>> Server node 54.177.50.147:12025 has process ID 52806.
+>>> Server node 54.177.50.147:12026 has process ID 52894.
+>>> Server node 54.177.50.147:12027 has process ID 52958.
+>>> Server node 54.177.50.147:12028 has process ID 53019.
+>>> Server node 54.177.50.147:12029 has process ID 53082.
+>>> Server node 54.177.50.147:12030 has process ID 53144.
+>>> Server node 54.177.50.147:12031 has process ID 53206.
+>>> Server node 54.177.50.147:12032 has process ID 53269.
+>>> Server node 54.177.50.147:12033 has process ID 53331.
+>>> Server node 54.177.50.147:12034 has process ID 53393.
+>>> Server node 54.177.50.147:12035 has process ID 53429.
+>>> Server node 54.177.50.147:12036 has process ID 53518.
+>>> Server node 54.177.50.147:12037 has process ID 53580.
+>>> Server node 54.177.50.147:12038 has process ID 53642.
+>>> Server node 54.177.50.147:12039 has process ID 53678.
+>>> Server node 54.177.50.147:12040 has process ID 53740.
+>>> Server node 54.177.50.147:12041 has process ID 53828.
+>>> Server node 54.177.50.147:12042 has process ID 53891.
+>>> Server node 54.177.50.147:12043 has process ID 53952.
+>>> Server node 54.177.50.147:12044 has process ID 54014.
+>>> Server node 54.177.50.147:12045 has process ID 54076.
+>>> Server node 54.177.50.147:12046 has process ID 54138.
+>>> Server node 54.177.50.147:12047 has process ID 54200.
+>>> Server node 54.177.50.147:12048 has process ID 54263.
+>>> Server node 54.177.50.147:12049 has process ID 54325.
+>>> Server node 54.177.50.147:12050 has process ID 54386.
+>>> Server node 54.177.50.147:12051 has process ID 54449.
+>>> Server node 54.177.50.147:12052 has process ID 54510.
+>>> Server node 54.177.50.147:12053 has process ID 54573.
+>>> Server node 54.177.50.147:12054 has process ID 54635.
+>>> Server node 54.177.50.147:12055 has process ID 54698.
+>>> Server node 54.177.50.147:12056 has process ID 54760.
+>>> Server node 54.177.50.147:12057 has process ID 54822.
+>>> Server node 54.177.50.147:12058 has process ID 54883.
+>>> Server node 54.177.50.147:12059 has process ID 54945.
+>>> Server node 54.177.50.147:12060 has process ID 54981.
+>>> Server node 54.177.50.147:12061 has process ID 55071.
+>>> Server node 54.177.50.147:12062 has process ID 55134.
+>>> Server node 54.177.50.147:12063 has process ID 55196.
+>>> Server node 54.177.50.147:12064 has process ID 55257.
+>>> Server node 54.177.50.147:12065 has process ID 55319.
+>>> Server node 54.177.50.147:12066 has process ID 55380.
+>>> Server node 54.177.50.147:12067 has process ID 55442.
+>>> Server node 54.177.50.147:12068 has process ID 55478.
+>>> Server node 54.177.50.147:12069 has process ID 55566.
+>>> Server node 54.177.50.147:12070 has process ID 55628.
+>>> Server node 54.177.50.147:12071 has process ID 55690.
+>>> Server node 54.177.50.147:12072 has process ID 55751.
+>>> Server node 54.177.50.147:12073 has process ID 55813.
+>>> Server node 54.177.50.147:12074 has process ID 55875.
+>>> Server node 54.177.50.147:12075 has process ID 55938.
+>>> Server node 54.177.50.147:12076 has process ID 56000.
+>>> Server node 54.177.50.147:12077 has process ID 56036.
+>>> Server node 54.177.50.147:12078 has process ID 56126.
+>>> Server node 54.177.50.147:12079 has process ID 56188.
+[ ... Completed in 55.188 seconds ]
+[OK]
+Testing memory usage 
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12000 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12001 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12002 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12003 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12004 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12005 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12006 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12007 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12008 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12009 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12010 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12011 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12012 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12013 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12014 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12015 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12016 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12017 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12018 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12019 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12020 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12021 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12022 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12023 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12024 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12025 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12026 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12027 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12028 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12029 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12030 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12031 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12032 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12033 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12034 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12035 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12036 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12037 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12038 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12039 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12040 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12041 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12042 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12043 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12044 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12045 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12046 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12047 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12048 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12049 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12050 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12051 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12052 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12053 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12054 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12055 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12056 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12057 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12058 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12059 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12060 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12061 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12062 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12063 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12064 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12065 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12066 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12067 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12068 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12069 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12070 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12071 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12072 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12073 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12074 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12075 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12076 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12077 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12078 has memory limit of 512M.
+Command information:
+c8g.8xlarge 
+ Xmx512m
+>>> Server node 54.177.50.147:12079 has memory limit of 512M.
+[ ... Completed in 55.636 seconds ]
+[OK]
+
+Sending GetMembershipCount to all servers... 
+[Info] Server 54.177.50.147:12020 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12014 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12017 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12015 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12022 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12002 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12016 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12012 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12001 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12021 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12018 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12011 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12019 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12003 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12000 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12007 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12010 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12005 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12004 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12008 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12006 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12027 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12026 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12009 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12023 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12024 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12013 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12025 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12028 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12029 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12030 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12031 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12032 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12033 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12034 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12035 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12036 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12037 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12038 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12040 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12039 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12041 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12042 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12043 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12044 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12045 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12046 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12047 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12049 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12048 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12051 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12050 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12052 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12054 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12053 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12056 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12057 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12055 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12058 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12059 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12060 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12062 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12061 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12063 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12064 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12065 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12066 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12067 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12068 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12069 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12070 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12071 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12072 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12073 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12074 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12075 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12076 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12077 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12078 replied with membership count = 80 (expected count = 80)
+[Info] Server 54.177.50.147:12079 replied with membership count = 80 (expected count = 80)
+[ ... Completed in 0.015 seconds ]
+[Ok] All servers returned the expected membership count (80)
+[Test isAlive] for 127.0.0.1:43100
+Sending GETPID to all servers... 
+[Info] Server node 127.0.0.1:43100 has process ID 17558.
+[ ... Completed in 0.0 seconds ]
+[OK]
+Sending GetMembershipCount to all servers... 
+[Info] Server 127.0.0.1:43100 replied with membership count = 1 (expected count = 1)
+[ ... Completed in 0.002 seconds ]
+[Ok] All servers returned the expected membership count (1)
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.0 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 2048 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 10000 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 2048 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 10000 Bytes ]
+TEST_PASSED
+
+[ TEST Basic REMOVE (PUT -> GET -> REM -> GET). Value Length = 32 Bytes. ]
+TEST_PASSED
+
+[ TEST Double remove (PUT -> REM -> REM). Value Length = 32 Bytes. ]
+TEST_PASSED
+
+[ TEST Invalid Command. ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> REM). Value length =  32 Bytes ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy Empty REMs (EMPTY -> REM -> REM) ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy Error Return Code (REM -> PUT -> REM) ]
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> many PUT -> REM). Value length =  32 Bytes ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy For PUTs (PUT1 -> PUT2 -> PUT1 -> GET2) ]
+TEST_PASSED
+
+[TEST Invalid Key ]
+TEST_PASSED
+
+[TEST Invalid Value ]
+TEST_PASSED
+
+[ TEST Single Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 127.0.0.1:43100
+[ ... Completed in 0.001 seconds ]
+Local Single node: Test Status: TEST_PASSED
+Clients: 1
+Total Requests (without replies): 1575083
+Total Requests (including replies): 1575083
+Successful Responses: 1575083
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 8ms, [min] 0ms
+[avg] 0.028378821941446895 ms, [stdev] 0.176681767683029ms
+Throughput: 26250.945817569707 requests per second
+Goodput: 26250.945817569707 requests per second
+Retry Rate (Successful requests): 1.0
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.004 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[ ... TEST Completed in 65.529 seconds ]
+
+[ TEST Single Front-End Performance (16 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 127.0.0.1:43100
+[ ... Completed in 0.0 seconds ]
+Local Single node: Test Status: TEST_PASSED
+Clients: 16
+Total Requests (without replies): 11749378
+Total Requests (including replies): 11749409
+Successful Responses: 11749378
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 48ms, [min] 0ms
+[avg] 0.06840217414062259 ms, [stdev] 0.4708781519894514ms
+Throughput: 195819.70300494993 requests per second
+Goodput: 195819.70300494993 requests per second
+Retry Rate (Successful requests): 1.0000026384375411
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.002 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[ ... TEST Completed in 67.959 seconds ]
+
+[ TEST Single Front-End Performance (64 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 127.0.0.1:43100
+[ ... Completed in 0.0 seconds ]
+Local Single node: Test Status: TEST_PASSED
+Clients: 64
+Total Requests (without replies): 11933999
+Total Requests (including replies): 11934000
+Successful Responses: 11933999
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 89ms, [min] 0ms
+[avg] 0.30614038094020285 ms, [stdev] 0.9790615219066108ms
+Throughput: 198896.66838886018 requests per second
+Goodput: 198896.66838886018 requests per second
+Retry Rate (Successful requests): 1.0000000837942085
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.004 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[ ... TEST Completed in 68.06 seconds ]
+
+[ TEST Single Client Capacity (Value Size = 500 bytes, Limit = 146800 PUTs, ~69.99969482421875 MiB) : PUT -> GET (closed loop) ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.0 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+ERROR_OUT_OF_SPACE
+Received error code after 82981 closed loops (~39.568424224853516 MiB).
+PUTs sent = 82981(~39.568424224853516 MiB) , Limit = 146800
+[Test isAlive]
+Test Passed. Server is ok.
+TEST_PASSED
+[Info] Shutting down local server(s)!
+[Test isAlive] for 127.0.0.1:43100
+[ ... Completed in 10.013 seconds ]
+[Info] Local tests completed in 249.837 seconds
+[Info] Finished tests for the local deployment!
+[Info] Collecting disk usage statistics on the server.
+Number of block devices on server: 1
+BlockDeviceName SectorSize SectorsRead SectorsWritten
+nvme0n1 512 695110 5421338
+
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[Test isAlive] for 54.177.50.147:12000
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+
+[ TEST Checksum verification ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+Checksum verification passed!
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.048 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Basic REMOVE (PUT -> GET -> REM -> GET). Value Length = 32 Bytes. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Double remove (PUT -> REM -> REM). Value Length = 32 Bytes. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Invalid Command. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> REM). Value length =  32 Bytes ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy Empty REMs (EMPTY -> REM -> REM) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> many PUT -> REM). Value length =  32 Bytes ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy Error Return Code (REM -> PUT -> REM) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.011 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy For PUTs (PUT1 -> PUT2 -> PUT1 -> GET2) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.048 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[TEST Invalid Key ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[TEST Invalid Value ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Multi Client Crash: PUT -> GET (closed loop) + REM -> WIPEOUT (closed loop) ]
+[Test isAlive]
+Test Passed. Server is ok.
+TEST_PASSED
+[ ... TEST Completed in 88.746 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+[ ... TEST Completed in 0.233 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12000
+[ ... Completed in 0.006 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.017 seconds ]
+Stage 0 Single Front-End: Test Status: TEST_PASSED
+Clients: 1
+Total Requests (without replies): 5700
+Total Requests (including replies): 5729
+Successful Responses: 5700
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 131ms, [min] 5ms
+[avg] 10.515263157894736 ms, [stdev] 3.2672664712120336ms
+Throughput: 94.99525023748812 requests per second
+Goodput: 94.99525023748812 requests per second
+Retry Rate (Successful requests): 1.0050877192982457
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.048 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (64 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12000
+[ ... Completed in 0.005 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.169 seconds ]
+Stage 0 Single Front-End: Test Status: TEST_PASSED
+Clients: 64
+Total Requests (without replies): 371382
+Total Requests (including replies): 373232
+Successful Responses: 371382
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 131ms, [min] 5ms
+[avg] 10.328629281979202 ms, [stdev] 2.9376119757435015ms
+Throughput: 6188.565429671227 requests per second
+Goodput: 6188.565429671227 requests per second
+Retry Rate (Successful requests): 1.0049813938209176
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.011 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (256 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12000
+[ ... Completed in 0.006 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.271 seconds ]
+Stage 0 Single Front-End: Test Status: TEST_PASSED
+Clients: 256
+Total Requests (without replies): 1484196
+Total Requests (including replies): 1491595
+Successful Responses: 1484196
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 131ms, [min] 5ms
+[avg] 10.335017073216745 ms, [stdev] 2.9635327081727683ms
+Throughput: 24724.23788105947 requests per second
+Goodput: 24724.23788105947 requests per second
+Retry Rate (Successful requests): 1.0049851906351992
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.011 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.048 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (512 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12000
+[ ... Completed in 0.006 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.555 seconds ]
+Stage 0 Single Front-End: Test Status: TEST_PASSED
+Clients: 512
+Total Requests (without replies): 2961487
+Total Requests (including replies): 2976222
+Successful Responses: 2961487
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 132ms, [min] 5ms
+[avg] 10.359309698134755 ms, [stdev] 2.944346490581769ms
+Throughput: 49330.16290768565 requests per second
+Goodput: 49330.16290768565 requests per second
+Retry Rate (Successful requests): 1.0049755410035566
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.012 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.008 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12004
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12043
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12054
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12078
+[Test isAlive] for 54.177.50.147:12079
+[ ... Completed in 0.009 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.024 seconds ]
+Stage 0 Random Front-End: Test Status: TEST_PASSED
+Clients: 1
+Total Requests (without replies): 5712
+Total Requests (including replies): 5740
+Successful Responses: 5712
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 51ms, [min] 5ms
+[avg] 10.495273109243698 ms, [stdev] 2.885230924629112ms
+Throughput: 95.18889462895996 requests per second
+Goodput: 95.18889462895996 requests per second
+Retry Rate (Successful requests): 1.0049019607843137
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (64 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12004
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12043
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12054
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12078
+[Test isAlive] for 54.177.50.147:12079
+[ ... Completed in 0.009 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.196 seconds ]
+[ CPU load (loadavg, last one minute) 0.34 ]
+Stage 0 Random Front-End: Test Status: TEST_PASSED
+Clients: 64
+Total Requests (without replies): 370967
+Total Requests (including replies): 372787
+Successful Responses: 370967
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 131ms, [min] 5ms
+[avg] 10.341313378278931 ms, [stdev] 2.9227023632029ms
+Throughput: 6181.753041159806 requests per second
+Goodput: 6181.753041159806 requests per second
+Retry Rate (Successful requests): 1.0049060967687153
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (256 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12004
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12043
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12054
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12078
+[Test isAlive] for 54.177.50.147:12079
+[ ... Completed in 0.01 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.5 seconds ]
+[ CPU load (loadavg, last one minute) 1.56 ]
+Stage 0 Random Front-End: Test Status: TEST_PASSED
+Clients: 256
+Total Requests (without replies): 1481755
+Total Requests (including replies): 1489227
+Successful Responses: 1481460
+Timeout Responses: 0
+Total Failed Responses: 295
+% Success: 99.98009117566669
+% Timeout: 0.0
+% Failed: 0.019908824333307464
+Response Time (Successful requests):
+[max] 132ms, [min] 5ms
+[avg] 10.3542221862217 ms, [stdev] 2.954320855685483ms
+Throughput: 24675.764792086462 requests per second
+Goodput: 24670.852137421105 requests per second
+Retry Rate (Successful requests): 1.0050426689972365
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (512 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12004
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12043
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12054
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12078
+[Test isAlive] for 54.177.50.147:12079
+[ ... Completed in 0.009 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.836 seconds ]
+[ CPU load (loadavg, last one minute) 2.35 ]
+Stage 0 Random Front-End: Test Status: TEST_PASSED
+Clients: 512
+Total Requests (without replies): 2957777
+Total Requests (including replies): 2972473
+Successful Responses: 2957777
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 132ms, [min] 5ms
+[avg] 10.373360466323188 ms, [stdev] 2.9547959927762744ms
+Throughput: 49260.97963126426 requests per second
+Goodput: 49260.97963126426 requests per second
+Retry Rate (Successful requests): 1.0049685963478654
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.011 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.046 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Concurrent Store/Load v2; Stage 0; (Clients = 32, Limit = 40000 PUTs) ]
+Issuing PUTS ... 
+[DONE in 13.136s]
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; Of 40000 stored keys: 40000 SUCCESS, 0 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.0%
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; Total Value Size (MiB): 19.057891845703125 MiB.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; SUCCESS Response Count: 40000.0.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % SUCCESS: 100.0%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % FAILED (Not SUCCESS): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % TIMEOUT: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 100.0% Success.(90.0% minimum required).
+Confirming keys were stored correctly.
+Issuing GETs ... 
+[DONE in 13.134s]
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; Of 40000 stored keys: 40000 SUCCESS, 0 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.0%
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; Total Value Size (MiB): 19.057891845703125 MiB.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; SUCCESS Response Count: 40000.0.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % SUCCESS: 100.0%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % FAILED (Not SUCCESS): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % TIMEOUT: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 0; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] GETs % SUCCESS Ok: 100.0% Success.(90.0% minimum required).
+Checking that 80 nodes are alive
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12004
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12043
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12054
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12078
+[Test isAlive] for 54.177.50.147:12079
+[ ... Completed in 0.009 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 26.287 seconds ]
+
+[Info] Preparing for Stage 1 of the Suspend Test
+[Info] To suspend 6 node(s) in Stage 1.
+[Info] Will suspend 54.177.50.147:12043
+[Info] Will suspend 54.177.50.147:12004
+[Info] Will suspend 54.177.50.147:12042
+[Info] Will suspend 54.177.50.147:12066
+[Info] Will suspend 54.177.50.147:12078
+[Info] Will suspend 54.177.50.147:12054
+[Info] Will keep alive 54.177.50.147:12072
+[Info] Will keep alive 54.177.50.147:12003
+[Info] Will keep alive 54.177.50.147:12063
+[Info] Will keep alive 54.177.50.147:12012
+[Info] Will keep alive 54.177.50.147:12036
+[Info] Will keep alive 54.177.50.147:12028
+[Info] Will keep alive 54.177.50.147:12069
+[Info] Will keep alive 54.177.50.147:12008
+[Info] Will keep alive 54.177.50.147:12029
+[Info] Will keep alive 54.177.50.147:12031
+[Info] Will keep alive 54.177.50.147:12030
+[Info] Will keep alive 54.177.50.147:12077
+[Info] Will keep alive 54.177.50.147:12027
+[Info] Will keep alive 54.177.50.147:12001
+[Info] Will keep alive 54.177.50.147:12059
+[Info] Will keep alive 54.177.50.147:12040
+[Info] Will keep alive 54.177.50.147:12025
+[Info] Will keep alive 54.177.50.147:12035
+[Info] Will keep alive 54.177.50.147:12017
+[Info] Will keep alive 54.177.50.147:12005
+[Info] Will keep alive 54.177.50.147:12041
+[Info] Will keep alive 54.177.50.147:12057
+[Info] Will keep alive 54.177.50.147:12067
+[Info] Will keep alive 54.177.50.147:12056
+[Info] Will keep alive 54.177.50.147:12021
+[Info] Will keep alive 54.177.50.147:12062
+[Info] Will keep alive 54.177.50.147:12010
+[Info] Will keep alive 54.177.50.147:12058
+[Info] Will keep alive 54.177.50.147:12050
+[Info] Will keep alive 54.177.50.147:12018
+[Info] Will keep alive 54.177.50.147:12049
+[Info] Will keep alive 54.177.50.147:12071
+[Info] Will keep alive 54.177.50.147:12055
+[Info] Will keep alive 54.177.50.147:12037
+[Info] Will keep alive 54.177.50.147:12051
+[Info] Will keep alive 54.177.50.147:12026
+[Info] Will keep alive 54.177.50.147:12002
+[Info] Will keep alive 54.177.50.147:12060
+[Info] Will keep alive 54.177.50.147:12015
+[Info] Will keep alive 54.177.50.147:12007
+[Info] Will keep alive 54.177.50.147:12020
+[Info] Will keep alive 54.177.50.147:12073
+[Info] Will keep alive 54.177.50.147:12048
+[Info] Will keep alive 54.177.50.147:12019
+[Info] Will keep alive 54.177.50.147:12053
+[Info] Will keep alive 54.177.50.147:12016
+[Info] Will keep alive 54.177.50.147:12033
+[Info] Will keep alive 54.177.50.147:12011
+[Info] Will keep alive 54.177.50.147:12045
+[Info] Will keep alive 54.177.50.147:12034
+[Info] Will keep alive 54.177.50.147:12068
+[Info] Will keep alive 54.177.50.147:12009
+[Info] Will keep alive 54.177.50.147:12065
+[Info] Will keep alive 54.177.50.147:12013
+[Info] Will keep alive 54.177.50.147:12076
+[Info] Will keep alive 54.177.50.147:12014
+[Info] Will keep alive 54.177.50.147:12047
+[Info] Will keep alive 54.177.50.147:12046
+[Info] Will keep alive 54.177.50.147:12079
+[Info] Will keep alive 54.177.50.147:12039
+[Info] Will keep alive 54.177.50.147:12006
+[Info] Will keep alive 54.177.50.147:12061
+[Info] Will keep alive 54.177.50.147:12000
+[Info] Will keep alive 54.177.50.147:12064
+[Info] Will keep alive 54.177.50.147:12038
+[Info] Will keep alive 54.177.50.147:12075
+[Info] Will keep alive 54.177.50.147:12074
+[Info] Will keep alive 54.177.50.147:12023
+[Info] Will keep alive 54.177.50.147:12022
+[Info] Will keep alive 54.177.50.147:12070
+[Info] Will keep alive 54.177.50.147:12032
+[Info] Will keep alive 54.177.50.147:12052
+[Info] Will keep alive 54.177.50.147:12024
+[Info] Will keep alive 54.177.50.147:12044
+Waiting 10 seconds before suspending nodes
+[Info] Suspending 6 servers.
+Server 54.177.50.147:12054 suspended
+Server 54.177.50.147:12078 suspended
+Server 54.177.50.147:12042 suspended
+Server 54.177.50.147:12043 suspended
+Server 54.177.50.147:12066 suspended
+Server 54.177.50.147:12004 suspended
+[ ... Completed in 3.763 seconds ]
+Waiting 30 seconds after suspending nodes
+[Info] Stage 1 Scenario: Alive Nodes: 74. Dead Nodes: 6
+
+
+[ TEST Suspend Verify v2; Stage 1; Key Recovery; ]
+Checking that 6 nodes are suspended
+[Test isAlive] for 54.177.50.147:12043
+[Test isAlive] for 54.177.50.147:12004
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12078
+[Test isAlive] for 54.177.50.147:12054
+[ ... Completed in 10.011 seconds ]
+Checking that 74 nodes are alive
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12079
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12044
+[ ... Completed in 0.009 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server 54.177.50.147:12003 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12072 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12063 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12036 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12028 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12069 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12012 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12008 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12029 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12030 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12077 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12027 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12031 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12001 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12059 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12025 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12017 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12040 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12035 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12005 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12041 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12057 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12056 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12067 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12021 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12062 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12010 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12058 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12049 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12050 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12018 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12071 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12055 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12037 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12051 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12002 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12026 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12015 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12007 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12060 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12020 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12073 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12048 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12019 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12053 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12016 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12033 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12011 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12045 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12034 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12068 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12065 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12009 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12013 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12014 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12076 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12047 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12079 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12046 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12061 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12039 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12006 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12000 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12064 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12038 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12075 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12074 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12023 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12022 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12070 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12032 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12052 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12024 replied with membership count = 74 (expected count = 74)
+[Info] Server 54.177.50.147:12044 replied with membership count = 74 (expected count = 74)
+[ ... Completed in 0.008 seconds ]
+[Ok] All servers returned the expected membership count (74)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 13.124s]
+[Info] Suspend Verify v2; Stage 1; Key Recovery; Of 40000 stored keys: 37031 SUCCESS, 0 TIMEOUT, 2969 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; Expected Key Loss: 7.5%. Actual Key Loss: 7.4225%
+[Info] Suspend Verify v2; Stage 1; Key Recovery; Total Value Size (MiB): 17.6479434967041 MiB.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; SUCCESS Response Count: 37031.0.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % SUCCESS: 92.5775%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % FAILED (Not SUCCESS): 7.4225%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % TIMEOUT: 0.0%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % KEY-NOT-FOUND: 7.4225%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % ERROR-UID: 0.0%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Suspend Verify v2; Stage 1; Key Recovery; % ERROR-OTHER: 0.0%.
+[Info] Minimum GET SUCCESS % Ok: 92.5775% Success.(92.5% SUCCESS expected, 46.25% minimum required).
+TEST_PASSED
+[ ... TEST Completed in 23.155 seconds ]
+
+[Info] Preparing for Stage 2a of the Suspend/Resume Test
+[Info] Stage 2a Scenario: Alive Nodes: 74. Dead Nodes: 6
+
+[ TEST Concurrent Store/Load v2; Stage 2a; (Clients = 32, Limit = 20000 PUTs) ]
+Issuing PUTS ... 
+[DONE in 6.563s]
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; Of 20000 stored keys: 20000 SUCCESS, 0 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.0%
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; Total Value Size (MiB): 9.536245346069336 MiB.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; SUCCESS Response Count: 20000.0.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % SUCCESS: 100.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % FAILED (Not SUCCESS): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % TIMEOUT: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 100.0% Success.(90.0% minimum required).
+Confirming keys were stored correctly.
+Issuing GETs ... 
+[DONE in 6.616s]
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; Of 20000 stored keys: 20000 SUCCESS, 0 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.0%
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; Total Value Size (MiB): 9.536245346069336 MiB.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; SUCCESS Response Count: 20000.0.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % SUCCESS: 100.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % FAILED (Not SUCCESS): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % TIMEOUT: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 2a; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] GETs % SUCCESS Ok: 100.0% Success.(90.0% minimum required).
+Checking that 74 nodes are alive
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12079
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12044
+[ ... Completed in 0.045 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 13.224 seconds ]
+
+[Info] Preparing for Stage 2b of the Suspend/Resume Test
+[Info] To resume 3 node(s) in Stage 2b.
+[Info] Will resume 54.177.50.147:12066
+[Info] Will resume 54.177.50.147:12042
+[Info] Will resume 54.177.50.147:12054
+[Info] Will keep suspended 54.177.50.147:12043
+[Info] Will keep suspended 54.177.50.147:12004
+[Info] Will keep suspended 54.177.50.147:12078
+Waiting 10 seconds before resuming nodes
+[Info] Resuming 3 servers.
+Server 54.177.50.147:12042 resumed
+Server 54.177.50.147:12066 resumed
+Server 54.177.50.147:12054 resumed
+[ ... Completed in 2.013 seconds ]
+Waiting 60 seconds after resuming nodes
+[Info] Stage 2b Scenario: Alive Nodes: 77. Dead Nodes: 3
+
+
+[ TEST Suspend Verify v2; Stage 2b; Key Recovery; ]
+Checking that 3 nodes are suspended
+[Test isAlive] for 54.177.50.147:12043
+[Test isAlive] for 54.177.50.147:12004
+[Test isAlive] for 54.177.50.147:12078
+[ ... Completed in 10.011 seconds ]
+Checking that 77 nodes are alive
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12079
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12054
+[ ... Completed in 0.01 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server 54.177.50.147:12062 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12077 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12044 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12063 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12006 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12010 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12059 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12014 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12040 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12070 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12038 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12079 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12069 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12021 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12076 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12015 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12026 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12074 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12031 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12036 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12033 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12016 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12012 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12029 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12017 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12023 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12037 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12071 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12060 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12045 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12027 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12035 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12028 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12052 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12057 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12041 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12005 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12055 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12046 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12068 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12025 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12008 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12020 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12003 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12034 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12030 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12075 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12051 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12049 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12011 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12061 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12056 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12001 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12048 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12007 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12022 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12000 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12019 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12039 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12013 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12047 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12050 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12067 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12053 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12009 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12065 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12018 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12002 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12024 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12073 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12032 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12064 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12072 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12058 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12066 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12042 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12054 replied with membership count = 77 (expected count = 77)
+[ ... Completed in 0.009 seconds ]
+[Ok] All servers returned the expected membership count (77)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 13.262s]
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; Of 40000 stored keys: 38624 SUCCESS, 0 TIMEOUT, 1376 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; Expected Key Loss: 3.75%. Actual Key Loss: 3.44%
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; Total Value Size (MiB): 18.393932342529297 MiB.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; SUCCESS Response Count: 38624.0.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % SUCCESS: 96.56%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % FAILED (Not SUCCESS): 3.44%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % TIMEOUT: 0.0%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % KEY-NOT-FOUND: 3.44%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % ERROR-UID: 0.0%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Suspend Verify v2; Stage 2b; Key Recovery; % ERROR-OTHER: 0.0%.
+[Info] Minimum GET SUCCESS % Ok: 96.56% Success.(96.25% SUCCESS expected, 48.125% minimum required).
+TEST_PASSED
+[ ... TEST Completed in 23.293 seconds ]
+
+[Info] Preparing for Stage 2c of the Suspend/Resume Test
+[Info] Stage 2c Scenario: Alive Nodes: 77. Dead Nodes: 3
+
+
+[ TEST Suspend Verify v2; Stage 2c; Key Recovery; ]
+Checking that 3 nodes are suspended
+[Test isAlive] for 54.177.50.147:12043
+[Test isAlive] for 54.177.50.147:12004
+[Test isAlive] for 54.177.50.147:12078
+[ ... Completed in 10.011 seconds ]
+Checking that 77 nodes are alive
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12079
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12054
+[ ... Completed in 0.009 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server 54.177.50.147:12062 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12077 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12044 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12014 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12006 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12010 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12059 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12070 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12063 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12038 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12079 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12040 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12069 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12021 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12015 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12076 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12026 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12031 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12036 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12074 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12033 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12017 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12012 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12023 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12016 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12029 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12060 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12071 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12045 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12037 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12035 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12052 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12027 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12057 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12028 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12005 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12055 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12068 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12041 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12025 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12046 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12003 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12008 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12020 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12030 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12034 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12075 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12049 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12051 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12061 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12056 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12011 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12048 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12001 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12007 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12000 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12022 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12019 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12039 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12013 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12047 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12050 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12067 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12018 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12065 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12009 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12053 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12032 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12073 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12024 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12064 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12058 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12002 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12072 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12066 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12042 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12054 replied with membership count = 77 (expected count = 77)
+[ ... Completed in 0.009 seconds ]
+[Ok] All servers returned the expected membership count (77)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 6.786s]
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; Of 20000 stored keys: 20000 SUCCESS, 0 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; Expected Key Loss: 0.0%. Actual Key Loss: 0.0%
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; Total Value Size (MiB): 9.536245346069336 MiB.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; SUCCESS Response Count: 20000.0.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % SUCCESS: 100.0%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % FAILED (Not SUCCESS): 0.0%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % TIMEOUT: 0.0%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % KEY-NOT-FOUND: 0.0%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % ERROR-UID: 0.0%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Suspend Verify v2; Stage 2c; Key Recovery; % ERROR-OTHER: 0.0%.
+[Info] Minimum GET SUCCESS % Ok: 100.0% Success.(100.0% SUCCESS expected, 90.0% minimum required).
+TEST_PASSED
+[ ... TEST Completed in 16.815 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+Sending GetMembershipCount to all servers... 
+[Info] Server 54.177.50.147:12062 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12077 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12044 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12070 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12059 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12014 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12006 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12063 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12010 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12038 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12040 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12079 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12021 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12069 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12076 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12031 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12026 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12036 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12015 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12074 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12033 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12016 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12012 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12017 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12023 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12029 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12060 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12071 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12045 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12037 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12035 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12052 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12027 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12057 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12028 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12005 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12041 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12055 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12046 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12068 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12003 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12008 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12025 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12020 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12030 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12034 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12075 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12049 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12051 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12011 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12061 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12056 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12001 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12048 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12007 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12000 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12022 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12019 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12039 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12013 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12047 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12050 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12067 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12053 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12018 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12009 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12065 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12032 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12073 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12024 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12002 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12058 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12072 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12064 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12066 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12042 replied with membership count = 77 (expected count = 77)
+[Info] Server 54.177.50.147:12054 replied with membership count = 77 (expected count = 77)
+[ ... Completed in 0.009 seconds ]
+[Ok] All servers returned the expected membership count (77)
+[ ... TEST Completed in 0.009 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+[ ... TEST Completed in 0.206 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12062
+[ ... Completed in 0.006 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.013 seconds ]
+Stage 2 Single Front-End: Test Status: TEST_PASSED
+Clients: 1
+Total Requests (without replies): 5817
+Total Requests (including replies): 5845
+Successful Responses: 5817
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 51ms, [min] 5ms
+[avg] 10.304108647068936 ms, [stdev] 2.9008908842255936ms
+Throughput: 96.94030596940306 requests per second
+Goodput: 96.94030596940306 requests per second
+Retry Rate (Successful requests): 1.0048134777376654
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (64 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12062
+[ ... Completed in 0.005 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.069 seconds ]
+Stage 2 Single Front-End: Test Status: TEST_PASSED
+Clients: 64
+Total Requests (without replies): 373246
+Total Requests (including replies): 375053
+Successful Responses: 373246
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 131ms, [min] 5ms
+[avg] 10.277002298752029 ms, [stdev] 2.9185600521142536ms
+Throughput: 6219.7300449925015 requests per second
+Goodput: 6219.7300449925015 requests per second
+Retry Rate (Successful requests): 1.0048413110924164
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.008 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (256 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12062
+[ ... Completed in 0.006 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.297 seconds ]
+Stage 2 Single Front-End: Test Status: TEST_PASSED
+Clients: 256
+Total Requests (without replies): 1487143
+Total Requests (including replies): 1494558
+Successful Responses: 1487143
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 131ms, [min] 5ms
+[avg] 10.316097375975277 ms, [stdev] 2.957180606965393ms
+Throughput: 24768.791325927283 requests per second
+Goodput: 24768.791325927283 requests per second
+Retry Rate (Successful requests): 1.0049860706065255
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.008 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Single Front-End Performance (512 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12062
+[ ... Completed in 0.006 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.852 seconds ]
+Stage 2 Single Front-End: Test Status: TEST_PASSED
+Clients: 512
+Total Requests (without replies): 2965618
+Total Requests (including replies): 2980553
+Successful Responses: 2965609
+Timeout Responses: 0
+Total Failed Responses: 9
+% Success: 99.9996965219391
+% Timeout: 0.0
+% Failed: 3.034780608965821E-4
+Response Time (Successful requests):
+[max] 290ms, [min] 5ms
+[avg] 10.345561737909481 ms, [stdev] 2.9877524388721777ms
+Throughput: 49385.811823480435 requests per second
+Goodput: 49385.66194837635 requests per second
+Retry Rate (Successful requests): 1.005036049821656
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.011 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (1 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12079
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12054
+[ ... Completed in 0.048 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.106 seconds ]
+Stage 2 Random Front-End: Test Status: TEST_PASSED
+Clients: 1
+Total Requests (without replies): 5779
+Total Requests (including replies): 5808
+Successful Responses: 5779
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 51ms, [min] 5ms
+[avg] 10.375843571552172 ms, [stdev] 2.9179726551901224ms
+Throughput: 96.2524983344437 requests per second
+Goodput: 96.2524983344437 requests per second
+Retry Rate (Successful requests): 1.0050181692334315
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.008 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (64 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12079
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12054
+[ ... Completed in 0.008 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.141 seconds ]
+[ CPU load (loadavg, last one minute) 0.45 ]
+Stage 2 Random Front-End: Test Status: TEST_PASSED
+Clients: 64
+Total Requests (without replies): 371826
+Total Requests (including replies): 373686
+Successful Responses: 371826
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 291ms, [min] 5ms
+[avg] 10.315069414188358 ms, [stdev] 2.99669120874262ms
+Throughput: 6192.971352431712 requests per second
+Goodput: 6192.971352431712 requests per second
+Retry Rate (Successful requests): 1.005002339804102
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.008 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (256 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12079
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12054
+[ ... Completed in 0.008 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.282 seconds ]
+[ CPU load (loadavg, last one minute) 0.96 ]
+Stage 2 Random Front-End: Test Status: TEST_PASSED
+Clients: 256
+Total Requests (without replies): 1483434
+Total Requests (including replies): 1490904
+Successful Responses: 1483434
+Timeout Responses: 0
+Total Failed Responses: 0
+% Success: 100.0
+% Timeout: 0.0
+% Failed: 0.0
+Response Time (Successful requests):
+[max] 290ms, [min] 5ms
+[avg] 10.341810960244946 ms, [stdev] 2.9790848425574388ms
+Throughput: 24712.36756180449 requests per second
+Goodput: 24712.36756180449 requests per second
+Retry Rate (Successful requests): 1.0050356133134335
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Performance (512 clients, 60.0 seconds): PUT -> GET (closed loop) ]
+[Test isAlive] for 54.177.50.147:12062
+[Test isAlive] for 54.177.50.147:12077
+[Test isAlive] for 54.177.50.147:12044
+[Test isAlive] for 54.177.50.147:12006
+[Test isAlive] for 54.177.50.147:12014
+[Test isAlive] for 54.177.50.147:12010
+[Test isAlive] for 54.177.50.147:12063
+[Test isAlive] for 54.177.50.147:12059
+[Test isAlive] for 54.177.50.147:12038
+[Test isAlive] for 54.177.50.147:12070
+[Test isAlive] for 54.177.50.147:12040
+[Test isAlive] for 54.177.50.147:12069
+[Test isAlive] for 54.177.50.147:12079
+[Test isAlive] for 54.177.50.147:12076
+[Test isAlive] for 54.177.50.147:12015
+[Test isAlive] for 54.177.50.147:12031
+[Test isAlive] for 54.177.50.147:12021
+[Test isAlive] for 54.177.50.147:12026
+[Test isAlive] for 54.177.50.147:12036
+[Test isAlive] for 54.177.50.147:12074
+[Test isAlive] for 54.177.50.147:12033
+[Test isAlive] for 54.177.50.147:12016
+[Test isAlive] for 54.177.50.147:12012
+[Test isAlive] for 54.177.50.147:12017
+[Test isAlive] for 54.177.50.147:12029
+[Test isAlive] for 54.177.50.147:12023
+[Test isAlive] for 54.177.50.147:12060
+[Test isAlive] for 54.177.50.147:12071
+[Test isAlive] for 54.177.50.147:12037
+[Test isAlive] for 54.177.50.147:12045
+[Test isAlive] for 54.177.50.147:12035
+[Test isAlive] for 54.177.50.147:12052
+[Test isAlive] for 54.177.50.147:12027
+[Test isAlive] for 54.177.50.147:12028
+[Test isAlive] for 54.177.50.147:12057
+[Test isAlive] for 54.177.50.147:12041
+[Test isAlive] for 54.177.50.147:12055
+[Test isAlive] for 54.177.50.147:12046
+[Test isAlive] for 54.177.50.147:12068
+[Test isAlive] for 54.177.50.147:12005
+[Test isAlive] for 54.177.50.147:12003
+[Test isAlive] for 54.177.50.147:12025
+[Test isAlive] for 54.177.50.147:12008
+[Test isAlive] for 54.177.50.147:12020
+[Test isAlive] for 54.177.50.147:12034
+[Test isAlive] for 54.177.50.147:12030
+[Test isAlive] for 54.177.50.147:12075
+[Test isAlive] for 54.177.50.147:12049
+[Test isAlive] for 54.177.50.147:12051
+[Test isAlive] for 54.177.50.147:12061
+[Test isAlive] for 54.177.50.147:12011
+[Test isAlive] for 54.177.50.147:12056
+[Test isAlive] for 54.177.50.147:12001
+[Test isAlive] for 54.177.50.147:12048
+[Test isAlive] for 54.177.50.147:12007
+[Test isAlive] for 54.177.50.147:12000
+[Test isAlive] for 54.177.50.147:12022
+[Test isAlive] for 54.177.50.147:12019
+[Test isAlive] for 54.177.50.147:12039
+[Test isAlive] for 54.177.50.147:12013
+[Test isAlive] for 54.177.50.147:12047
+[Test isAlive] for 54.177.50.147:12050
+[Test isAlive] for 54.177.50.147:12067
+[Test isAlive] for 54.177.50.147:12053
+[Test isAlive] for 54.177.50.147:12009
+[Test isAlive] for 54.177.50.147:12018
+[Test isAlive] for 54.177.50.147:12065
+[Test isAlive] for 54.177.50.147:12032
+[Test isAlive] for 54.177.50.147:12024
+[Test isAlive] for 54.177.50.147:12073
+[Test isAlive] for 54.177.50.147:12064
+[Test isAlive] for 54.177.50.147:12058
+[Test isAlive] for 54.177.50.147:12072
+[Test isAlive] for 54.177.50.147:12002
+[Test isAlive] for 54.177.50.147:12066
+[Test isAlive] for 54.177.50.147:12042
+[Test isAlive] for 54.177.50.147:12054
+[ ... Completed in 0.009 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 60.569 seconds ]
+[ CPU load (loadavg, last one minute) 2.50 ]
+Stage 2 Random Front-End: Test Status: TEST_PASSED
+Clients: 512
+Total Requests (without replies): 2960110
+Total Requests (including replies): 2974829
+Successful Responses: 2958991
+Timeout Responses: 0
+Total Failed Responses: 1119
+% Success: 99.96219735077413
+% Timeout: 0.0
+% Failed: 0.03780264922587336
+Response Time (Successful requests):
+[max] 291ms, [min] 5ms
+[avg] 10.36494636178346 ms, [stdev] 2.9680874784102964ms
+Throughput: 49294.90915752136 requests per second
+Goodput: 49276.274375926325 requests per second
+Retry Rate (Successful requests): 1.004972450348129
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.011 seconds ]
+[OK]
+
+[Test isAlive] for 54.177.50.147:12043
+[Test isAlive] for 54.177.50.147:12004
+[Test isAlive] for 54.177.50.147:12078
+[ ... Completed in 10.012 seconds ]
+Waiting 10 seconds before resuming nodes
+[Info] Resuming 3 servers.
+Server 54.177.50.147:12078 resumed
+Server 54.177.50.147:12043 resumed
+Server 54.177.50.147:12004 resumed
+[ ... Completed in 2.015 seconds ]
+Waiting 60 seconds after resuming nodes
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+[Info] Collecting disk usage statistics on the server.
+Number of block devices on server: 1
+BlockDeviceName SectorSize SectorsRead SectorsWritten
+nvme0n1 512 695110 5850330
+
+[Info] Collecting a list of running processing processes on the server.
+UID PID PPID C STIME TTY TIME CMD
+ root 1 0 0 19:33 ? 00:00:03 /sbin/init
+ root 421 1 0 19:33 ? 00:00:00 /lib/systemd/systemd-journald
+ root 477 1 0 19:33 ? 00:00:00 /sbin/multipathd -d -s
+ root 483 1 0 19:33 ? 00:00:00 /lib/systemd/systemd-udevd
+ systemd+ 730 1 0 19:33 ? 00:00:00 /lib/systemd/systemd-networkd
+ systemd+ 732 1 0 19:33 ? 00:00:00 /lib/systemd/systemd-resolved
+ root 784 1 0 19:33 ? 00:00:00 /usr/sbin/acpid
+ root 787 1 0 19:33 ? 00:00:00 /usr/sbin/cron -f -P
+ message+ 788 1 0 19:33 ? 00:00:01 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+ root 798 1 0 19:33 ? 00:00:00 /usr/sbin/irqbalance --foreground
+ root 801 1 0 19:33 ? 00:00:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+ syslog 807 1 0 19:33 ? 00:00:00 /usr/sbin/rsyslogd -n -iNONE
+ _chrony 811 1 0 19:33 ? 00:00:00 /usr/sbin/chronyd -F 1
+ root 812 1 0 19:33 ? 00:00:00 /usr/lib/snapd/snapd
+ root 814 1 0 19:33 ? 00:00:00 /lib/systemd/systemd-logind
+ _chrony 818 811 0 19:33 ? 00:00:00 /usr/sbin/chronyd -F 1
+ root 860 1 0 19:33 ttyS0 00:00:00 /sbin/agetty -o -p -- \u --keep-baud 115200,57600,38400,9600 ttyS0 vt220
+ root 875 1 0 19:33 tty1 00:00:00 /sbin/agetty -o -p -- \u --noclear tty1 linux
+ root 917 1 0 19:33 ? 00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+ root 972 1 0 19:33 ? 00:00:00 /usr/libexec/polkitd --no-debug
+ root 1065 1 0 19:33 ? 00:00:00 sshd: /usr/sbin/sshd -D -o AuthorizedKeysCommand /usr/share/ec2-instance-connect/eic_run_authorized_keys %u %f -o AuthorizedKeysCommandUser ec2-instance-connect [listener] 0 of 10-100 startups
+ root 1620 1 0 19:33 ? 00:00:00 /snap/amazon-ssm-agent/12323/amazon-ssm-agent
+ root 2299 1 0 19:33 ? 00:00:00 /usr/libexec/packagekitd
+ ubuntu 4387 1 0 19:34 ? 00:00:00 /lib/systemd/systemd --user
+ ubuntu 4388 4387 0 19:34 ? 00:00:00 (sd-pam)
+ ubuntu 51280 1 7 20:50 ? 00:02:15 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 0
+ ubuntu 51317 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 1
+ ubuntu 51404 1 1 20:50 ? 00:00:29 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 2
+ ubuntu 51466 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 3
+ ubuntu 51527 1 0 20:50 ? 00:00:16 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 4
+ ubuntu 51588 1 1 20:50 ? 00:00:28 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 5
+ ubuntu 51650 1 1 20:50 ? 00:00:28 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 6
+ ubuntu 51712 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 7
+ ubuntu 51774 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 8
+ ubuntu 51836 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 9
+ ubuntu 51900 1 1 20:50 ? 00:00:25 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 10
+ ubuntu 51962 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 11
+ ubuntu 52025 1 1 20:50 ? 00:00:25 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 12
+ ubuntu 52090 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 13
+ ubuntu 52153 1 1 20:50 ? 00:00:29 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 14
+ ubuntu 52215 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 15
+ ubuntu 52277 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 16
+ ubuntu 52339 1 1 20:50 ? 00:00:25 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 17
+ ubuntu 52401 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 18
+ ubuntu 52463 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 19
+ ubuntu 52499 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 20
+ ubuntu 52585 1 1 20:50 ? 00:00:29 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 21
+ ubuntu 52646 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 22
+ ubuntu 52682 1 1 20:50 ? 00:00:28 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 23
+ ubuntu 52770 1 1 20:50 ? 00:00:29 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 24
+ ubuntu 52806 1 1 20:50 ? 00:00:25 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 25
+ ubuntu 52894 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 26
+ ubuntu 52958 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 27
+ ubuntu 53019 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 28
+ ubuntu 53082 1 1 20:50 ? 00:00:25 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 29
+ ubuntu 53144 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 30
+ ubuntu 53206 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 31
+ ubuntu 53269 1 1 20:50 ? 00:00:28 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 32
+ ubuntu 53331 1 1 20:50 ? 00:00:24 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 33
+ ubuntu 53393 1 1 20:50 ? 00:00:29 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 34
+ ubuntu 53429 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 35
+ ubuntu 53518 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 36
+ ubuntu 53580 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 37
+ ubuntu 53642 1 1 20:50 ? 00:00:28 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 38
+ ubuntu 53678 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 39
+ ubuntu 53740 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 40
+ ubuntu 53828 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 41
+ ubuntu 53891 1 1 20:50 ? 00:00:30 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 42
+ ubuntu 53952 1 0 20:50 ? 00:00:17 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 43
+ ubuntu 54014 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 44
+ ubuntu 54076 1 1 20:50 ? 00:00:28 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 45
+ ubuntu 54138 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 46
+ ubuntu 54200 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 47
+ ubuntu 54263 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 48
+ ubuntu 54325 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 49
+ ubuntu 54386 1 1 20:50 ? 00:00:29 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 50
+ ubuntu 54449 1 1 20:50 ? 00:00:29 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 51
+ ubuntu 54510 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 52
+ ubuntu 54573 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 53
+ ubuntu 54635 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 54
+ ubuntu 54698 1 1 20:50 ? 00:00:28 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 55
+ ubuntu 54760 1 1 20:50 ? 00:00:30 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 56
+ ubuntu 54822 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 57
+ ubuntu 54883 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 58
+ ubuntu 54945 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 59
+ ubuntu 54981 1 1 20:50 ? 00:00:29 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 60
+ ubuntu 55071 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 61
+ ubuntu 55134 1 7 20:50 ? 00:02:17 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 62
+ ubuntu 55196 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 63
+ ubuntu 55257 1 1 20:50 ? 00:00:25 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 64
+ ubuntu 55319 1 1 20:50 ? 00:00:25 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 65
+ ubuntu 55380 1 1 20:50 ? 00:00:25 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 66
+ ubuntu 55442 1 1 20:50 ? 00:00:28 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 67
+ ubuntu 55478 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 68
+ ubuntu 55566 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 69
+ ubuntu 55628 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 70
+ ubuntu 55690 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 71
+ ubuntu 55751 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 72
+ ubuntu 55813 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 73
+ ubuntu 55875 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 74
+ ubuntu 55938 1 1 20:50 ? 00:00:26 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 75
+ ubuntu 56000 1 1 20:50 ? 00:00:25 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 76
+ ubuntu 56036 1 1 20:50 ? 00:00:28 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 77
+ ubuntu 56126 1 0 20:50 ? 00:00:17 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 78
+ ubuntu 56188 1 1 20:50 ? 00:00:27 java -Xmx512m -jar upload/server.jar --servers-list upload/server.list --index 79
+ root 69915 1065 0 21:21 ? 00:00:00 sshd: ubuntu [priv]
+ ubuntu 69960 69915 0 21:21 ? 00:00:00 sshd: ubuntu@notty
+ ubuntu 69961 69960 0 21:21 ? 00:00:00 bash -s eval ps --ppid 2 -p 2 -N -f | sed 's/$/@@/g'
+ ubuntu 69963 69961 0 21:21 ? 00:00:00 bash -s eval ps --ppid 2 -p 2 -N -f | sed 's/$/@@/g'
+ ubuntu 69964 69963 0 21:21 ? 00:00:00 ps --ppid 2 -p 2 -N -f
+ ubuntu 69965 69963 0 21:21 ? 00:00:00 sed s/$/@@/g
+
+
+Results Summary:
+Client AWS Instance Type : c8g.8xlarge
+Client Local Hostname : ip-172-31-3-124
+Client Local IP : ip-172-31-3-124/172.31.3.124
+Concurrent Store/Load v2; Stage 0; : 2.0
+Concurrent Store/Load v2; Stage 0; GET Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 0; GET Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 0; GET Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 0; GET Phase; % FAILED (Not SUCCESS) : 0.0
+Concurrent Store/Load v2; Stage 0; GET Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 0; GET Phase; % SUCCESS : 100.0
+Concurrent Store/Load v2; Stage 0; GET Phase; % TIMEOUT : 0.0
+Concurrent Store/Load v2; Stage 0; GET Phase; SUCCESS Response Count : 40000.0
+Concurrent Store/Load v2; Stage 0; GET Phase; Total Value Size (MiB) : 19.057891845703125
+Concurrent Store/Load v2; Stage 0; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 0; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 0; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 0; PUT Phase; % FAILED (Not SUCCESS) : 0.0
+Concurrent Store/Load v2; Stage 0; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 0; PUT Phase; % SUCCESS : 100.0
+Concurrent Store/Load v2; Stage 0; PUT Phase; % TIMEOUT : 0.0
+Concurrent Store/Load v2; Stage 0; PUT Phase; SUCCESS Response Count : 40000.0
+Concurrent Store/Load v2; Stage 0; PUT Phase; Total Value Size (MiB) : 19.057891845703125
+Concurrent Store/Load v2; Stage 2a; : 2.0
+Concurrent Store/Load v2; Stage 2a; GET Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 2a; GET Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 2a; GET Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 2a; GET Phase; % FAILED (Not SUCCESS) : 0.0
+Concurrent Store/Load v2; Stage 2a; GET Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 2a; GET Phase; % SUCCESS : 100.0
+Concurrent Store/Load v2; Stage 2a; GET Phase; % TIMEOUT : 0.0
+Concurrent Store/Load v2; Stage 2a; GET Phase; SUCCESS Response Count : 20000.0
+Concurrent Store/Load v2; Stage 2a; GET Phase; Total Value Size (MiB) : 9.536245346069336
+Concurrent Store/Load v2; Stage 2a; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 2a; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 2a; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 2a; PUT Phase; % FAILED (Not SUCCESS) : 0.0
+Concurrent Store/Load v2; Stage 2a; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 2a; PUT Phase; % SUCCESS : 100.0
+Concurrent Store/Load v2; Stage 2a; PUT Phase; % TIMEOUT : 0.0
+Concurrent Store/Load v2; Stage 2a; PUT Phase; SUCCESS Response Count : 20000.0
+Concurrent Store/Load v2; Stage 2a; PUT Phase; Total Value Size (MiB) : 9.536245346069336
+Local At-Most-Once Policy : 2.0
+Local At-Most-Once Policy Empty REMs : 2.0
+Local At-Most-Once Policy Error Return Code : 2.0
+Local At-Most-Once Policy Full Test : 2.0
+Local Basic PUT GET  : 2.0
+Local Client Capacity Test : 2.0
+Local Double PUT with version : 2.0
+Local Double Remove : 2.0
+Local Invalid Command : 2.0
+Local Invalid Key Test : 2.0
+Local Invalid Value Test : 2.0
+Local Remove Operation : 2.0
+Local Shutdown Test : 2.0
+Local Single node: 1 Client(s) % Failed : 0.0
+Local Single node: 1 Client(s) % Success : 100.0
+Local Single node: 1 Client(s) % Timeout : 0.0
+Local Single node: 1 Client(s) Average Response Time (ms) : 1.0
+Local Single node: 1 Client(s) Goodput (Requests per Second) : 26251.0
+Local Single node: 1 Client(s) Maximum Response Time (ms) : 8.0
+Local Single node: 1 Client(s) STDEV Response Time (ms) : 1.0
+Local Single node: 1 Client(s) Successful Responses : 1575083
+Local Single node: 1 Client(s) Throughput (Requests per Second) : 26251.0
+Local Single node: 1 Client(s) Timeout Responses : 0
+Local Single node: 1 Client(s) Total Failed Responses : 0
+Local Single node: 1 Client(s) Total Requests (including retries) : 1575083
+Local Single node: 1 Client(s) Total Requests (without retries) : 1575083
+Local Single node: 16 Client(s) % Failed : 0.0
+Local Single node: 16 Client(s) % Success : 100.0
+Local Single node: 16 Client(s) % Timeout : 0.0
+Local Single node: 16 Client(s) Average Response Time (ms) : 1.0
+Local Single node: 16 Client(s) Goodput (Requests per Second) : 195820.0
+Local Single node: 16 Client(s) Maximum Response Time (ms) : 48.0
+Local Single node: 16 Client(s) STDEV Response Time (ms) : 1.0
+Local Single node: 16 Client(s) Successful Responses : 11749378
+Local Single node: 16 Client(s) Throughput (Requests per Second) : 195820.0
+Local Single node: 16 Client(s) Timeout Responses : 0
+Local Single node: 16 Client(s) Total Failed Responses : 0
+Local Single node: 16 Client(s) Total Requests (including retries) : 11749409
+Local Single node: 16 Client(s) Total Requests (without retries) : 11749378
+Local Single node: 64 Client(s) % Failed : 0.0
+Local Single node: 64 Client(s) % Success : 100.0
+Local Single node: 64 Client(s) % Timeout : 0.0
+Local Single node: 64 Client(s) Average Response Time (ms) : 1.0
+Local Single node: 64 Client(s) Goodput (Requests per Second) : 198897.0
+Local Single node: 64 Client(s) Maximum Response Time (ms) : 89.0
+Local Single node: 64 Client(s) STDEV Response Time (ms) : 1.0
+Local Single node: 64 Client(s) Successful Responses : 11933999
+Local Single node: 64 Client(s) Throughput (Requests per Second) : 198897.0
+Local Single node: 64 Client(s) Timeout Responses : 0
+Local Single node: 64 Client(s) Total Failed Responses : 0
+Local Single node: 64 Client(s) Total Requests (including retries) : 11934000
+Local Single node: 64 Client(s) Total Requests (without retries) : 11933999
+Server Count : 80
+Server List : 54.177.50.147_12000_54.177.50.147_12001_54.177.50.147_12002_54.177.50.147_12003_54.177.50.147_12004_54.177.50.147_12005_54.177.50.147_12006_54.177.50.147_12007_54.177.50.147_12008_54.177.50.147_12009_54.177.50.147_12010_54.177.50.147_12011_54.177.50.147_12012_54.177.50.147_12013_54.177.50.147_12014_54.177.50.147_12015_54.177.50.147_12016_54.177.50.147_12017_54.177.50.147_12018_54.177.50.147_12019_54.177.50.147_12020_54.177.50.147_12021_54.177.50.147_12022_54.177.50.147_12023_54.177.50.147_12024_54.177.50.147_12025_54.177.50.147_12026_54.177.50.147_12027_54.177.50.147_12028_54.177.50.147_12029_54.177.50.147_12030_54.177.50.147_12031_54.177.50.147_12032_54.177.50.147_12033_54.177.50.147_12034_54.177.50.147_12035_54.177.50.147_12036_54.177.50.147_12037_54.177.50.147_12038_54.177.50.147_12039_54.177.50.147_12040_54.177.50.147_12041_54.177.50.147_12042_54.177.50.147_12043_54.177.50.147_12044_54.177.50.147_12045_54.177.50.147_12046_54.177.50.147_12047_54.177.50.147_12048_54.177.50.147_12049_54.177.50.147_12050_54.177.50.147_12051_54.177.50.147_12052_54.177.50.147_12053_54.177.50.147_12054_54.177.50.147_12055_54.177.50.147_12056_54.177.50.147_12057_54.177.50.147_12058_54.177.50.147_12059_54.177.50.147_12060_54.177.50.147_12061_54.177.50.147_12062_54.177.50.147_12063_54.177.50.147_12064_54.177.50.147_12065_54.177.50.147_12066_54.177.50.147_12067_54.177.50.147_12068_54.177.50.147_12069_54.177.50.147_12070_54.177.50.147_12071_54.177.50.147_12072_54.177.50.147_12073_54.177.50.147_12074_54.177.50.147_12075_54.177.50.147_12076_54.177.50.147_12077_54.177.50.147_12078_54.177.50.147_12079_
+Single Client Capacity (MiB) for value size of 500 : 40.0
+Single Front Node (At-Most-Once) Policy : 2.0
+Single Front Node At-Most-Once Policy Empty REMs : 2.0
+Single Front Node At-Most-Once Policy Error Return Code : 2.0
+Single Front Node At-Most-Once Policy Full Test : 2.0
+Single Front Node Basic PUT GET  : 2.0
+Single Front Node Double PUT with version : 2.0
+Single Front Node Double Remove : 2.0
+Single Front Node Invalid Command : 2.0
+Single Front Node Invalid Key Test : 2.0
+Single Front Node Invalid Value Test : 2.0
+Single Front Node Multi-Client Crash : 2.0
+Single Front Node Remove Operation : 2.0
+Stage 0 Random Front-End Basic : 2.0
+Stage 0 Random Front-End: 1 Client(s) % Failed : 0.0
+Stage 0 Random Front-End: 1 Client(s) % Success : 100.0
+Stage 0 Random Front-End: 1 Client(s) % Timeout : 0.0
+Stage 0 Random Front-End: 1 Client(s) Average Response Time (ms) : 11.0
+Stage 0 Random Front-End: 1 Client(s) Goodput (Requests per Second) : 96.0
+Stage 0 Random Front-End: 1 Client(s) Maximum Response Time (ms) : 51.0
+Stage 0 Random Front-End: 1 Client(s) STDEV Response Time (ms) : 3.0
+Stage 0 Random Front-End: 1 Client(s) Successful Responses : 5712
+Stage 0 Random Front-End: 1 Client(s) Throughput (Requests per Second) : 96.0
+Stage 0 Random Front-End: 1 Client(s) Timeout Responses : 0
+Stage 0 Random Front-End: 1 Client(s) Total Failed Responses : 0
+Stage 0 Random Front-End: 1 Client(s) Total Requests (including replies) : 5740
+Stage 0 Random Front-End: 1 Client(s) Total Requests (without replies) : 5712
+Stage 0 Random Front-End: 256 Client(s) % Failed : 0.019908824333307464
+Stage 0 Random Front-End: 256 Client(s) % Success : 99.98009117566669
+Stage 0 Random Front-End: 256 Client(s) % Timeout : 0.0
+Stage 0 Random Front-End: 256 Client(s) Average Response Time (ms) : 11.0
+Stage 0 Random Front-End: 256 Client(s) CPU load (loadavg - last one minute) : 1.56
+Stage 0 Random Front-End: 256 Client(s) Goodput (Requests per Second) : 24671.0
+Stage 0 Random Front-End: 256 Client(s) Maximum Response Time (ms) : 132.0
+Stage 0 Random Front-End: 256 Client(s) STDEV Response Time (ms) : 3.0
+Stage 0 Random Front-End: 256 Client(s) Successful Responses : 1481460
+Stage 0 Random Front-End: 256 Client(s) Throughput (Requests per Second) : 24676.0
+Stage 0 Random Front-End: 256 Client(s) Timeout Responses : 0
+Stage 0 Random Front-End: 256 Client(s) Total Failed Responses : 295
+Stage 0 Random Front-End: 256 Client(s) Total Requests (including replies) : 1489227
+Stage 0 Random Front-End: 256 Client(s) Total Requests (without replies) : 1481755
+Stage 0 Random Front-End: 512 Client(s) % Failed : 0.0
+Stage 0 Random Front-End: 512 Client(s) % Success : 100.0
+Stage 0 Random Front-End: 512 Client(s) % Timeout : 0.0
+Stage 0 Random Front-End: 512 Client(s) Average Response Time (ms) : 11.0
+Stage 0 Random Front-End: 512 Client(s) CPU load (loadavg - last one minute) : 2.35
+Stage 0 Random Front-End: 512 Client(s) Goodput (Requests per Second) : 49261.0
+Stage 0 Random Front-End: 512 Client(s) Maximum Response Time (ms) : 132.0
+Stage 0 Random Front-End: 512 Client(s) STDEV Response Time (ms) : 3.0
+Stage 0 Random Front-End: 512 Client(s) Successful Responses : 2957777
+Stage 0 Random Front-End: 512 Client(s) Throughput (Requests per Second) : 49261.0
+Stage 0 Random Front-End: 512 Client(s) Timeout Responses : 0
+Stage 0 Random Front-End: 512 Client(s) Total Failed Responses : 0
+Stage 0 Random Front-End: 512 Client(s) Total Requests (including replies) : 2972473
+Stage 0 Random Front-End: 512 Client(s) Total Requests (without replies) : 2957777
+Stage 0 Random Front-End: 64 Client(s) % Failed : 0.0
+Stage 0 Random Front-End: 64 Client(s) % Success : 100.0
+Stage 0 Random Front-End: 64 Client(s) % Timeout : 0.0
+Stage 0 Random Front-End: 64 Client(s) Average Response Time (ms) : 11.0
+Stage 0 Random Front-End: 64 Client(s) CPU load (loadavg - last one minute) : 0.34
+Stage 0 Random Front-End: 64 Client(s) Goodput (Requests per Second) : 6182.0
+Stage 0 Random Front-End: 64 Client(s) Maximum Response Time (ms) : 131.0
+Stage 0 Random Front-End: 64 Client(s) STDEV Response Time (ms) : 3.0
+Stage 0 Random Front-End: 64 Client(s) Successful Responses : 370967
+Stage 0 Random Front-End: 64 Client(s) Throughput (Requests per Second) : 6182.0
+Stage 0 Random Front-End: 64 Client(s) Timeout Responses : 0
+Stage 0 Random Front-End: 64 Client(s) Total Failed Responses : 0
+Stage 0 Random Front-End: 64 Client(s) Total Requests (including replies) : 372787
+Stage 0 Random Front-End: 64 Client(s) Total Requests (without replies) : 370967
+Stage 0 Single Front-End: 1 Client(s) % Failed : 0.0
+Stage 0 Single Front-End: 1 Client(s) % Success : 100.0
+Stage 0 Single Front-End: 1 Client(s) % Timeout : 0.0
+Stage 0 Single Front-End: 1 Client(s) Average Response Time (ms) : 11.0
+Stage 0 Single Front-End: 1 Client(s) Goodput (Requests per Second) : 95.0
+Stage 0 Single Front-End: 1 Client(s) Maximum Response Time (ms) : 131.0
+Stage 0 Single Front-End: 1 Client(s) STDEV Response Time (ms) : 4.0
+Stage 0 Single Front-End: 1 Client(s) Successful Responses : 5700
+Stage 0 Single Front-End: 1 Client(s) Throughput (Requests per Second) : 95.0
+Stage 0 Single Front-End: 1 Client(s) Timeout Responses : 0
+Stage 0 Single Front-End: 1 Client(s) Total Failed Responses : 0
+Stage 0 Single Front-End: 1 Client(s) Total Requests (including retries) : 5729
+Stage 0 Single Front-End: 1 Client(s) Total Requests (without retries) : 5700
+Stage 0 Single Front-End: 256 Client(s) % Failed : 0.0
+Stage 0 Single Front-End: 256 Client(s) % Success : 100.0
+Stage 0 Single Front-End: 256 Client(s) % Timeout : 0.0
+Stage 0 Single Front-End: 256 Client(s) Average Response Time (ms) : 11.0
+Stage 0 Single Front-End: 256 Client(s) Goodput (Requests per Second) : 24725.0
+Stage 0 Single Front-End: 256 Client(s) Maximum Response Time (ms) : 131.0
+Stage 0 Single Front-End: 256 Client(s) STDEV Response Time (ms) : 3.0
+Stage 0 Single Front-End: 256 Client(s) Successful Responses : 1484196
+Stage 0 Single Front-End: 256 Client(s) Throughput (Requests per Second) : 24725.0
+Stage 0 Single Front-End: 256 Client(s) Timeout Responses : 0
+Stage 0 Single Front-End: 256 Client(s) Total Failed Responses : 0
+Stage 0 Single Front-End: 256 Client(s) Total Requests (including retries) : 1491595
+Stage 0 Single Front-End: 256 Client(s) Total Requests (without retries) : 1484196
+Stage 0 Single Front-End: 512 Client(s) % Failed : 0.0
+Stage 0 Single Front-End: 512 Client(s) % Success : 100.0
+Stage 0 Single Front-End: 512 Client(s) % Timeout : 0.0
+Stage 0 Single Front-End: 512 Client(s) Average Response Time (ms) : 11.0
+Stage 0 Single Front-End: 512 Client(s) Goodput (Requests per Second) : 49331.0
+Stage 0 Single Front-End: 512 Client(s) Maximum Response Time (ms) : 132.0
+Stage 0 Single Front-End: 512 Client(s) STDEV Response Time (ms) : 3.0
+Stage 0 Single Front-End: 512 Client(s) Successful Responses : 2961487
+Stage 0 Single Front-End: 512 Client(s) Throughput (Requests per Second) : 49331.0
+Stage 0 Single Front-End: 512 Client(s) Timeout Responses : 0
+Stage 0 Single Front-End: 512 Client(s) Total Failed Responses : 0
+Stage 0 Single Front-End: 512 Client(s) Total Requests (including retries) : 2976222
+Stage 0 Single Front-End: 512 Client(s) Total Requests (without retries) : 2961487
+Stage 0 Single Front-End: 64 Client(s) % Failed : 0.0
+Stage 0 Single Front-End: 64 Client(s) % Success : 100.0
+Stage 0 Single Front-End: 64 Client(s) % Timeout : 0.0
+Stage 0 Single Front-End: 64 Client(s) Average Response Time (ms) : 11.0
+Stage 0 Single Front-End: 64 Client(s) Goodput (Requests per Second) : 6189.0
+Stage 0 Single Front-End: 64 Client(s) Maximum Response Time (ms) : 131.0
+Stage 0 Single Front-End: 64 Client(s) STDEV Response Time (ms) : 3.0
+Stage 0 Single Front-End: 64 Client(s) Successful Responses : 371382
+Stage 0 Single Front-End: 64 Client(s) Throughput (Requests per Second) : 6189.0
+Stage 0 Single Front-End: 64 Client(s) Timeout Responses : 0
+Stage 0 Single Front-End: 64 Client(s) Total Failed Responses : 0
+Stage 0 Single Front-End: 64 Client(s) Total Requests (including retries) : 373232
+Stage 0 Single Front-End: 64 Client(s) Total Requests (without retries) : 371382
+Stage 1 Suspend Node Count : 6
+Stage 2 Distributed Shutdown Honoured : 2.0
+Stage 2 Random Front-End Basic : 2.0
+Stage 2 Random Front-End: 1 Client(s) % Failed : 0.0
+Stage 2 Random Front-End: 1 Client(s) % Success : 100.0
+Stage 2 Random Front-End: 1 Client(s) % Timeout : 0.0
+Stage 2 Random Front-End: 1 Client(s) Average Response Time (ms) : 11.0
+Stage 2 Random Front-End: 1 Client(s) Goodput (Requests per Second) : 97.0
+Stage 2 Random Front-End: 1 Client(s) Maximum Response Time (ms) : 51.0
+Stage 2 Random Front-End: 1 Client(s) STDEV Response Time (ms) : 3.0
+Stage 2 Random Front-End: 1 Client(s) Successful Responses : 5779
+Stage 2 Random Front-End: 1 Client(s) Throughput (Requests per Second) : 97.0
+Stage 2 Random Front-End: 1 Client(s) Timeout Responses : 0
+Stage 2 Random Front-End: 1 Client(s) Total Failed Responses : 0
+Stage 2 Random Front-End: 1 Client(s) Total Requests (including replies) : 5808
+Stage 2 Random Front-End: 1 Client(s) Total Requests (without replies) : 5779
+Stage 2 Random Front-End: 256 Client(s) % Failed : 0.0
+Stage 2 Random Front-End: 256 Client(s) % Success : 100.0
+Stage 2 Random Front-End: 256 Client(s) % Timeout : 0.0
+Stage 2 Random Front-End: 256 Client(s) Average Response Time (ms) : 11.0
+Stage 2 Random Front-End: 256 Client(s) CPU load (loadavg - last one minute) : 0.96
+Stage 2 Random Front-End: 256 Client(s) Goodput (Requests per Second) : 24713.0
+Stage 2 Random Front-End: 256 Client(s) Maximum Response Time (ms) : 290.0
+Stage 2 Random Front-End: 256 Client(s) STDEV Response Time (ms) : 3.0
+Stage 2 Random Front-End: 256 Client(s) Successful Responses : 1483434
+Stage 2 Random Front-End: 256 Client(s) Throughput (Requests per Second) : 24713.0
+Stage 2 Random Front-End: 256 Client(s) Timeout Responses : 0
+Stage 2 Random Front-End: 256 Client(s) Total Failed Responses : 0
+Stage 2 Random Front-End: 256 Client(s) Total Requests (including replies) : 1490904
+Stage 2 Random Front-End: 256 Client(s) Total Requests (without replies) : 1483434
+Stage 2 Random Front-End: 512 Client(s) % Failed : 0.03780264922587336
+Stage 2 Random Front-End: 512 Client(s) % Success : 99.96219735077413
+Stage 2 Random Front-End: 512 Client(s) % Timeout : 0.0
+Stage 2 Random Front-End: 512 Client(s) Average Response Time (ms) : 11.0
+Stage 2 Random Front-End: 512 Client(s) CPU load (loadavg - last one minute) : 2.50
+Stage 2 Random Front-End: 512 Client(s) Goodput (Requests per Second) : 49277.0
+Stage 2 Random Front-End: 512 Client(s) Maximum Response Time (ms) : 291.0
+Stage 2 Random Front-End: 512 Client(s) STDEV Response Time (ms) : 3.0
+Stage 2 Random Front-End: 512 Client(s) Successful Responses : 2958991
+Stage 2 Random Front-End: 512 Client(s) Throughput (Requests per Second) : 49295.0
+Stage 2 Random Front-End: 512 Client(s) Timeout Responses : 0
+Stage 2 Random Front-End: 512 Client(s) Total Failed Responses : 1119
+Stage 2 Random Front-End: 512 Client(s) Total Requests (including replies) : 2974829
+Stage 2 Random Front-End: 512 Client(s) Total Requests (without replies) : 2960110
+Stage 2 Random Front-End: 64 Client(s) % Failed : 0.0
+Stage 2 Random Front-End: 64 Client(s) % Success : 100.0
+Stage 2 Random Front-End: 64 Client(s) % Timeout : 0.0
+Stage 2 Random Front-End: 64 Client(s) Average Response Time (ms) : 11.0
+Stage 2 Random Front-End: 64 Client(s) CPU load (loadavg - last one minute) : 0.45
+Stage 2 Random Front-End: 64 Client(s) Goodput (Requests per Second) : 6193.0
+Stage 2 Random Front-End: 64 Client(s) Maximum Response Time (ms) : 291.0
+Stage 2 Random Front-End: 64 Client(s) STDEV Response Time (ms) : 3.0
+Stage 2 Random Front-End: 64 Client(s) Successful Responses : 371826
+Stage 2 Random Front-End: 64 Client(s) Throughput (Requests per Second) : 6193.0
+Stage 2 Random Front-End: 64 Client(s) Timeout Responses : 0
+Stage 2 Random Front-End: 64 Client(s) Total Failed Responses : 0
+Stage 2 Random Front-End: 64 Client(s) Total Requests (including replies) : 373686
+Stage 2 Random Front-End: 64 Client(s) Total Requests (without replies) : 371826
+Stage 2 Resumed Node Count : 3
+Stage 2 Single Front-End: 1 Client(s) % Failed : 0.0
+Stage 2 Single Front-End: 1 Client(s) % Success : 100.0
+Stage 2 Single Front-End: 1 Client(s) % Timeout : 0.0
+Stage 2 Single Front-End: 1 Client(s) Average Response Time (ms) : 11.0
+Stage 2 Single Front-End: 1 Client(s) Goodput (Requests per Second) : 97.0
+Stage 2 Single Front-End: 1 Client(s) Maximum Response Time (ms) : 51.0
+Stage 2 Single Front-End: 1 Client(s) STDEV Response Time (ms) : 3.0
+Stage 2 Single Front-End: 1 Client(s) Successful Responses : 5817
+Stage 2 Single Front-End: 1 Client(s) Throughput (Requests per Second) : 97.0
+Stage 2 Single Front-End: 1 Client(s) Timeout Responses : 0
+Stage 2 Single Front-End: 1 Client(s) Total Failed Responses : 0
+Stage 2 Single Front-End: 1 Client(s) Total Requests (including retries) : 5845
+Stage 2 Single Front-End: 1 Client(s) Total Requests (without retries) : 5817
+Stage 2 Single Front-End: 256 Client(s) % Failed : 0.0
+Stage 2 Single Front-End: 256 Client(s) % Success : 100.0
+Stage 2 Single Front-End: 256 Client(s) % Timeout : 0.0
+Stage 2 Single Front-End: 256 Client(s) Average Response Time (ms) : 11.0
+Stage 2 Single Front-End: 256 Client(s) Goodput (Requests per Second) : 24769.0
+Stage 2 Single Front-End: 256 Client(s) Maximum Response Time (ms) : 131.0
+Stage 2 Single Front-End: 256 Client(s) STDEV Response Time (ms) : 3.0
+Stage 2 Single Front-End: 256 Client(s) Successful Responses : 1487143
+Stage 2 Single Front-End: 256 Client(s) Throughput (Requests per Second) : 24769.0
+Stage 2 Single Front-End: 256 Client(s) Timeout Responses : 0
+Stage 2 Single Front-End: 256 Client(s) Total Failed Responses : 0
+Stage 2 Single Front-End: 256 Client(s) Total Requests (including retries) : 1494558
+Stage 2 Single Front-End: 256 Client(s) Total Requests (without retries) : 1487143
+Stage 2 Single Front-End: 512 Client(s) % Failed : 3.034780608965821E-4
+Stage 2 Single Front-End: 512 Client(s) % Success : 99.9996965219391
+Stage 2 Single Front-End: 512 Client(s) % Timeout : 0.0
+Stage 2 Single Front-End: 512 Client(s) Average Response Time (ms) : 11.0
+Stage 2 Single Front-End: 512 Client(s) Goodput (Requests per Second) : 49386.0
+Stage 2 Single Front-End: 512 Client(s) Maximum Response Time (ms) : 290.0
+Stage 2 Single Front-End: 512 Client(s) STDEV Response Time (ms) : 3.0
+Stage 2 Single Front-End: 512 Client(s) Successful Responses : 2965609
+Stage 2 Single Front-End: 512 Client(s) Throughput (Requests per Second) : 49386.0
+Stage 2 Single Front-End: 512 Client(s) Timeout Responses : 0
+Stage 2 Single Front-End: 512 Client(s) Total Failed Responses : 9
+Stage 2 Single Front-End: 512 Client(s) Total Requests (including retries) : 2980553
+Stage 2 Single Front-End: 512 Client(s) Total Requests (without retries) : 2965618
+Stage 2 Single Front-End: 64 Client(s) % Failed : 0.0
+Stage 2 Single Front-End: 64 Client(s) % Success : 100.0
+Stage 2 Single Front-End: 64 Client(s) % Timeout : 0.0
+Stage 2 Single Front-End: 64 Client(s) Average Response Time (ms) : 11.0
+Stage 2 Single Front-End: 64 Client(s) Goodput (Requests per Second) : 6220.0
+Stage 2 Single Front-End: 64 Client(s) Maximum Response Time (ms) : 131.0
+Stage 2 Single Front-End: 64 Client(s) STDEV Response Time (ms) : 3.0
+Stage 2 Single Front-End: 64 Client(s) Successful Responses : 373246
+Stage 2 Single Front-End: 64 Client(s) Throughput (Requests per Second) : 6220.0
+Stage 2 Single Front-End: 64 Client(s) Timeout Responses : 0
+Stage 2 Single Front-End: 64 Client(s) Total Failed Responses : 0
+Stage 2 Single Front-End: 64 Client(s) Total Requests (including retries) : 375053
+Stage 2 Single Front-End: 64 Client(s) Total Requests (without retries) : 373246
+Suspend Verify v2; Stage 1; Key Recovery; : 2.0
+Suspend Verify v2; Stage 1; Key Recovery; % ERROR-INVALID-GET (value or version) : 0.0
+Suspend Verify v2; Stage 1; Key Recovery; % ERROR-OTHER : 0.0
+Suspend Verify v2; Stage 1; Key Recovery; % ERROR-UID : 0.0
+Suspend Verify v2; Stage 1; Key Recovery; % FAILED (Not SUCCESS) : 7.4225
+Suspend Verify v2; Stage 1; Key Recovery; % KEY-NOT-FOUND : 7.4225
+Suspend Verify v2; Stage 1; Key Recovery; % SUCCESS : 92.5775
+Suspend Verify v2; Stage 1; Key Recovery; % TIMEOUT : 0.0
+Suspend Verify v2; Stage 1; Key Recovery; SUCCESS Response Count : 37031.0
+Suspend Verify v2; Stage 1; Key Recovery; Total Value Size (MiB) : 17.6479434967041
+Suspend Verify v2; Stage 2b; Key Recovery; : 2.0
+Suspend Verify v2; Stage 2b; Key Recovery; % ERROR-INVALID-GET (value or version) : 0.0
+Suspend Verify v2; Stage 2b; Key Recovery; % ERROR-OTHER : 0.0
+Suspend Verify v2; Stage 2b; Key Recovery; % ERROR-UID : 0.0
+Suspend Verify v2; Stage 2b; Key Recovery; % FAILED (Not SUCCESS) : 3.44
+Suspend Verify v2; Stage 2b; Key Recovery; % KEY-NOT-FOUND : 3.44
+Suspend Verify v2; Stage 2b; Key Recovery; % SUCCESS : 96.56
+Suspend Verify v2; Stage 2b; Key Recovery; % TIMEOUT : 0.0
+Suspend Verify v2; Stage 2b; Key Recovery; SUCCESS Response Count : 38624.0
+Suspend Verify v2; Stage 2b; Key Recovery; Total Value Size (MiB) : 18.393932342529297
+Suspend Verify v2; Stage 2c; Key Recovery; : 2.0
+Suspend Verify v2; Stage 2c; Key Recovery; % ERROR-INVALID-GET (value or version) : 0.0
+Suspend Verify v2; Stage 2c; Key Recovery; % ERROR-OTHER : 0.0
+Suspend Verify v2; Stage 2c; Key Recovery; % ERROR-UID : 0.0
+Suspend Verify v2; Stage 2c; Key Recovery; % FAILED (Not SUCCESS) : 0.0
+Suspend Verify v2; Stage 2c; Key Recovery; % KEY-NOT-FOUND : 0.0
+Suspend Verify v2; Stage 2c; Key Recovery; % SUCCESS : 100.0
+Suspend Verify v2; Stage 2c; Key Recovery; % TIMEOUT : 0.0
+Suspend Verify v2; Stage 2c; Key Recovery; SUCCESS Response Count : 20000.0
+Suspend Verify v2; Stage 2c; Key Recovery; Total Value Size (MiB) : 9.536245346069336
+Test Start Time : Tue Mar 10 20:51:03 UTC 2026
+Result Verification Code : C84DFCCF90EF99D769081A3140524A52
+[Info] Number of collected result fields: 359
+[Info] The expected number of results is: 359
+[Info] Submission Successful!
+[Info] Results successfully submitted.
+[Info] Completed A9 Tests.
+Testing completed in 1825.289s

@@ -2,26 +2,26 @@
 # README
 
 **Group ID:** G23  
-**Verification Code:** B007671A005A268466A3A2A1E6A950E6
+**Verification Code:** C84DFCCF90EF99D769081A3140524A52
 
 ## Run Command
 ```bash
-./start.sh server remote 20 "-Xmx64m" upload/server.jar ""
+./start.sh server remote 80 "-Xmx512m" upload/server.jar ""  
 ```
-using the terraform deployment
-The script used server.jar to run the servers which I then copied into A7.jar.
+upload/server.jar was copied into A9.jar
 
 ## Brief Description
-Distributed key-value store with epidemic membership protocol for failure detection and gossip dissemination across a 20-node cluster using logical clocks.
-Used three hop routing for node to node forwarding, a consistent hashmap ring with 32 vnodes per physical node.
+Implemented a distributed key-value store with an epidemic membership protocol for failure detection and gossip dissemination across a 30-node cluster. Nodes maintain a consistent hash ring with 32 virtual nodes per physical node and use three-hop routing for inter-node request forwarding.
+To maximize throughput, the server binds 8 receiving sockets to the same port via SO_REUSEPORT and maintains a pool of 4 sending sockets, allowing both client-facing and inter-node traffic to share the same port without contention.
+Key migration is push-based: when a node detects a peer rejoining the cluster, it computes the affected hash ranges and pushes the relevant keys to the recovering node over TCP. A connection pool controls concurrency on the sender side, and a CRC32 checksum ensure correctness.
 
 ## Files
-- **Compiled jar:** `A7.jar`
+- **Compiled jar:** `A9.jar`
 - **Servers list:** `servers.txt`
-- **Log file:** `A7-2026-02-23-22-07-16.log`
+- **Log file:** `A9-2026-03-10-21-21-28.log`
 
 ## Location of System.exit(0)
 
-- src/main/java/com/g23/CPEN431/A7/KVStore.java line 373
+- src/main/java/com/g23/CPEN431/A9/KVStore.java line 280
 ```
 
