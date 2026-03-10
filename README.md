@@ -1,7 +1,7 @@
 
 # README
 
-**Group ID:** G23  
+**Group ID:** G23 (Aqua) or G22 (Ivory)
 **Verification Code:** C84DFCCF90EF99D769081A3140524A52
 
 ## Run Command
