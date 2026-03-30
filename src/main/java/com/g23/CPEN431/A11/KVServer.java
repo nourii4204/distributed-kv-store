@@ -3,6 +3,7 @@ package com.g23.CPEN431.A11;
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
+import java.net.ResponseCache;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -72,12 +73,13 @@ public class KVServer {
 
             RequestCache requestCache = new RequestCache();
 
-            KVStore store = new KVStore(requestCache, pid, hashRing, myAddress);
 
-            // Pass hashRing and myAddress to handler for routing
-            RequestReplyHandler handler = new RequestReplyHandler(
-                     requestCache, store, hashRing, myAddress
-            );
+            KVStore store = new KVStore(requestCache, pid, hashRing, myAddress);
+            ReplicaManager replicaManager = new ReplicaManager(port, store);
+            replicaManager.start();
+
+                    // Pass hashRing and myAddress to handler for routing
+
 
             MigrationManager migrationManager = new MigrationManager(myAddress, port, store);
             migrationManager.start();
@@ -102,6 +104,10 @@ public class KVServer {
                 System.exit(1);
             }
             System.err.println("[KVServer] After epidemic");
+
+            RequestReplyHandler handler = new RequestReplyHandler(
+                    requestCache, store, hashRing, myAddress, replicaManager,epidemic
+                    );
 
             store.setShutdownTargets(handler, epidemic);
 

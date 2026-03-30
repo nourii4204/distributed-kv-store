@@ -1,0 +1,3608 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::arrayBaseOffset has been called by com.google.protobuf.UnsafeUtil$MemoryAccessor (file:/Users/nour/Desktop/CPEN431/cpen431_2026_project_g23/target/A11-1.0-SNAPSHOT-jar-with-dependencies.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.protobuf.UnsafeUtil$MemoryAccessor
+WARNING: sun.misc.Unsafe::arrayBaseOffset will be removed in a future release
+[ReplicaManager] Listening on port 16005
+[Migration] Listening on port 14005
+[KVServer] Before epidemic
+[KVServer] Epidemic created
+[KVServer] Epidemic started
+[KVServer] After epidemic
+[KVServer] After storing
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[DEBUG] RECOVERED (gossip): localhost:12039
+[Recover] localhost:12039 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12039
+[Recover] localhost:12039 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[DEBUG] RECOVERED (gossip): localhost:12039
+[Recover] localhost:12039 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12039
+[Recover] localhost:12039 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12009
+[Recover] localhost:12009 added to ring after 3ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[Recover] localhost:12009 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12019
+[Recover] localhost:12009 added to ring after 2ms
+[Recover] localhost:12019 added to ring after 2ms
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[Recover] localhost:12009 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12019
+[Recover] localhost:12004 added to ring after 1ms
+[Recover] localhost:12019 added to ring after 2ms
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12019
+[DEBUG] RECOVERED (gossip): localhost:12004
+[Recover] localhost:12019 added to ring after 1ms
+[Recover] localhost:12004 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[DEBUG] RECOVERED (gossip): localhost:12009
+[Recover] localhost:12009 added to ring after 3ms
+[STATUS] Me: localhost:12005 | Ring: 38 | Alive: 38 | Dead: 2
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12009
+[Recover] localhost:12009 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[BULK PUT] BEGIN 
+[Migration] Received 44 keys, migrationId=51585204745531
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BackupWrite] avg=79us count=5000
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12007
+[Recover] localhost:12007 added to ring after 4ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[STATUS] Me: localhost:12005 | Ring: 36 | Alive: 36 | Dead: 4
+[DEBUG] RECOVERED (gossip): localhost:12037
+[Recover] localhost:12037 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[Recover] localhost:12007 added to ring after 2ms
+[Recover] localhost:12037 added to ring after 4ms
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[Recover] localhost:12037 added to ring after 2ms
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[Recover] localhost:12007 added to ring after 2ms
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[Recover] localhost:12037 added to ring after 3ms
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[Recover] localhost:12007 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 36 | Alive: 36 | Dead: 4
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12020
+[Recover] localhost:12007 added to ring after 2ms
+[Recover] localhost:12020 added to ring after 2ms
+[BULK PUT] BEGIN 
+[Migration] Received 182 keys, migrationId=51711389071187
+[STATUS] Me: localhost:12005 | Ring: 36 | Alive: 36 | Dead: 4
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12007
+[Recover] localhost:12007 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[DEBUG] RECOVERED (gossip): localhost:12007
+[Recover] localhost:12007 added to ring after 4ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12028
+[Recover] localhost:12028 added to ring after 2ms
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12028
+[Recover] localhost:12028 added to ring after 3ms
+[BULK PUT] BEGIN 
+[Migration] Received 14 keys, migrationId=51568297301099
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[Recover] localhost:12028 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 33 | Alive: 33 | Dead: 7
+[BULK PUT] BEGIN 
+[Migration] Received 146 keys, migrationId=51611112319473
+[BULK PUT] BEGIN 
+[Migration] Received 14 keys, migrationId=51566715448293
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12028
+[Recover] localhost:12028 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 32 | Alive: 32 | Dead: 8
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12022
+[Recover] localhost:12022 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[Recover] localhost:12028 added to ring after 1ms
+[BULK PUT] BEGIN 
+[Migration] Received 14 keys, migrationId=51565888159258
+[DEBUG] RECOVERED (gossip): localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[Recover] localhost:12022 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] RECOVERED (gossip): localhost:12028
+[Recover] localhost:12028 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12022
+[Recover] localhost:12022 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 32 | Alive: 32 | Dead: 8
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[BULK PUT] BEGIN 
+[Migration] Received 26 keys, migrationId=51654299319408
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[DEBUG] RECOVERED (gossip): localhost:12022
+[Recover] localhost:12022 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[BULK PUT] BEGIN 
+[Migration] Received 14 keys, migrationId=51568976919711
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[BackupWrite] avg=73us count=10000
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[BULK PUT] BEGIN 
+[Migration] Received 42 keys, migrationId=51582588309066
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[BULK PUT] BEGIN 
+[Migration] Received 42 keys, migrationId=51585459966534
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[STATUS] Me: localhost:12005 | Ring: 30 | Alive: 30 | Dead: 10
+[DEBUG] RECOVERED (gossip): localhost:12011
+[Recover] localhost:12011 added to ring after 4ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] RECOVERED (gossip): localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[Recover] localhost:12011 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] RECOVERED (gossip): localhost:12015
+[Recover] localhost:12015 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[Recover] localhost:12011 added to ring after 1ms
+[DEBUG] localhost:12034 DEAD (missed 100 heartbeat rounds)
+[ReReplicate] Sending 47 keys to localhost:12023 after localhost:12034 died
+[ReReplicate] Sending 36 keys to localhost:12025 after localhost:12034 died
+[ReReplicate] Sending 26 keys to localhost:12026 after localhost:12034 died
+[ReReplicate] Sending 39 keys to localhost:12018 after localhost:12034 died
+[ReReplicate] Sending 18 keys to localhost:12029 after localhost:12034 died
+[ReReplicate] Done. Processed 166 keys, 5 target nodes
+[STATUS] Me: localhost:12005 | Ring: 29 | Alive: 29 | Dead: 11
+[DEBUG] RECOVERED (gossip): localhost:12034
+[Recover] localhost:12034 added to ring after 1ms
+[SendCopy] Sending 39 keys to localhost:12018
+[SendCopy] Sending 26 keys to localhost:12026
+[SendCopy] Sending 36 keys to localhost:12025
+[SendCopy] Sending 18 keys to localhost:12029
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14026
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14025
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14018
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14029
+[SendCopy] ACK from localhost:12025
+[SendCopy] ACK from localhost:12018
+[SendCopy] Sending 47 keys to localhost:12023
+[SendCopy] ACK from localhost:12026
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14023
+[SendCopy] ACK from localhost:12029
+[SendCopy] ACK from localhost:12023
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12034
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] RECOVERED (gossip): localhost:12034
+[Recover] localhost:12034 added to ring after 2ms
+[DEBUG] RECOVERED (gossip): localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12034
+[Recover] localhost:12011 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] RECOVERED (gossip): localhost:12034
+[Recover] localhost:12034 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12034
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[BULK PUT] BEGIN 
+[Migration] Received 42 keys, migrationId=51584220162193
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[STATUS] Me: localhost:12005 | Ring: 28 | Alive: 28 | Dead: 12
+[Recover] localhost:12028 added to ring after 7ms
+[DEBUG] RECOVERED (heartbeat): localhost:12028
+[DEBUG] RECOVERED (heartbeat): localhost:12015
+[Recover] localhost:12015 added to ring after 19ms
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12022
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12019
+[DEBUG] RECOVERED (gossip): localhost:12011
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12034
+[DEBUG] RECOVERED (gossip): localhost:12007
+[Recover] localhost:12009 added to ring after 0ms
+[Recover] localhost:12022 added to ring after 1ms
+[Recover] localhost:12007 added to ring after 10ms
+[Recover] localhost:12038 added to ring after 0ms
+[Recover] localhost:12020 added to ring after 0ms
+[Recover] localhost:12019 added to ring after 0ms
+[Recover] localhost:12037 added to ring after 1ms
+[Recover] localhost:12034 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[Recover] localhost:12004 added to ring after 1ms
+[Recover] localhost:12011 added to ring after 3ms
+[DEBUG] RECOVERED (heartbeat): localhost:12004
+[Recover] localhost:12004 added to ring after 3ms
+[BULK PUT] BEGIN 
+[Migration] Received 18 keys, migrationId=51618036137484
+[DEBUG] RECOVERED (gossip): localhost:12019
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12007
+[Recover] localhost:12007 added to ring after 1ms
+[Recover] localhost:12020 added to ring after 1ms
+[Recover] localhost:12037 added to ring after 1ms
+[Recover] localhost:12019 added to ring after 1ms
+[BULK PUT] BEGIN 
+[Migration] Received 26 keys, migrationId=51652818617846
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[BULK PUT] BEGIN 
+[Migration] Received 12 keys, migrationId=51557725236312
+[DEBUG] RECOVERED (heartbeat): localhost:12004
+[Recover] localhost:12004 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[Recover] localhost:12028 added to ring after 0ms
+[Recover] localhost:12038 added to ring after 0ms
+[Recover] localhost:12022 added to ring after 0ms
+[DEBUG] localhost:12034 DEAD (missed 104 heartbeat rounds)
+[ReReplicate] Sending 39 keys to localhost:12001 after localhost:12034 died
+[ReReplicate] Sending 47 keys to localhost:12023 after localhost:12034 died
+[ReReplicate] Sending 36 keys to localhost:12025 after localhost:12034 died
+[ReReplicate] Sending 26 keys to localhost:12026 after localhost:12034 died
+[ReReplicate] Sending 18 keys to localhost:12029 after localhost:12034 died
+[ReReplicate] Done. Processed 166 keys, 5 target nodes
+[STATUS] Me: localhost:12005 | Ring: 33 | Alive: 33 | Dead: 7
+[SendCopy] Sending 39 keys to localhost:12001
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14001
+[SendCopy] Sending 47 keys to localhost:12023
+[SendCopy] EOF from localhost:12023 (will retry)
+[SendCopy] Sending 26 keys to localhost:12026
+[SendCopy] EOF from localhost:12026 (will retry)
+[DEBUG] RECOVERED (gossip): localhost:12034
+[SendCopy] Sending 18 keys to localhost:12029
+[Recover] localhost:12034 added to ring after 0ms
+[SendCopy] ACK from localhost:12001
+[SendCopy] Sending 36 keys to localhost:12025
+[SendCopy] EOF from localhost:12025 (will retry)
+[SendCopy] SocketException to localhost:12029: Connection reset
+[BULK PUT] BEGIN 
+[Migration] Received 36 keys, migrationId=51567159808648
+[BULK PUT] BEGIN 
+[Migration] Received 133 keys, migrationId=51670783795277
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12034
+[DEBUG] RECOVERED (gossip): localhost:12034
+[DEBUG] RECOVERED (gossip): localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[Recover] localhost:12034 added to ring after 1ms
+[Recover] localhost:12022 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[Recover] localhost:12011 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12034
+[BULK PUT] BEGIN 
+[Migration] Received 33 keys, migrationId=51592510190172
+[SendCopy] Retry 2/5 to localhost:12023
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14023
+[SendCopy] ACK from localhost:12023
+[SendCopy] Retry 2/5 to localhost:12025
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14025
+[SendCopy] ACK from localhost:12025
+[SendCopy] Retry 2/5 to localhost:12026
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14026
+[SendCopy] Retry 2/5 to localhost:12029
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14029
+[SendCopy] ACK from localhost:12026
+[SendCopy] ACK from localhost:12029
+[BULK PUT] BEGIN 
+[Migration] Received 343 keys, migrationId=51617831944217
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[Recover] localhost:12004 added to ring after 1ms
+[Recover] localhost:12028 added to ring after 0ms
+[BULK PUT] BEGIN 
+[Migration] Received 146 keys, migrationId=51609254503710
+[BULK PUT] BEGIN 
+[Migration] Received 255 keys, migrationId=51681923226333
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12023
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[BULK PUT] BEGIN 
+[Migration] Received 433 keys, migrationId=51662293538000
+[DEBUG] RECOVERED (heartbeat): localhost:12000
+[Recover] localhost:12000 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12039
+[Recover] localhost:12039 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 12 | Alive: 12 | Dead: 28
+[DEBUG] RECOVERED (heartbeat): localhost:12006
+[Recover] localhost:12006 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12016
+[Recover] localhost:12016 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12023
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12024
+[Recover] localhost:12026 added to ring after 0ms
+[Recover] localhost:12032 added to ring after 0ms
+[Recover] localhost:12012 added to ring after 0ms
+[Recover] localhost:12029 added to ring after 0ms
+[Recover] localhost:12017 added to ring after 0ms
+[Recover] localhost:12015 added to ring after 0ms
+[Recover] localhost:12021 added to ring after 0ms
+[Recover] localhost:12010 added to ring after 0ms
+[Recover] localhost:12023 added to ring after 0ms
+[Recover] localhost:12001 added to ring after 1ms
+[Recover] localhost:12002 added to ring after 1ms
+[Recover] localhost:12036 added to ring after 1ms
+[Recover] localhost:12003 added to ring after 1ms
+[Recover] localhost:12027 added to ring after 0ms
+[Recover] localhost:12031 added to ring after 1ms
+[Recover] localhost:12014 added to ring after 1ms
+[Recover] localhost:12024 added to ring after 1ms
+[BULK PUT] BEGIN 
+[Migration] Received 23 keys, migrationId=51709766142233
+[DEBUG] RECOVERED (heartbeat): localhost:12004
+[Recover] localhost:12004 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12023
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] RECOVERED (heartbeat): localhost:12000
+[Recover] localhost:12000 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12023
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12024
+[Recover] localhost:12023 added to ring after 1ms
+[Recover] localhost:12010 added to ring after 2ms
+[DEBUG] RECOVERED (gossip): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12002
+[Recover] localhost:12003 added to ring after 1ms
+[Recover] localhost:12032 added to ring after 1ms
+[Recover] localhost:12015 added to ring after 3ms
+[Recover] localhost:12014 added to ring after 2ms
+[Recover] localhost:12031 added to ring after 2ms
+[Recover] localhost:12036 added to ring after 2ms
+[Recover] localhost:12001 added to ring after 2ms
+[Recover] localhost:12016 added to ring after 2ms
+[Recover] localhost:12017 added to ring after 2ms
+[Recover] localhost:12026 added to ring after 3ms
+[Recover] localhost:12027 added to ring after 4ms
+[Recover] localhost:12006 added to ring after 4ms
+[Recover] localhost:12029 added to ring after 2ms
+[Recover] localhost:12039 added to ring after 2ms
+[Recover] localhost:12012 added to ring after 2ms
+[Recover] localhost:12024 added to ring after 2ms
+[Recover] localhost:12021 added to ring after 2ms
+[Recover] localhost:12002 added to ring after 3ms
+[DEBUG] RECOVERED (gossip): localhost:12004
+[Recover] localhost:12004 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12023
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] RECOVERED (heartbeat): localhost:12031
+[Recover] localhost:12031 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12001
+[Recover] localhost:12001 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12023
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12010
+[Recover] localhost:12036 added to ring after 1ms
+[Recover] localhost:12012 added to ring after 0ms
+[Recover] localhost:12017 added to ring after 0ms
+[Recover] localhost:12000 added to ring after 0ms
+[Recover] localhost:12021 added to ring after 0ms
+[Recover] localhost:12010 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12006
+[Recover] localhost:12026 added to ring after 1ms
+[Recover] localhost:12003 added to ring after 0ms
+[Recover] localhost:12024 added to ring after 0ms
+[Recover] localhost:12006 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 0ms
+[Recover] localhost:12023 added to ring after 0ms
+[Recover] localhost:12016 added to ring after 1ms
+[Recover] localhost:12015 added to ring after 0ms
+[Recover] localhost:12029 added to ring after 0ms
+[Recover] localhost:12002 added to ring after 1ms
+[Recover] localhost:12027 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12013
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12025
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] RECOVERED (heartbeat): localhost:12008
+[Recover] localhost:12008 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 23 | Alive: 23 | Dead: 17
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] RECOVERED (gossip): localhost:12018
+[Recover] localhost:12018 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12008
+[DEBUG] RECOVERED (gossip): localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12013
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12025
+[DEBUG] RECOVERED (gossip): localhost:12027
+[Recover] localhost:12033 added to ring after 0ms
+[Recover] localhost:12028 added to ring after 0ms
+[Recover] localhost:12027 added to ring after 1ms
+[Recover] localhost:12032 added to ring after 1ms
+[Recover] localhost:12008 added to ring after 0ms
+[Recover] localhost:12025 added to ring after 1ms
+[Recover] localhost:12000 added to ring after 0ms
+[Recover] localhost:12013 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12000
+[Recover] localhost:12014 added to ring after 0ms
+[Recover] localhost:12031 added to ring after 0ms
+[Recover] localhost:12017 added to ring after 0ms
+[Recover] localhost:12016 added to ring after 0ms
+[Recover] localhost:12001 added to ring after 0ms
+[Recover] localhost:12000 added to ring after 0ms
+[Recover] localhost:12015 added to ring after 0ms
+[Recover] localhost:12012 added to ring after 0ms
+[Recover] localhost:12039 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12023
+[DEBUG] RECOVERED (gossip): localhost:12023
+[Recover] localhost:12023 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12014
+[Recover] localhost:12014 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12016
+[Recover] localhost:12017 added to ring after 0ms
+[Recover] localhost:12016 added to ring after 1ms
+[Recover] localhost:12039 added to ring after 0ms
+[Recover] localhost:12001 added to ring after 0ms
+[Recover] localhost:12012 added to ring after 1ms
+[Recover] localhost:12031 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12002
+[Recover] localhost:12002 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12002
+[Recover] localhost:12002 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[Recover] localhost:12031 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 27 | Alive: 27 | Dead: 13
+[DEBUG] RECOVERED (heartbeat): localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12023
+[Recover] localhost:12016 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12012
+[Recover] localhost:12012 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12023
+[Recover] localhost:12039 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[Recover] localhost:12001 added to ring after 3ms
+[Recover] localhost:12017 added to ring after 0ms
+[Recover] localhost:12023 added to ring after 3ms
+[Recover] localhost:12031 added to ring after 3ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12027
+[Recover] localhost:12027 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12001
+[Recover] localhost:12001 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12014
+[Recover] localhost:12016 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12014
+[Recover] localhost:12014 added to ring after 0ms
+[Recover] localhost:12001 added to ring after 0ms
+[Recover] localhost:12016 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] RECOVERED (heartbeat): localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12001
+[Recover] localhost:12016 added to ring after 1ms
+[Recover] localhost:12014 added to ring after 0ms
+[Recover] localhost:12001 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[Recover] localhost:12016 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[Recover] localhost:12014 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[Recover] localhost:12027 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 30 | Alive: 30 | Dead: 10
+[DEBUG] RECOVERED (gossip): localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[Recover] localhost:12001 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12027
+[Recover] localhost:12027 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[STATUS] Me: localhost:12005 | Ring: 30 | Alive: 30 | Dead: 10
+[DEBUG] RECOVERED (gossip): localhost:12027
+[Recover] localhost:12027 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12027
+[Recover] localhost:12027 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12027
+[Recover] localhost:12027 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[BULK PUT] BEGIN 
+[Migration] Received 3 keys, migrationId=51560918721463
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[BULK PUT] BEGIN 
+[Migration] Received 10 keys, migrationId=51560416822748
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[BULK PUT] BEGIN 
+[Migration] Received 8 keys, migrationId=51560749796926
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[BULK PUT] BEGIN 
+[Migration] Received 11 keys, migrationId=51557151550419
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[BULK PUT] BEGIN 
+[Migration] Received 163 keys, migrationId=51558118136403
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[BULK PUT] BEGIN 
+[Migration] Received 104 keys, migrationId=51559763747109
+[BULK PUT] BEGIN 
+[Migration] Received 34 keys, migrationId=51560435277503
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[BULK PUT] BEGIN 
+[Migration] Received 33 keys, migrationId=51661685751501
+[BULK PUT] BEGIN 
+[Migration] Received 122 keys, migrationId=51663571821355
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] RECOVERED (heartbeat): localhost:12038
+[DEBUG] RECOVERED (heartbeat): localhost:12037
+[DEBUG] RECOVERED (heartbeat): localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[Recover] Migration already in progress for localhost:12037, skipping
+[DEBUG] RECOVERED (heartbeat): localhost:12037
+[Recover] Migration already in progress for localhost:12038, skipping
+[DEBUG] RECOVERED (heartbeat): localhost:12038
+[Recover] localhost:12009 added to ring after 35ms
+[Recover] localhost:12038 added to ring after 34ms
+[Recover] localhost:12037 added to ring after 33ms
+[Recover] Migration already in progress for localhost:12009, skipping
+[DEBUG] RECOVERED (heartbeat): localhost:12009
+[BULK PUT] BEGIN 
+[Migration] Received 10 keys, migrationId=51579150616248
+[BULK PUT] BEGIN 
+[Migration] Received 32 keys, migrationId=51700871378775
+[BULK PUT] BEGIN 
+[Migration] Received 20 keys, migrationId=51704263234609
+[BULK PUT] BEGIN 
+[Migration] Received 204 keys, migrationId=51677959260197
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 32 keys, migrationId=51700073662887
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[BULK PUT] BEGIN 
+[Migration] Received 12 keys, migrationId=51582071644881
+[DEBUG] RECOVERED (heartbeat): localhost:12039
+[Recover] localhost:12039 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12000
+[Recover] localhost:12004 added to ring after 1ms
+[Recover] localhost:12001 added to ring after 0ms
+[Recover] localhost:12002 added to ring after 0ms
+[Recover] localhost:12028 added to ring after 0ms
+[Recover] localhost:12000 added to ring after 0ms
+[Recover] localhost:12003 added to ring after 3ms
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 133 keys, migrationId=51706995183888
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12013
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12023
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12013
+[Recover] localhost:12013 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 25 | Alive: 28 | Dead: 12
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51699704383530
+[DEBUG] RECOVERED (heartbeat): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12023
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12016
+[Recover] localhost:12004 added to ring after 1ms
+[Recover] localhost:12023 added to ring after 0ms
+[Recover] localhost:12016 added to ring after 0ms
+[Recover] localhost:12039 added to ring after 0ms
+[Recover] localhost:12027 added to ring after 1ms
+[Recover] localhost:12026 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12013
+[DEBUG] RECOVERED (gossip): localhost:12027
+[Recover] localhost:12027 added to ring after 2ms
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12013
+[DEBUG] RECOVERED (gossip): localhost:12039
+[Recover] localhost:12026 added to ring after 1ms
+[Recover] localhost:12004 added to ring after 1ms
+[Recover] localhost:12013 added to ring after 1ms
+[Recover] localhost:12039 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12013
+[DEBUG] RECOVERED (gossip): localhost:12012
+[Recover] localhost:12012 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12013
+[DEBUG] RECOVERED (gossip): localhost:12027
+[Recover] localhost:12039 added to ring after 1ms
+[Recover] localhost:12013 added to ring after 1ms
+[Recover] localhost:12026 added to ring after 1ms
+[Recover] localhost:12027 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 154 keys, migrationId=51702610891254
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 44 keys, migrationId=51701719897626
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 1 keys, migrationId=51702157915947
+[BULK PUT] BEGIN 
+[Migration] Received 87 keys, migrationId=51701505591328
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 11 keys, migrationId=51700116807736
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 44 keys, migrationId=51700533828953
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 16 keys, migrationId=51605370461199
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51705823949334
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51707065780129
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 33 keys, migrationId=51660532702266
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BackupWrite] avg=70us count=15000
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 122 keys, migrationId=51661918041268
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 12 keys, migrationId=51579462280450
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51706862292229
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[BULK PUT] BEGIN 
+[Migration] Received 20 keys, migrationId=51705659584607
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 34 | Dead: 6
+[DEBUG] RECOVERED (heartbeat): localhost:12007
+[DEBUG] RECOVERED (heartbeat): localhost:12020
+[Recover] localhost:12020 added to ring after 28ms
+[Recover] localhost:12007 added to ring after 28ms
+[DEBUG] RECOVERED (heartbeat): localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12034
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] RECOVERED (heartbeat): localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[Recover] Migration already in progress for localhost:12020, skipping
+[DEBUG] RECOVERED (heartbeat): localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[Recover] Migration already in progress for localhost:12020, skipping
+[DEBUG] RECOVERED (heartbeat): localhost:12020
+[DEBUG] RECOVERED (heartbeat): localhost:12007
+[Recover] localhost:12034 added to ring after 1ms
+[Recover] localhost:12011 added to ring after 9ms
+[Migrate] Sending 58 keys to localhost:12020
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14020
+[Recover] localhost:12007 added to ring after 40ms
+[Migrate] ACK from localhost:12020
+[Recover] localhost:12020 added to ring after 51ms
+[DEBUG] RECOVERED (heartbeat): localhost:12037
+[Recover] localhost:12037 added to ring after 1ms
+[BULK PUT] BEGIN 
+[Migration] Received 199 keys, migrationId=51627267304180
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12034
+[Recover] localhost:12028 added to ring after 2ms
+[BULK PUT] BEGIN 
+[Migration] Received 3 keys, migrationId=51615370524179
+[STATUS] Me: localhost:12005 | Ring: 32 | Alive: 33 | Dead: 7
+[DEBUG] RECOVERED (gossip): localhost:12034
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12022
+[Recover] localhost:12034 added to ring after 4ms
+[Recover] localhost:12022 added to ring after 1ms
+[Recover] localhost:12038 added to ring after 2ms
+[BULK PUT] BEGIN 
+[Migration] Received 13 keys, migrationId=51676965624559
+[BULK PUT] BEGIN 
+[Migration] Received 54 keys, migrationId=51589931844582
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12034
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] RECOVERED (heartbeat): localhost:12037
+[Recover] localhost:12037 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] RECOVERED (heartbeat): localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] RECOVERED (heartbeat): localhost:12014
+[Recover] localhost:12014 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12032
+[Recover] localhost:12032 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12034
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12022
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12019
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12028
+[Recover] localhost:12004 added to ring after 0ms
+[Recover] localhost:12038 added to ring after 0ms
+[Recover] localhost:12012 added to ring after 1ms
+[Recover] localhost:12014 added to ring after 0ms
+[Recover] localhost:12032 added to ring after 0ms
+[Recover] localhost:12029 added to ring after 0ms
+[Recover] localhost:12035 added to ring after 0ms
+[Recover] localhost:12015 added to ring after 1ms
+[Recover] localhost:12034 added to ring after 0ms
+[Recover] localhost:12010 added to ring after 0ms
+[Recover] localhost:12021 added to ring after 0ms
+[Recover] localhost:12000 added to ring after 0ms
+[Recover] localhost:12022 added to ring after 0ms
+[Recover] localhost:12002 added to ring after 1ms
+[Recover] localhost:12024 added to ring after 0ms
+[Recover] localhost:12019 added to ring after 3ms
+[Recover] localhost:12003 added to ring after 4ms
+[Recover] localhost:12028 added to ring after 4ms
+[Recover] localhost:12026 added to ring after 4ms
+[Recover] localhost:12009 added to ring after 4ms
+[Recover] localhost:12027 added to ring after 4ms
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12034
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[Recover] localhost:12020 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] RECOVERED (heartbeat): localhost:12026
+[Recover] localhost:12026 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] RECOVERED (heartbeat): localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12008
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12033
+[DEBUG] RECOVERED (heartbeat): localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[Recover] Migration already in progress for localhost:12003, skipping
+[DEBUG] RECOVERED (heartbeat): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12008
+[DEBUG] RECOVERED (gossip): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[Recover] localhost:12033 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12008
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12000
+[Recover] localhost:12029 added to ring after 0ms
+[Recover] localhost:12028 added to ring after 0ms
+[Recover] localhost:12038 added to ring after 1ms
+[Recover] localhost:12021 added to ring after 0ms
+[Recover] localhost:12026 added to ring after 0ms
+[Recover] localhost:12027 added to ring after 0ms
+[Recover] localhost:12031 added to ring after 0ms
+[Recover] localhost:12002 added to ring after 0ms
+[Recover] localhost:12017 added to ring after 1ms
+[Recover] localhost:12035 added to ring after 1ms
+[Recover] localhost:12010 added to ring after 1ms
+[Recover] localhost:12012 added to ring after 34ms
+[Recover] localhost:12015 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[Recover] localhost:12014 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[Recover] localhost:12008 added to ring after 4ms
+[Migrate] Sending 201 keys to localhost:12003
+[Recover] localhost:12032 added to ring after 4ms
+[Recover] localhost:12000 added to ring after 4ms
+[Recover] localhost:12024 added to ring after 4ms
+[Migration] Opening new TCP connection to localhost/127.0.0.1:14003
+[Migrate] ACK from localhost:12003
+[Recover] localhost:12003 added to ring after 15ms
+[DEBUG] RECOVERED (heartbeat): localhost:12002
+[Recover] localhost:12002 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12014
+[Recover] localhost:12038 added to ring after 0ms
+[Recover] localhost:12010 added to ring after 0ms
+[Recover] localhost:12012 added to ring after 0ms
+[Recover] localhost:12035 added to ring after 0ms
+[Recover] localhost:12028 added to ring after 0ms
+[Recover] localhost:12026 added to ring after 1ms
+[Recover] localhost:12024 added to ring after 1ms
+[Recover] localhost:12029 added to ring after 0ms
+[Recover] localhost:12015 added to ring after 1ms
+[Recover] localhost:12027 added to ring after 0ms
+[Recover] localhost:12000 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 0ms
+[Recover] localhost:12003 added to ring after 0ms
+[Recover] localhost:12021 added to ring after 0ms
+[Recover] localhost:12032 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12004
+[Recover] localhost:12004 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] RECOVERED (heartbeat): localhost:12003
+[Recover] localhost:12003 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12037
+[Recover] localhost:12037 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] RECOVERED (heartbeat): localhost:12032
+[Recover] localhost:12032 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12008
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12035
+[Recover] localhost:12017 added to ring after 1ms
+[Recover] localhost:12012 added to ring after 0ms
+[Recover] localhost:12026 added to ring after 0ms
+[Recover] localhost:12008 added to ring after 1ms
+[Recover] localhost:12003 added to ring after 0ms
+[Recover] localhost:12031 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 1ms
+[Recover] localhost:12009 added to ring after 1ms
+[Recover] localhost:12027 added to ring after 5ms
+[Recover] localhost:12021 added to ring after 1ms
+[BULK PUT] BEGIN 
+[Migration] Received 28 keys, migrationId=51663895283615
+[Recover] localhost:12004 added to ring after 3ms
+[Recover] localhost:12015 added to ring after 0ms
+[Recover] localhost:12029 added to ring after 0ms
+[Recover] localhost:12010 added to ring after 5ms
+[Recover] localhost:12002 added to ring after 0ms
+[Recover] localhost:12039 added to ring after 7ms
+[Recover] localhost:12038 added to ring after 8ms
+[Recover] localhost:12000 added to ring after 8ms
+[Recover] localhost:12033 added to ring after 8ms
+[Recover] localhost:12028 added to ring after 8ms
+[Recover] localhost:12024 added to ring after 8ms
+[Recover] localhost:12035 added to ring after 8ms
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[Recover] localhost:12020 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[STATUS] Me: localhost:12005 | Ring: 13 | Alive: 13 | Dead: 27
+[DEBUG] RECOVERED (gossip): localhost:12039
+[Recover] localhost:12039 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12017
+[Recover] localhost:12010 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12008
+[Recover] localhost:12027 added to ring after 0ms
+[Recover] localhost:12032 added to ring after 0ms
+[Recover] localhost:12017 added to ring after 0ms
+[Recover] localhost:12031 added to ring after 0ms
+[Recover] localhost:12033 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[Recover] localhost:12008 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12028
+[Recover] localhost:12028 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12017
+[Recover] localhost:12017 added to ring after 0ms
+[Recover] localhost:12026 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12008
+[Recover] localhost:12038 added to ring after 1ms
+[Recover] localhost:12004 added to ring after 0ms
+[Recover] localhost:12003 added to ring after 0ms
+[Recover] localhost:12002 added to ring after 0ms
+[Recover] localhost:12027 added to ring after 0ms
+[Recover] localhost:12000 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 0ms
+[Recover] localhost:12008 added to ring after 1ms
+[Recover] localhost:12032 added to ring after 1ms
+[Recover] localhost:12012 added to ring after 1ms
+[Recover] localhost:12029 added to ring after 1ms
+[Recover] localhost:12021 added to ring after 1ms
+[Recover] localhost:12010 added to ring after 1ms
+[Recover] localhost:12015 added to ring after 1ms
+[Recover] localhost:12024 added to ring after 1ms
+[Recover] localhost:12033 added to ring after 1ms
+[Recover] localhost:12031 added to ring after 1ms
+[Recover] localhost:12035 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12000
+[Recover] localhost:12000 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12012
+[Recover] localhost:12004 added to ring after 0ms
+[Recover] localhost:12028 added to ring after 1ms
+[Recover] localhost:12006 added to ring after 1ms
+[Recover] localhost:12037 added to ring after 1ms
+[Recover] localhost:12010 added to ring after 0ms
+[Recover] localhost:12036 added to ring after 0ms
+[Recover] localhost:12012 added to ring after 2ms
+[Recover] localhost:12032 added to ring after 2ms
+[Recover] localhost:12014 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] RECOVERED (heartbeat): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12032
+[Recover] localhost:12010 added to ring after 1ms
+[Recover] localhost:12037 added to ring after 1ms
+[Recover] localhost:12014 added to ring after 1ms
+[Recover] localhost:12009 added to ring after 2ms
+[Recover] localhost:12032 added to ring after 0ms
+[Recover] localhost:12036 added to ring after 3ms
+[Recover] localhost:12012 added to ring after 3ms
+[Recover] localhost:12004 added to ring after 3ms
+[Recover] localhost:12006 added to ring after 4ms
+[Recover] localhost:12028 added to ring after 4ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12012
+[Recover] localhost:12037 added to ring after 1ms
+[Recover] localhost:12006 added to ring after 1ms
+[Recover] localhost:12032 added to ring after 0ms
+[Recover] localhost:12036 added to ring after 0ms
+[Recover] localhost:12012 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12004
+[Recover] localhost:12009 added to ring after 0ms
+[Recover] localhost:12004 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12012
+[Recover] localhost:12002 added to ring after 1ms
+[Recover] localhost:12014 added to ring after 1ms
+[Recover] localhost:12027 added to ring after 1ms
+[Recover] localhost:12012 added to ring after 2ms
+[BULK PUT] BEGIN 
+[Migration] Received 32 keys, migrationId=51589026648898
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12012
+[Recover] localhost:12014 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12012
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[Recover] localhost:12012 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12027
+[Recover] localhost:12002 added to ring after 0ms
+[Recover] localhost:12027 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12028
+[Recover] localhost:12028 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12028
+[Recover] localhost:12010 added to ring after 1ms
+[Recover] localhost:12036 added to ring after 1ms
+[Recover] localhost:12006 added to ring after 1ms
+[Recover] localhost:12028 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] RECOVERED (heartbeat): localhost:12028
+[Recover] localhost:12028 added to ring after 0ms
+[BULK PUT] BEGIN 
+[Migration] Received 16 keys, migrationId=51605615075486
+[DEBUG] RECOVERED (gossip): localhost:12036
+[Recover] localhost:12036 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12010
+[Recover] localhost:12006 added to ring after 2ms
+[Recover] localhost:12010 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[BULK PUT] BEGIN 
+[Migration] Received 20 keys, migrationId=51704002609042
+[DEBUG] RECOVERED (heartbeat): localhost:12035
+[Recover] localhost:12035 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 33 | Alive: 33 | Dead: 7
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12036
+[Recover] localhost:12010 added to ring after 0ms
+[Recover] localhost:12036 added to ring after 0ms
+[Recover] localhost:12028 added to ring after 0ms
+[BULK PUT] BEGIN 
+[Migration] Received 26 keys, migrationId=51589025750360
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] RECOVERED (heartbeat): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12006
+[Recover] localhost:12010 added to ring after 1ms
+[Recover] localhost:12006 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[BULK PUT] BEGIN 
+[Migration] Received 5 keys, migrationId=51629222503326
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12010
+[Recover] localhost:12010 added to ring after 1ms
+[Recover] localhost:12006 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[STATUS] Me: localhost:12005 | Ring: 35 | Alive: 35 | Dead: 5
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12010
+[Recover] localhost:12006 added to ring after 2ms
+[Recover] localhost:12010 added to ring after 0ms
+[BULK PUT] BEGIN 
+[Migration] Received 16 keys, migrationId=51586892347594
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] RECOVERED (heartbeat): localhost:12010
+[Recover] localhost:12010 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12010
+[Recover] localhost:12010 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12010
+[Recover] localhost:12010 added to ring after 0ms
+[Recover] localhost:12006 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 42 keys, migrationId=51587411941469
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 5 keys, migrationId=51626547777304
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51705152215833
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 181 keys, migrationId=51608108687251
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 28 keys, migrationId=51587001068166
+[BULK PUT] BEGIN 
+[Migration] Received 12 keys, migrationId=51580721498745
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51705107013020
+[BULK PUT] BEGIN 
+[Migration] Received 16 keys, migrationId=51590745446919
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 22 keys, migrationId=51591113649567
+[BULK PUT] BEGIN 
+[Migration] Received 32 keys, migrationId=51587600768617
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 42 keys, migrationId=51588844781810
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 46 keys, migrationId=51589807929143
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 3 keys, migrationId=51605572151782
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 5 keys, migrationId=51627639126533
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 5 keys, migrationId=51629135211983
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 12 keys, migrationId=51581618281430
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 5 keys, migrationId=51589714627953
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 32 keys, migrationId=51588623161947
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 16 keys, migrationId=51588872598825
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 42 keys, migrationId=51590140625758
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 7 keys, migrationId=51579942927634
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 3 keys, migrationId=51582371007109
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 12 keys, migrationId=51580103239681
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51705058192389
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 3 keys, migrationId=51607275700915
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 20 keys, migrationId=51705293781627
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 9 keys, migrationId=51607692844719
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 5 keys, migrationId=51580254829402
+[BULK PUT] BEGIN 
+[Migration] Received 36 keys, migrationId=51588042999624
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 5 keys, migrationId=51625768251136
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 152 keys, migrationId=51580498966936
+[BULK PUT] BEGIN 
+[Migration] Received 200 keys, migrationId=51587819571756
+[BULK PUT] BEGIN 
+[Migration] Received 31 keys, migrationId=51605682156145
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 20 keys, migrationId=51703842480082
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51607244382449
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 1 keys, migrationId=51581734110085
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 84 keys, migrationId=51590979382233
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 16 keys, migrationId=51587291896442
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 64 keys, migrationId=51586869573635
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 302 keys, migrationId=51579946803556
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 21 keys, migrationId=51588960519895
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 32 keys, migrationId=51590784207225
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 12 keys, migrationId=51582225623972
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 12 keys, migrationId=51580569510444
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 10 keys, migrationId=51578276910078
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 15 keys, migrationId=51587207067155
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51706343419619
+[BULK PUT] BEGIN 
+[Migration] Received 28 keys, migrationId=51590077419135
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 28 keys, migrationId=51587729668715
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 16 keys, migrationId=51587955350316
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[BULK PUT] BEGIN 
+[Migration] Received 32 keys, migrationId=51590743503248
+[BULK PUT] BEGIN 
+[Migration] Received 196 keys, migrationId=51589604356178
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[DEBUG] RECOVERED (heartbeat): localhost:12019
+[Recover] localhost:12019 added to ring after 12ms
+[DEBUG] RECOVERED (heartbeat): localhost:12022
+[Recover] localhost:12022 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 24 keys, migrationId=51621332471217
+[DEBUG] RECOVERED (gossip): localhost:12034
+[Recover] localhost:12034 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12034
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12023
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12025
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] RECOVERED (heartbeat): localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[Recover] localhost:12001 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12022
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12025
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12024
+[Recover] localhost:12026 added to ring after 2ms
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12023
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12008
+[DEBUG] RECOVERED (gossip): localhost:12021
+[Recover] localhost:12000 added to ring after 2ms
+[Recover] localhost:12006 added to ring after 2ms
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12016
+[Recover] localhost:12007 added to ring after 2ms
+[Recover] localhost:12018 added to ring after 3ms
+[Recover] localhost:12022 added to ring after 2ms
+[Recover] localhost:12039 added to ring after 3ms
+[Recover] localhost:12025 added to ring after 3ms
+[Recover] localhost:12037 added to ring after 3ms
+[Recover] localhost:12017 added to ring after 1ms
+[Recover] localhost:12020 added to ring after 2ms
+[Recover] localhost:12024 added to ring after 1ms
+[Recover] localhost:12038 added to ring after 1ms
+[Recover] localhost:12002 added to ring after 3ms
+[Recover] localhost:12003 added to ring after 1ms
+[Recover] localhost:12027 added to ring after 3ms
+[Recover] localhost:12023 added to ring after 1ms
+[Recover] localhost:12028 added to ring after 1ms
+[Recover] localhost:12008 added to ring after 1ms
+[Recover] localhost:12021 added to ring after 1ms
+[Recover] localhost:12009 added to ring after 2ms
+[Recover] localhost:12016 added to ring after 2ms
+[Recover] localhost:12029 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12023
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12025
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (heartbeat): localhost:12002
+[Recover] localhost:12015 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 1ms
+[Recover] localhost:12036 added to ring after 0ms
+[Recover] localhost:12002 added to ring after 0ms
+[Recover] localhost:12007 added to ring after 4ms
+[Recover] localhost:12028 added to ring after 4ms
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51703988103076
+[DEBUG] RECOVERED (heartbeat): localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12025
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12022
+[DEBUG] RECOVERED (gossip): localhost:12008
+[DEBUG] RECOVERED (gossip): localhost:12023
+[Recover] localhost:12029 added to ring after 2ms
+[Recover] localhost:12009 added to ring after 2ms
+[Recover] localhost:12025 added to ring after 3ms
+[Recover] localhost:12000 added to ring after 3ms
+[Recover] localhost:12027 added to ring after 2ms
+[Recover] localhost:12039 added to ring after 2ms
+[Recover] localhost:12003 added to ring after 3ms
+[Recover] localhost:12018 added to ring after 4ms
+[Recover] localhost:12026 added to ring after 4ms
+[Recover] localhost:12016 added to ring after 4ms
+[Recover] localhost:12017 added to ring after 5ms
+[Recover] localhost:12021 added to ring after 5ms
+[Recover] localhost:12037 added to ring after 7ms
+[Recover] localhost:12024 added to ring after 7ms
+[Recover] localhost:12001 added to ring after 8ms
+[Recover] localhost:12006 added to ring after 8ms
+[Recover] localhost:12008 added to ring after 8ms
+[Recover] localhost:12022 added to ring after 8ms
+[Recover] localhost:12023 added to ring after 8ms
+[Recover] localhost:12038 added to ring after 10ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12017
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12008
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12021
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12001
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12023
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12025
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12004
+[Recover] localhost:12007 added to ring after 0ms
+[Recover] localhost:12004 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12039
+[Recover] localhost:12039 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12021
+[DEBUG] RECOVERED (gossip): localhost:12001
+[DEBUG] RECOVERED (gossip): localhost:12023
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12025
+[DEBUG] RECOVERED (gossip): localhost:12017
+[DEBUG] RECOVERED (gossip): localhost:12008
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12022
+[DEBUG] RECOVERED (gossip): localhost:12037
+[Recover] localhost:12009 added to ring after 0ms
+[Recover] localhost:12018 added to ring after 1ms
+[Recover] localhost:12026 added to ring after 0ms
+[Recover] localhost:12024 added to ring after 2ms
+[Recover] localhost:12038 added to ring after 2ms
+[Recover] localhost:12020 added to ring after 4ms
+[Recover] localhost:12003 added to ring after 2ms
+[Recover] localhost:12021 added to ring after 2ms
+[Recover] localhost:12001 added to ring after 2ms
+[Recover] localhost:12023 added to ring after 4ms
+[Recover] localhost:12025 added to ring after 9ms
+[Recover] localhost:12006 added to ring after 9ms
+[Recover] localhost:12027 added to ring after 15ms
+[Recover] localhost:12017 added to ring after 16ms
+[Recover] localhost:12029 added to ring after 16ms
+[Recover] localhost:12000 added to ring after 16ms
+[Recover] localhost:12008 added to ring after 17ms
+[Recover] localhost:12016 added to ring after 18ms
+[Recover] localhost:12037 added to ring after 19ms
+[Recover] localhost:12022 added to ring after 19ms
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 20 keys, migrationId=51703878973626
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12013
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12033
+[Recover] localhost:12033 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12033
+[Recover] localhost:12033 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12033
+[Recover] localhost:12033 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12033
+[Recover] localhost:12033 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12033
+[Recover] localhost:12033 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12033
+[Recover] localhost:12033 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12033
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12033
+[Recover] localhost:12033 added to ring after 8ms
+[Recover] localhost:12003 added to ring after 13ms
+[DEBUG] RECOVERED (gossip): localhost:12037
+[BULK PUT] BEGIN 
+[Migration] Received 196 keys, migrationId=51613636998188
+[Recover] localhost:12037 added to ring after 9ms
+[DEBUG] RECOVERED (gossip): localhost:12015
+[Recover] localhost:12015 added to ring after 0ms
+[BULK PUT] BEGIN 
+[Migration] Received 63 keys, migrationId=51632246990382
+[BULK PUT] BEGIN 
+[Migration] Received 282 keys, migrationId=51647392284899
+[DEBUG] RECOVERED (heartbeat): localhost:12035
+[Recover] localhost:12035 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12013
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12011
+[Recover] localhost:12013 added to ring after 19ms
+[Recover] localhost:12020 added to ring after 19ms
+[Recover] localhost:12009 added to ring after 19ms
+[Recover] localhost:12000 added to ring after 19ms
+[Recover] localhost:12010 added to ring after 19ms
+[Recover] localhost:12004 added to ring after 19ms
+[Recover] localhost:12011 added to ring after 20ms
+[Recover] localhost:12007 added to ring after 20ms
+[DEBUG] RECOVERED (heartbeat): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12039
+[Recover] localhost:12035 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 1ms
+[Recover] localhost:12018 added to ring after 1ms
+[Recover] localhost:12031 added to ring after 1ms
+[Recover] localhost:12002 added to ring after 1ms
+[Recover] localhost:12039 added to ring after 0ms
+[Recover] localhost:12036 added to ring after 1ms
+[Recover] localhost:12024 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] RECOVERED (heartbeat): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12031
+[Recover] localhost:12031 added to ring after 1ms
+[Recover] localhost:12039 added to ring after 1ms
+[Recover] localhost:12036 added to ring after 1ms
+[Recover] localhost:12018 added to ring after 2ms
+[Recover] localhost:12024 added to ring after 2ms
+[Recover] localhost:12035 added to ring after 3ms
+[DEBUG] RECOVERED (heartbeat): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12014
+[Recover] localhost:12028 added to ring after 1ms
+[Recover] localhost:12006 added to ring after 1ms
+[Recover] localhost:12014 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[DEBUG] RECOVERED (heartbeat): localhost:12028
+[Recover] localhost:12028 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12006
+[Recover] localhost:12006 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] RECOVERED (heartbeat): localhost:12035
+[Recover] localhost:12035 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] RECOVERED (heartbeat): localhost:12018
+[Recover] localhost:12018 added to ring after 8ms
+[DEBUG] RECOVERED (heartbeat): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12037
+[Recover] localhost:12029 added to ring after 0ms
+[Recover] localhost:12020 added to ring after 1ms
+[Recover] localhost:12037 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12013
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12030
+[Recover] localhost:12036 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[Recover] localhost:12006 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12007
+[Recover] localhost:12007 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12032
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12030
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12011
+[DEBUG] RECOVERED (gossip): localhost:12013
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[Recover] localhost:12010 added to ring after 0ms
+[Recover] localhost:12030 added to ring after 0ms
+[Recover] localhost:12032 added to ring after 1ms
+[Recover] localhost:12000 added to ring after 0ms
+[Recover] localhost:12011 added to ring after 0ms
+[Recover] localhost:12015 added to ring after 1ms
+[Recover] localhost:12002 added to ring after 1ms
+[Recover] localhost:12003 added to ring after 1ms
+[Recover] localhost:12009 added to ring after 0ms
+[Recover] localhost:12013 added to ring after 1ms
+[Recover] localhost:12035 added to ring after 0ms
+[Recover] localhost:12016 added to ring after 2ms
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12029
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12031
+[Recover] localhost:12020 added to ring after 1ms
+[Recover] localhost:12028 added to ring after 0ms
+[Recover] localhost:12029 added to ring after 0ms
+[Recover] localhost:12037 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 1ms
+[Recover] localhost:12031 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[STATUS] Me: localhost:12005 | Ring: 34 | Alive: 34 | Dead: 6
+[DEBUG] RECOVERED (heartbeat): localhost:12036
+[Recover] localhost:12036 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[Recover] localhost:12035 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12029
+[Recover] localhost:12028 added to ring after 1ms
+[Recover] localhost:12018 added to ring after 1ms
+[Recover] localhost:12006 added to ring after 1ms
+[Recover] localhost:12014 added to ring after 1ms
+[Recover] localhost:12029 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[Recover] localhost:12036 added to ring after 1ms
+[Recover] localhost:12037 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12011
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12015
+[Recover] localhost:12010 added to ring after 1ms
+[Recover] localhost:12011 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12016
+[Recover] localhost:12009 added to ring after 0ms
+[Recover] localhost:12002 added to ring after 1ms
+[Recover] localhost:12014 added to ring after 0ms
+[Recover] localhost:12000 added to ring after 2ms
+[Recover] localhost:12031 added to ring after 1ms
+[Recover] localhost:12016 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12036
+[Recover] localhost:12036 added to ring after 0ms
+[Recover] localhost:12015 added to ring after 1ms
+[Recover] localhost:12020 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[Recover] localhost:12018 added to ring after 0ms
+[Recover] localhost:12006 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12035
+[Recover] localhost:12035 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12010
+[Recover] localhost:12010 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[Recover] localhost:12015 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12011
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] RECOVERED (heartbeat): localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12020
+[Recover] localhost:12024 added to ring after 2ms
+[Recover] localhost:12031 added to ring after 1ms
+[Recover] localhost:12020 added to ring after 1ms
+[Recover] localhost:12009 added to ring after 1ms
+[Recover] localhost:12002 added to ring after 2ms
+[Recover] localhost:12011 added to ring after 3ms
+[Recover] localhost:12015 added to ring after 2ms
+[Recover] localhost:12016 added to ring after 3ms
+[Recover] localhost:12000 added to ring after 2ms
+[Recover] localhost:12014 added to ring after 2ms
+[Recover] localhost:12037 added to ring after 2ms
+[DEBUG] RECOVERED (gossip): localhost:12010
+[Recover] localhost:12010 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[Recover] localhost:12024 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12029
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12013
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12003
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12016
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[Recover] localhost:12031 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 22 | Alive: 22 | Dead: 18
+[DEBUG] RECOVERED (heartbeat): localhost:12014
+[Recover] localhost:12014 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12029
+[Recover] localhost:12029 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12013
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12003
+[DEBUG] RECOVERED (gossip): localhost:12039
+[DEBUG] RECOVERED (gossip): localhost:12016
+[DEBUG] RECOVERED (gossip): localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[Recover] localhost:12007 added to ring after 0ms
+[Recover] localhost:12037 added to ring after 1ms
+[Recover] localhost:12020 added to ring after 1ms
+[Recover] localhost:12036 added to ring after 1ms
+[Recover] localhost:12027 added to ring after 0ms
+[Recover] localhost:12032 added to ring after 0ms
+[Recover] localhost:12013 added to ring after 0ms
+[Recover] localhost:12015 added to ring after 1ms
+[Recover] localhost:12000 added to ring after 1ms
+[Recover] localhost:12009 added to ring after 1ms
+[Recover] localhost:12010 added to ring after 1ms
+[Recover] localhost:12003 added to ring after 0ms
+[Recover] localhost:12039 added to ring after 0ms
+[Recover] localhost:12016 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12035
+[Recover] localhost:12035 added to ring after 0ms
+[BULK PUT] BEGIN 
+[Migration] Received 118 keys, migrationId=51590641804894
+[DEBUG] RECOVERED (heartbeat): localhost:12024
+[Recover] localhost:12024 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12010
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[Recover] localhost:12000 added to ring after 1ms
+[Recover] localhost:12009 added to ring after 1ms
+[Recover] localhost:12010 added to ring after 1ms
+[Recover] localhost:12031 added to ring after 0ms
+[Recover] localhost:12014 added to ring after 1ms
+[Recover] localhost:12037 added to ring after 2ms
+[Recover] localhost:12015 added to ring after 2ms
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12000
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[Recover] localhost:12035 added to ring after 0ms
+[Recover] localhost:12024 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12000
+[DEBUG] RECOVERED (gossip): localhost:12031
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[Recover] localhost:12000 added to ring after 1ms
+[Recover] localhost:12009 added to ring after 1ms
+[Recover] localhost:12015 added to ring after 1ms
+[Recover] localhost:12037 added to ring after 1ms
+[Recover] localhost:12031 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12024
+[Recover] localhost:12024 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12035
+[Recover] localhost:12035 added to ring after 3ms
+[STATUS] Me: localhost:12005 | Ring: 38 | Alive: 38 | Dead: 2
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12018
+[Recover] localhost:12018 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12024
+[DEBUG] RECOVERED (gossip): localhost:12018
+[Recover] localhost:12018 added to ring after 0ms
+[Recover] localhost:12024 added to ring after 0ms
+[Recover] localhost:12036 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12024
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12018
+[DEBUG] RECOVERED (gossip): localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12024
+[Recover] localhost:12035 added to ring after 0ms
+[Recover] localhost:12018 added to ring after 1ms
+[Recover] localhost:12024 added to ring after 1ms
+[Recover] localhost:12036 added to ring after 0ms
+[BULK PUT] BEGIN 
+[Migration] Received 261 keys, migrationId=51588131996351
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12035
+[Recover] localhost:12035 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12035
+[DEBUG] RECOVERED (gossip): localhost:12035
+[Recover] localhost:12035 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 305 keys, migrationId=51589305535641
+[BULK PUT] BEGIN 
+[Migration] Received 106 keys, migrationId=51590885853661
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 8 keys, migrationId=51587757198565
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 106 keys, migrationId=51587853778608
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 146 keys, migrationId=51587262146594
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 106 keys, migrationId=51587477819974
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 106 keys, migrationId=51589992036939
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 8 keys, migrationId=51590416371217
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 146 keys, migrationId=51590545953191
+[BULK PUT] BEGIN 
+[Migration] Received 106 keys, migrationId=51587138178766
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51706600392675
+[BULK PUT] BEGIN 
+[Migration] Received 8 keys, migrationId=51587510178226
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 24 keys, migrationId=51624372703846
+[BULK PUT] BEGIN 
+[Migration] Received 224 keys, migrationId=51587282808413
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 24 keys, migrationId=51624618262766
+[BULK PUT] BEGIN 
+[Migration] Received 6 keys, migrationId=51704567568394
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 20 keys, migrationId=51706306099883
+[BULK PUT] BEGIN 
+[Migration] Received 106 keys, migrationId=51588617527663
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 8 keys, migrationId=51590670292179
+[BULK PUT] BEGIN 
+[Migration] Received 146 keys, migrationId=51587110298662
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 106 keys, migrationId=51587642952792
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 8 keys, migrationId=51588697644013
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 16 keys, migrationId=51589854069862
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 7 keys, migrationId=51623243524047
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 28 keys, migrationId=51623694155104
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 24 keys, migrationId=51623198381737
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 24 keys, migrationId=51621435155517
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 32 keys, migrationId=51623223104877
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 34 keys, migrationId=51624910510938
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 10 keys, migrationId=51623701070966
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 42 keys, migrationId=51624647944683
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 5 keys, migrationId=51637396159589
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 10 keys, migrationId=51621919559026
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 27 keys, migrationId=51622833922504
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 7 keys, migrationId=51622817759722
+[BULK PUT] BEGIN 
+[Migration] Received 82 keys, migrationId=51638008551693
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 33 keys, migrationId=51621707914399
+[BULK PUT] BEGIN 
+[Migration] Received 35 keys, migrationId=51634938038549
+[BULK PUT] BEGIN 
+[Migration] Received 16 keys, migrationId=51621354233173
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 73 keys, migrationId=51624430741121
+[BULK PUT] BEGIN 
+[Migration] Received 43 keys, migrationId=51622062492559
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 113 keys, migrationId=51623766691503
+[BULK PUT] BEGIN 
+[Migration] Received 37 keys, migrationId=51634599664280
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 148 keys, migrationId=51621752914800
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 107 keys, migrationId=51636919244657
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 48 keys, migrationId=51634824041692
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[BULK PUT] BEGIN 
+[Migration] Received 105 keys, migrationId=51637769110697
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[STATUS] Me: localhost:12005 | Ring: 39 | Alive: 39 | Dead: 1
+[DEBUG] RECOVERED (heartbeat): localhost:12034
+[Recover] localhost:12034 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12022
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12019
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12038
+[Recover] localhost:12022 added to ring after 1ms
+[Recover] localhost:12007 added to ring after 1ms
+[Recover] localhost:12009 added to ring after 0ms
+[Recover] localhost:12028 added to ring after 0ms
+[Recover] localhost:12020 added to ring after 0ms
+[Recover] localhost:12004 added to ring after 0ms
+[Recover] localhost:12037 added to ring after 0ms
+[Recover] localhost:12038 added to ring after 0ms
+[Recover] localhost:12019 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] RECOVERED (heartbeat): localhost:12037
+[Recover] localhost:12037 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[STATUS] Me: localhost:12005 | Ring: 31 | Alive: 31 | Dead: 9
+[DEBUG] RECOVERED (heartbeat): localhost:12004
+[Recover] localhost:12004 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12022
+[Recover] localhost:12022 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12019
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12028
+[Recover] localhost:12038 added to ring after 0ms
+[Recover] localhost:12007 added to ring after 0ms
+[Recover] localhost:12020 added to ring after 1ms
+[Recover] localhost:12019 added to ring after 0ms
+[Recover] localhost:12037 added to ring after 0ms
+[Recover] localhost:12028 added to ring after 0ms
+[Recover] localhost:12009 added to ring after 0ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[DEBUG] RECOVERED (heartbeat): localhost:12028
+[Recover] localhost:12028 added to ring after 0ms
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12019
+[DEBUG] RECOVERED (gossip): localhost:12038
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12020
+[Recover] localhost:12019 added to ring after 2ms
+[Recover] localhost:12038 added to ring after 2ms
+[Recover] localhost:12020 added to ring after 1ms
+[Recover] localhost:12007 added to ring after 2ms
+[Recover] localhost:12004 added to ring after 1ms
+[BULK PUT] BEGIN 
+[Migration] Received 7 keys, migrationId=51595440298873
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[STATUS] Me: localhost:12005 | Ring: 36 | Alive: 36 | Dead: 4
+[DEBUG] RECOVERED (gossip): localhost:12011
+[DEBUG] RECOVERED (gossip): localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12006
+[Recover] localhost:12026 added to ring after 1ms
+[Recover] localhost:12011 added to ring after 2ms
+[Recover] localhost:12006 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12028
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12038
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12019
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12007
+[Recover] localhost:12036 added to ring after 5ms
+[DEBUG] RECOVERED (heartbeat): localhost:12020
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12028
+[DEBUG] RECOVERED (gossip): localhost:12019
+[DEBUG] RECOVERED (gossip): localhost:12038
+[Recover] localhost:12028 added to ring after 4ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12032
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12014
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12015
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12037
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12039
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12009
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12022
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12002
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12006
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12004
+[Recover] localhost:12038 added to ring after 5ms
+[DEBUG] RECOVERED (gossip): localhost:12009
+[DEBUG] RECOVERED (gossip): localhost:12037
+[DEBUG] RECOVERED (gossip): localhost:12022
+[DEBUG] RECOVERED (gossip): localhost:12004
+[DEBUG] RECOVERED (gossip): localhost:12020
+[DEBUG] RECOVERED (gossip): localhost:12007
+[DEBUG] RECOVERED (gossip): localhost:12015
+[DEBUG] RECOVERED (gossip): localhost:12014
+[DEBUG] RECOVERED (gossip): localhost:12032
+[Recover] localhost:12019 added to ring after 7ms
+[DEBUG] RECOVERED (gossip): localhost:12002
+[DEBUG] RECOVERED (gossip): localhost:12039
+[Recover] localhost:12009 added to ring after 3ms
+[Recover] localhost:12022 added to ring after 2ms
+[Recover] localhost:12032 added to ring after 3ms
+[Recover] localhost:12037 added to ring after 4ms
+[Recover] localhost:12014 added to ring after 5ms
+[Recover] localhost:12004 added to ring after 6ms
+[Recover] localhost:12020 added to ring after 6ms
+[Recover] localhost:12002 added to ring after 4ms
+[Recover] localhost:12015 added to ring after 9ms
+[Recover] localhost:12039 added to ring after 7ms
+[Recover] localhost:12007 added to ring after 6ms
+[BULK PUT] BEGIN 
+[Migration] Received 38 keys, migrationId=51572039012711
+[DEBUG] RECOVERED (heartbeat): localhost:12006
+[Recover] localhost:12006 added to ring after 0ms
+[DEBUG] RECOVERED (heartbeat): localhost:12036
+[Recover] localhost:12036 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12027
+[Recover] localhost:12027 added to ring after 1ms
+[STATUS] Me: localhost:12005 | Ring: 37 | Alive: 37 | Dead: 3
+[DEBUG] RECOVERED (gossip): localhost:12026
+[Recover] localhost:12026 added to ring after 1ms
+[DEBUG] RECOVERED (heartbeat): localhost:12011
+[Recover] localhost:12011 added to ring after 1ms
+[DEBUG] RECOVERED (gossip): localhost:12036
+[Recover] localhost:12036 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] RECOVERED (heartbeat): localhost:12011
+[Recover] localhost:12011 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[STATUS] Me: localhost:12005 | Ring: 38 | Alive: 38 | Dead: 2
+[DEBUG] RECOVERED (heartbeat): localhost:12036
+[Recover] localhost:12036 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] RECOVERED (gossip): localhost:12011
+[Recover] localhost:12011 added to ring after 2ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] RECOVERED (heartbeat): localhost:12011
+[DEBUG] RECOVERED (gossip): localhost:12036
+[Recover] localhost:12011 added to ring after 2ms
+[Recover] localhost:12036 added to ring after 1ms
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12011
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12036
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12026
+[DEBUG] MARKED DEAD FROM GOSSIP: localhost:12027
+[BULK PUT] BEGIN 
+[Migration] Received 16 keys, migrationId=51572708146996
+[DEBUG] RECOVERED (heartbeat): localhost:12011
+[Recover] localhost:12011 added to ring after 4ms
+[DEBUG] RECOVERED (gossip): localhost:12026
+[DEBUG] RECOVERED (gossip): localhost:12027
+[DEBUG] RECOVERED (gossip): localhost:12036
+[Recover] localhost:12026 added to ring after 0ms
+[Recover] localhost:12036 added to ring after 0ms
+[Recover] localhost:12027 added to ring after 0ms
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 30 keys, migrationId=51571779239199
+[BULK PUT] BEGIN 
+[Migration] Received 211 keys, migrationId=51573736801354
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 105 keys, migrationId=51624508726422
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 211 keys, migrationId=51572914629946
+[BULK PUT] BEGIN 
+[Migration] Received 2 keys, migrationId=51573648910806
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 10 keys, migrationId=51621618912172
+[BULK PUT] BEGIN 
+[Migration] Received 28 keys, migrationId=51622940421010
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 165 keys, migrationId=51571963155413
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 48 keys, migrationId=51624946989965
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 30 keys, migrationId=51570498440761
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 30 keys, migrationId=51573795289840
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 30 keys, migrationId=51573266107186
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 30 keys, migrationId=51572288933152
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 30 keys, migrationId=51573939661578
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 13 keys, migrationId=51687500272116
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 30 keys, migrationId=51571019382975
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 30 keys, migrationId=51573570881379
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51571187386160
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 123 keys, migrationId=51572321843482
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51571412427134
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 166 keys, migrationId=51570263754555
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51571722636807
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51570602662307
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 166 keys, migrationId=51572051302069
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 164 keys, migrationId=51571398757124
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 166 keys, migrationId=51573904732511
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51572212384084
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51572924270126
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 166 keys, migrationId=51573640025988
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51570255613278
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51570190957557
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 166 keys, migrationId=51571369114250
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51571459890448
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51570996541524
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 166 keys, migrationId=51570880924421
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51573054802072
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51569705707618
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51571050145520
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 166 keys, migrationId=51573413017494
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51573737359724
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51571864429308
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 166 keys, migrationId=51570129825596
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51572017812823
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51571270047792
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 166 keys, migrationId=51571865722565
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51572805171026
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51572886179780
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 166 keys, migrationId=51573136815458
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51569785155302
+[STATUS] Me: localhost:12005 | Ring: 40 | Alive: 40 | Dead: 0
+[BULK PUT] BEGIN 
+[Migration] Received 125 keys, migrationId=51573610849557

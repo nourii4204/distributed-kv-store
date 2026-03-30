@@ -1,0 +1,2099 @@
+CPEN 431 EVALUATION Client
+Assignment ID: 11
+Client Version: 1
+Current Time: Mon Mar 30 15:08:09 PDT 2026
+Build Time: Thu Mar 26 18:32:21 PDT 2026
+Process ID: 96636
+OS Version: Mac OS X 26.3.1 aarch64
+JVM Version: Homebrew OpenJDK 64-Bit Server VM 25.0.2
+Mode: TEST
+Secret Code: 869345303
+Process Command: java -Xmx6g -jar a11_2026_eval_tests_v1.jar --only-stage-3-seqcon --secret-code=869345303 --servers-list nodes.txt
+
+[Info] Starting Stage 3 Sequential Consistency Tests
+
+[Info] Done building nodes' list.
+
+[Info] The deployment has 40 server nodes.
+
+Sending GETPID to all servers... 
+[Info] Server node localhost:12000 has process ID 96532.
+[Info] Server node localhost:12001 has process ID 96534.
+[Info] Server node localhost:12002 has process ID 96536.
+[Info] Server node localhost:12003 has process ID 96538.
+[Info] Server node localhost:12004 has process ID 96540.
+[Info] Server node localhost:12005 has process ID 96542.
+[Info] Server node localhost:12006 has process ID 96544.
+[Info] Server node localhost:12007 has process ID 96546.
+[Info] Server node localhost:12008 has process ID 96548.
+[Info] Server node localhost:12009 has process ID 96550.
+[Info] Server node localhost:12010 has process ID 96553.
+[Info] Server node localhost:12011 has process ID 96555.
+[Info] Server node localhost:12012 has process ID 96557.
+[Info] Server node localhost:12013 has process ID 96559.
+[Info] Server node localhost:12014 has process ID 96561.
+[Info] Server node localhost:12015 has process ID 96563.
+[Info] Server node localhost:12016 has process ID 96565.
+[Info] Server node localhost:12017 has process ID 96567.
+[Info] Server node localhost:12018 has process ID 96569.
+[Info] Server node localhost:12019 has process ID 96571.
+[Info] Server node localhost:12020 has process ID 96573.
+[Info] Server node localhost:12021 has process ID 96575.
+[Info] Server node localhost:12022 has process ID 96580.
+[Info] Server node localhost:12023 has process ID 96582.
+[Info] Server node localhost:12024 has process ID 96587.
+[Info] Server node localhost:12025 has process ID 96589.
+[Info] Server node localhost:12026 has process ID 96591.
+[Info] Server node localhost:12027 has process ID 96593.
+[Info] Server node localhost:12028 has process ID 96595.
+[Info] Server node localhost:12029 has process ID 96597.
+[Info] Server node localhost:12030 has process ID 96599.
+[Info] Server node localhost:12031 has process ID 96601.
+[Info] Server node localhost:12032 has process ID 96603.
+[Info] Server node localhost:12033 has process ID 96605.
+[Info] Server node localhost:12034 has process ID 96607.
+[Info] Server node localhost:12035 has process ID 96609.
+[Info] Server node localhost:12036 has process ID 96611.
+[Info] Server node localhost:12037 has process ID 96613.
+[Info] Server node localhost:12038 has process ID 96615.
+[Info] Server node localhost:12039 has process ID 96617.
+[ ... Completed in 0.088 seconds ]
+[OK]
+
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:12002 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12006 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12000 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12005 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12001 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12003 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12009 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12007 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12008 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12004 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12011 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12010 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12013 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12015 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12012 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12014 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12017 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12016 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12018 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12019 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12021 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12022 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12025 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12020 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12023 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12024 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12026 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12027 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12028 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12029 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12030 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12031 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12035 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12034 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12032 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12036 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12033 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12037 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12038 replied with membership count = 40 (expected count = 40)
+[Info] Server localhost:12039 replied with membership count = 40 (expected count = 40)
+[ ... Completed in 0.011 seconds ]
+[Ok] All servers returned the expected membership count (40)
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.006 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+[Test isAlive] for localhost:12000
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+[ TEST Basic PUT/GET (PUT -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+
+[ TEST Checksum verification ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+Checksum verification passed!
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.013 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+
+[ TEST Basic KVS with message version (PUT Version 1 -> GET -> PUT Version 2 -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Basic REMOVE (PUT -> GET -> REM -> GET). Value Length = 32 Bytes. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.01 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Double remove (PUT -> REM -> REM). Value Length = 32 Bytes. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.012 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Invalid Command. ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.011 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> REM). Value length =  32 Bytes ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.007 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy Empty REMs (EMPTY -> REM -> REM) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.011 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy (PUT -> REM -> many PUT -> REM). Value length =  32 Bytes ]
+Pausing for 10 seconds to wait for the cache to be cleared!
+TEST_PASSED
+
+[ TEST At-Most-Once Client Policy Error Return Code (REM -> PUT -> REM) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST At-Most-Once Client Policy For PUTs (PUT1 -> PUT2 -> PUT1 -> GET2) ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.019 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[TEST Invalid Key ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.04 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[TEST Invalid Value ]
+TEST_PASSED
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.009 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Multi Client Crash: PUT -> GET (closed loop) + REM -> WIPEOUT (closed loop) ]
+[Test isAlive]
+Test Passed. Server is ok.
+TEST_PASSED
+[ ... TEST Completed in 87.389 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.011 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 8 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 32 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 512 Bytes ]
+TEST_PASSED
+
+[ TEST Random Front-End Basic (PUT -> GET -> REM -> REM -> GET). Value Length = 1024 Bytes ]
+TEST_PASSED
+[ ... TEST Completed in 0.045 seconds ]
+Sending WIPE-OUT to all servers...
+[ ... Completed in 0.008 seconds ]
+[OK]
+Waiting for 5 seconds for the cache to be cleared!
+
+[ TEST Concurrent Store/Load v2; Stage 3; (Clients = 128, Limit = 40000 PUTs) ]
+Issuing PUTS ... 
+[DONE in 7.554s]
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; Of 40000 stored keys: 39997 SUCCESS, 3 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.0075%
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; Total Value Size (MiB): 19.11406135559082 MiB.
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; SUCCESS Response Count: 39997.0.
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; % SUCCESS: 99.9925%.
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; % FAILED (Not SUCCESS): 0.0075%.
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; % TIMEOUT: 0.0075%.
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.9925% Success.(90.0% minimum required).
+Checking that 40 nodes are alive
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12019
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12022
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12039
+[ ... Completed in 0.005 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 7.566 seconds ]
+
+[Info] Preparing for the sequential consistency Test (Stage 3)
+[Info] To suspend 12 total node(s) in sequential consistency test.
+
+[ TEST Concurrent Store/Load v2; Stage 3a; (Clients = 128, Limit = 20000 PUTs) ]
+Issuing RELOADS ... 
+[DONE in 3.377s]
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; Of 20000 stored keys: 19998 SUCCESS, 2 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.01%
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; Total Value Size (MiB): 9.509294509887695 MiB.
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; SUCCESS Response Count: 19998.0.
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; % SUCCESS: 99.99%.
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; % FAILED (Not SUCCESS): 0.01%.
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; % TIMEOUT: 0.01%.
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3a; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.99% Success.(90.0% minimum required).
+Checking that 40 nodes are alive
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12019
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12022
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.002 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 3.381 seconds ]
+[Info] Will suspend localhost:12009
+[Info] Will suspend localhost:12004
+[Info] Will suspend localhost:12019
+Waiting 10 seconds before suspending nodes
+[Info] Suspending 3 servers.
+[ ... Completed in 0.025 seconds ]
+Waiting 30 seconds after suspending nodes
+[Info] Stage 3 Scenario: Alive Nodes: 37. Dead Nodes: 3
+[ ... TEST Completed in 43.419 seconds ]
+
+
+[ TEST Sequential Consistency; Stage 3a; (Clients = 128, Limit = 40000 GETS) ]
+Checking that 3 nodes are suspended
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12019
+[ ... Completed in 10.073 seconds ]
+Checking that 37 nodes are alive
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12022
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.019 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:12037 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12020 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12034 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12038 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12015 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12022 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12028 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12018 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12011 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12026 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12031 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12025 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12007 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12014 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12027 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12021 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12032 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12024 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12029 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12013 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12036 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12008 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12001 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12003 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12039 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12002 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12012 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12017 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12006 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12023 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12005 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12000 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12035 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12016 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12033 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12030 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12010 replied with membership count = 37 (expected count = 37)
+[ ... Completed in 0.014 seconds ]
+[Ok] All servers returned the expected membership count (37)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 5.426s]
+[Info] Sequential Consistency; Stage 3a; GET Phase; Of 39996 stored keys: 39990 SUCCESS, 6 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Sequential Consistency; Stage 3a; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.015001500150015001%
+[Info] Sequential Consistency; Stage 3a; GET Phase; Total Value Size (MiB): 19.07195281982422 MiB.
+[Info] Sequential Consistency; Stage 3a; GET Phase; SUCCESS Response Count: 39990.0.
+[Info] Sequential Consistency; Stage 3a; GET Phase; % SUCCESS: 99.98499849984998%.
+[Info] Sequential Consistency; Stage 3a; GET Phase; % FAILED (Not SUCCESS): 0.015001500150015001%.
+[Info] Sequential Consistency; Stage 3a; GET Phase; % TIMEOUT: 0.015001500150015001%.
+[Info] Sequential Consistency; Stage 3a; GET Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Sequential Consistency; Stage 3a; GET Phase; % ERROR-UID: 0.0%.
+[Info] Sequential Consistency; Stage 3a; GET Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Sequential Consistency; Stage 3a; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] Sequential Consistency; Stage 3a; GET Phase; NOT-STORED keys Count: 4.0.
+Checking that 37 nodes are alive
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12022
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.005 seconds ]
+TEST_PASSED
+[ TEST Concurrent Store/Load v2; Stage 3b; (Clients = 128, Limit = 20000 PUTs) ]
+Issuing RELOADS ... 
+[DONE in 4.032s]
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; Of 20000 stored keys: 19996 SUCCESS, 4 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.02%
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; Total Value Size (MiB): 9.54458999633789 MiB.
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; SUCCESS Response Count: 19996.0.
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; % SUCCESS: 99.98%.
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; % FAILED (Not SUCCESS): 0.02%.
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; % TIMEOUT: 0.02%.
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3b; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.98% Success.(90.0% minimum required).
+Checking that 37 nodes are alive
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12022
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.007 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 4.051 seconds ]
+[Info] Will suspend localhost:12020
+[Info] Will suspend localhost:12037
+[Info] Will suspend localhost:12007
+Waiting 10 seconds before suspending nodes
+[Info] Suspending 3 servers.
+[ ... Completed in 0.014 seconds ]
+Waiting 30 seconds after suspending nodes
+[Info] Stage 3 Scenario: Alive Nodes: 34. Dead Nodes: 6
+[ ... TEST Completed in 44.072 seconds ]
+
+
+[ TEST Sequential Consistency; Stage 3b; (Clients = 128, Limit = 40000 GETS) ]
+Checking that 6 nodes are suspended
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12019
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12007
+[ ... Completed in 10.062 seconds ]
+Checking that 34 nodes are alive
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12022
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.027 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:12022 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12038 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12028 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12015 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12011 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12018 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12034 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12025 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12031 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12014 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12021 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12026 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12032 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12027 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12024 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12013 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12003 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12029 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12036 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12008 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12001 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12012 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12002 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12017 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12039 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12023 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12005 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12006 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12035 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12000 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12033 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12016 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12030 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12010 replied with membership count = 34 (expected count = 34)
+[ ... Completed in 0.007 seconds ]
+[Ok] All servers returned the expected membership count (34)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 5.54s]
+[Info] Sequential Consistency; Stage 3b; GET Phase; Of 39996 stored keys: 39991 SUCCESS, 5 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Sequential Consistency; Stage 3b; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.0125012501250125%
+[Info] Sequential Consistency; Stage 3b; GET Phase; Total Value Size (MiB): 19.035911560058594 MiB.
+[Info] Sequential Consistency; Stage 3b; GET Phase; SUCCESS Response Count: 39991.0.
+[Info] Sequential Consistency; Stage 3b; GET Phase; % SUCCESS: 99.98749874987499%.
+[Info] Sequential Consistency; Stage 3b; GET Phase; % FAILED (Not SUCCESS): 0.0125012501250125%.
+[Info] Sequential Consistency; Stage 3b; GET Phase; % TIMEOUT: 0.0125012501250125%.
+[Info] Sequential Consistency; Stage 3b; GET Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Sequential Consistency; Stage 3b; GET Phase; % ERROR-UID: 0.0%.
+[Info] Sequential Consistency; Stage 3b; GET Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Sequential Consistency; Stage 3b; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] Sequential Consistency; Stage 3b; GET Phase; NOT-STORED keys Count: 4.0.
+Checking that 34 nodes are alive
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12022
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.007 seconds ]
+TEST_PASSED
+[ TEST Concurrent Store/Load v2; Stage 3c; (Clients = 128, Limit = 20000 PUTs) ]
+Issuing RELOADS ... 
+[DONE in 3.713s]
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; Of 20000 stored keys: 19996 SUCCESS, 4 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.02%
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; Total Value Size (MiB): 9.569012641906738 MiB.
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; SUCCESS Response Count: 19996.0.
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; % SUCCESS: 99.98%.
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; % FAILED (Not SUCCESS): 0.02%.
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; % TIMEOUT: 0.02%.
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3c; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.98% Success.(90.0% minimum required).
+Checking that 34 nodes are alive
+[Test isAlive] for localhost:12022
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.003 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 3.716 seconds ]
+[Info] Will suspend localhost:12038
+[Info] Will suspend localhost:12022
+[Info] Will suspend localhost:12028
+Waiting 10 seconds before suspending nodes
+[Info] Suspending 3 servers.
+[ ... Completed in 0.024 seconds ]
+Waiting 30 seconds after suspending nodes
+[Info] Stage 3 Scenario: Alive Nodes: 31. Dead Nodes: 9
+[ ... TEST Completed in 43.748 seconds ]
+
+
+[ TEST Sequential Consistency; Stage 3c; (Clients = 128, Limit = 40000 GETS) ]
+Checking that 9 nodes are suspended
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12019
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12022
+[Test isAlive] for localhost:12028
+[ ... Completed in 10.072 seconds ]
+Checking that 31 nodes are alive
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.013 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:12015 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12011 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12034 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12018 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12026 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12014 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12031 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12025 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12027 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12021 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12032 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12029 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12024 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12013 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12036 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12008 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12003 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12012 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12002 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12001 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12017 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12039 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12006 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12016 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12005 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12030 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12023 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12035 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12000 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12010 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12033 replied with membership count = 31 (expected count = 31)
+[ ... Completed in 0.009 seconds ]
+[Ok] All servers returned the expected membership count (31)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 6.243s]
+[Info] Sequential Consistency; Stage 3c; GET Phase; Of 39994 stored keys: 39989 SUCCESS, 5 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Sequential Consistency; Stage 3c; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.012501875281292193%
+[Info] Sequential Consistency; Stage 3c; GET Phase; Total Value Size (MiB): 19.056872367858887 MiB.
+[Info] Sequential Consistency; Stage 3c; GET Phase; SUCCESS Response Count: 39989.0.
+[Info] Sequential Consistency; Stage 3c; GET Phase; % SUCCESS: 99.98749812471871%.
+[Info] Sequential Consistency; Stage 3c; GET Phase; % FAILED (Not SUCCESS): 0.012501875281292193%.
+[Info] Sequential Consistency; Stage 3c; GET Phase; % TIMEOUT: 0.012501875281292193%.
+[Info] Sequential Consistency; Stage 3c; GET Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Sequential Consistency; Stage 3c; GET Phase; % ERROR-UID: 0.0%.
+[Info] Sequential Consistency; Stage 3c; GET Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Sequential Consistency; Stage 3c; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] Sequential Consistency; Stage 3c; GET Phase; NOT-STORED keys Count: 6.0.
+Checking that 31 nodes are alive
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.005 seconds ]
+TEST_PASSED
+[ TEST Concurrent Store/Load v2; Stage 3d; (Clients = 128, Limit = 20000 PUTs) ]
+Issuing RELOADS ... 
+[DONE in 4.263s]
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; Of 20000 stored keys: 19997 SUCCESS, 3 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.015%
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; Total Value Size (MiB): 9.4782133102417 MiB.
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; SUCCESS Response Count: 19997.0.
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; % SUCCESS: 99.985%.
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; % FAILED (Not SUCCESS): 0.015%.
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; % TIMEOUT: 0.015%.
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3d; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.985% Success.(90.0% minimum required).
+Checking that 31 nodes are alive
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.004 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 4.273 seconds ]
+[Info] Will suspend localhost:12015
+[Info] Will suspend localhost:12011
+[Info] Will suspend localhost:12034
+Waiting 10 seconds before suspending nodes
+[Info] Suspending 3 servers.
+[ ... Completed in 0.016 seconds ]
+Waiting 30 seconds after suspending nodes
+[Info] Stage 3 Scenario: Alive Nodes: 28. Dead Nodes: 12
+[ ... TEST Completed in 44.295 seconds ]
+
+
+[ TEST Sequential Consistency; Stage 3d; (Clients = 128, Limit = 40000 GETS) ]
+Checking that 12 nodes are suspended
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12019
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12022
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12034
+[ ... Completed in 10.097 seconds ]
+Checking that 28 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.012 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:12018 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12026 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12031 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12014 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12025 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12021 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12027 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12032 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12029 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12024 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12013 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12003 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12005 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12002 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12035 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12008 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12001 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12023 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12006 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12000 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12036 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12010 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12039 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12012 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12033 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12017 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12030 replied with membership count = 28 (expected count = 28)
+[Info] Server localhost:12016 replied with membership count = 28 (expected count = 28)
+[ ... Completed in 0.02 seconds ]
+[Ok] All servers returned the expected membership count (28)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 7.047s]
+[Info] Sequential Consistency; Stage 3d; GET Phase; Of 39993 stored keys: 39981 SUCCESS, 5 TIMEOUT, 7 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Sequential Consistency; Stage 3d; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.03000525091891081%
+[Info] Sequential Consistency; Stage 3d; GET Phase; Total Value Size (MiB): 19.092032432556152 MiB.
+[Info] Sequential Consistency; Stage 3d; GET Phase; SUCCESS Response Count: 39981.0.
+[Info] Sequential Consistency; Stage 3d; GET Phase; % SUCCESS: 99.9699947490811%.
+[Info] Sequential Consistency; Stage 3d; GET Phase; % FAILED (Not SUCCESS): 0.03000525091891081%.
+[Info] Sequential Consistency; Stage 3d; GET Phase; % TIMEOUT: 0.012502187882879504%.
+[Info] Sequential Consistency; Stage 3d; GET Phase; % KEY-NOT-FOUND: 0.017503063036031306%.
+[Info] Sequential Consistency; Stage 3d; GET Phase; % ERROR-UID: 0.0%.
+[Info] Sequential Consistency; Stage 3d; GET Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Sequential Consistency; Stage 3d; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] Sequential Consistency; Stage 3d; GET Phase; NOT-STORED keys Count: 7.0.
+Checking that 28 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.004 seconds ]
+TEST_PASSED
+[ TEST Concurrent Store/Load v2; Stage 3e; (Clients = 128, Limit = 20000 PUTs) ]
+Issuing RELOADS ... 
+[DONE in 4.341s]
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; Of 20000 stored keys: 19999 SUCCESS, 1 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.005%
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; Total Value Size (MiB): 9.53618335723877 MiB.
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; SUCCESS Response Count: 19999.0.
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; % SUCCESS: 99.995%.
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; % FAILED (Not SUCCESS): 0.005%.
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; % TIMEOUT: 0.005%.
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3e; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.995% Success.(90.0% minimum required).
+Checking that 28 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[ ... Completed in 0.004 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 4.345 seconds ]
+[Info] Will resume localhost:12028
+[Info] Will resume localhost:12004
+[Info] Will resume localhost:12015
+Waiting 10 seconds before resuming nodes
+[Info] Resuming 3 servers.
+[ ... Completed in 0.017 seconds ]
+Waiting 30 seconds after resuming nodes
+[Info] Stage 3e Scenario: Alive Nodes: 31. Dead Nodes: 9
+[ ... TEST Completed in 44.375 seconds ]
+
+
+[ TEST Sequential Consistency; Stage 3e; (Clients = 128, Limit = 40000 GETS) ]
+Checking that 9 nodes are suspended
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12019
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12022
+[ ... Completed in 10.056 seconds ]
+Checking that 31 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12015
+[ ... Completed in 0.013 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:12014 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12018 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12025 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12027 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12026 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12021 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12029 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12031 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12032 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12024 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12003 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12013 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12002 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12001 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12036 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12012 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12008 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12017 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12039 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12005 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12035 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12006 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12023 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12000 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12033 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12010 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12030 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12016 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12015 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12028 replied with membership count = 31 (expected count = 31)
+[Info] Server localhost:12004 replied with membership count = 31 (expected count = 31)
+[ ... Completed in 0.016 seconds ]
+[Ok] All servers returned the expected membership count (31)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 6.522s]
+[Info] Sequential Consistency; Stage 3e; GET Phase; Of 39996 stored keys: 37670 SUCCESS, 6 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 2320 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Sequential Consistency; Stage 3e; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 5.815581558155816%
+[Info] Sequential Consistency; Stage 3e; GET Phase; Total Value Size (MiB): 17.943628311157227 MiB.
+[Info] Sequential Consistency; Stage 3e; GET Phase; SUCCESS Response Count: 37670.0.
+[Info] Sequential Consistency; Stage 3e; GET Phase; % SUCCESS: 94.18441844184419%.
+[Info] Sequential Consistency; Stage 3e; GET Phase; % FAILED (Not SUCCESS): 5.815581558155816%.
+[Info] Sequential Consistency; Stage 3e; GET Phase; % TIMEOUT: 0.015001500150015001%.
+[Info] Sequential Consistency; Stage 3e; GET Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Sequential Consistency; Stage 3e; GET Phase; % ERROR-UID: 0.0%.
+[Info] Sequential Consistency; Stage 3e; GET Phase; % ERROR-INVALID-GET (value or version): 5.8005800580058%.
+[Info] Sequential Consistency; Stage 3e; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] Sequential Consistency; Stage 3e; GET Phase; NOT-STORED keys Count: 4.0.
+Checking that 31 nodes are alive
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12015
+[ ... Completed in 0.005 seconds ]
+TEST_PASSED
+[ TEST Concurrent Store/Load v2; Stage 3f; (Clients = 128, Limit = 20000 PUTs) ]
+Issuing RELOADS ... 
+[DONE in 4.999s]
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; Of 20000 stored keys: 19997 SUCCESS, 3 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.015%
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; Total Value Size (MiB): 9.525130271911621 MiB.
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; SUCCESS Response Count: 19997.0.
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; % SUCCESS: 99.985%.
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; % FAILED (Not SUCCESS): 0.015%.
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; % TIMEOUT: 0.015%.
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3f; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.985% Success.(90.0% minimum required).
+Checking that 31 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12015
+[ ... Completed in 0.004 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 5.004 seconds ]
+[Info] Will resume localhost:12037
+[Info] Will resume localhost:12009
+[Info] Will resume localhost:12038
+Waiting 10 seconds before resuming nodes
+[Info] Resuming 3 servers.
+[ ... Completed in 0.022 seconds ]
+Waiting 30 seconds after resuming nodes
+[Info] Stage 3f Scenario: Alive Nodes: 34. Dead Nodes: 6
+[ ... TEST Completed in 45.042 seconds ]
+
+
+[ TEST Sequential Consistency; Stage 3f; (Clients = 128, Limit = 40000 GETS) ]
+Checking that 6 nodes are suspended
+[Test isAlive] for localhost:12019
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12022
+[ ... Completed in 10.111 seconds ]
+Checking that 34 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12038
+[ ... Completed in 0.016 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:12018 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12026 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12014 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12031 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12025 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12012 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12001 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12017 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12027 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12028 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12015 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12032 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12021 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12024 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12016 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12038 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12013 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12029 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12005 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12023 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12036 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12030 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12003 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12008 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12002 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12039 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12010 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12033 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12000 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12009 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12006 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12035 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12004 replied with membership count = 34 (expected count = 34)
+[Info] Server localhost:12037 replied with membership count = 34 (expected count = 34)
+[ ... Completed in 0.021 seconds ]
+[Ok] All servers returned the expected membership count (34)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 7.475s]
+[Info] Sequential Consistency; Stage 3f; GET Phase; Of 39996 stored keys: 35322 SUCCESS, 5 TIMEOUT, 1 KEY-NOT-FOUND, 0 ERROR-UID, 4668 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Sequential Consistency; Stage 3f; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 11.686168616861686%
+[Info] Sequential Consistency; Stage 3f; GET Phase; Total Value Size (MiB): 16.827360153198242 MiB.
+[Info] Sequential Consistency; Stage 3f; GET Phase; SUCCESS Response Count: 35322.0.
+[Info] Sequential Consistency; Stage 3f; GET Phase; % SUCCESS: 88.31383138313831%.
+[Info] Sequential Consistency; Stage 3f; GET Phase; % FAILED (Not SUCCESS): 11.686168616861686%.
+[Info] Sequential Consistency; Stage 3f; GET Phase; % TIMEOUT: 0.0125012501250125%.
+[Info] Sequential Consistency; Stage 3f; GET Phase; % KEY-NOT-FOUND: 0.0025002500250025004%.
+[Info] Sequential Consistency; Stage 3f; GET Phase; % ERROR-UID: 0.0%.
+[Info] Sequential Consistency; Stage 3f; GET Phase; % ERROR-INVALID-GET (value or version): 11.671167116711672%.
+[Info] Sequential Consistency; Stage 3f; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] Sequential Consistency; Stage 3f; GET Phase; NOT-STORED keys Count: 4.0.
+Checking that 34 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12038
+[ ... Completed in 0.007 seconds ]
+TEST_PASSED
+[ TEST Concurrent Store/Load v2; Stage 3g; (Clients = 128, Limit = 20000 PUTs) ]
+Issuing RELOADS ... 
+[DONE in 5.405s]
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; Of 20000 stored keys: 19997 SUCCESS, 3 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.015%
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; Total Value Size (MiB): 9.50062084197998 MiB.
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; SUCCESS Response Count: 19997.0.
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; % SUCCESS: 99.985%.
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; % FAILED (Not SUCCESS): 0.015%.
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; % TIMEOUT: 0.015%.
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3g; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.985% Success.(90.0% minimum required).
+Checking that 34 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12038
+[ ... Completed in 0.013 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 5.42 seconds ]
+[Info] Will resume localhost:12011
+[Info] Will resume localhost:12020
+[Info] Will resume localhost:12007
+Waiting 10 seconds before resuming nodes
+[Info] Resuming 3 servers.
+[ ... Completed in 0.022 seconds ]
+Waiting 30 seconds after resuming nodes
+[Info] Stage 3g Scenario: Alive Nodes: 37. Dead Nodes: 3
+[ ... TEST Completed in 45.451 seconds ]
+
+
+[ TEST Sequential Consistency; Stage 3g; (Clients = 128, Limit = 40000 GETS) ]
+Checking that 3 nodes are suspended
+[Test isAlive] for localhost:12034
+[Test isAlive] for localhost:12019
+[Test isAlive] for localhost:12022
+[ ... Completed in 10.068 seconds ]
+Checking that 37 nodes are alive
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12007
+[ ... Completed in 0.011 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:12031 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12025 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12027 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12018 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12021 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12026 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12024 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12029 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12032 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12014 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12013 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12036 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12003 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12008 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12001 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12012 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12002 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12039 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12017 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12006 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12023 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12005 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12000 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12035 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12016 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12030 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12010 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12033 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12028 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12037 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12004 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12038 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12015 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12011 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12009 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12020 replied with membership count = 37 (expected count = 37)
+[Info] Server localhost:12007 replied with membership count = 37 (expected count = 37)
+[ ... Completed in 0.005 seconds ]
+[Ok] All servers returned the expected membership count (37)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 7.289s]
+[Info] Sequential Consistency; Stage 3g; GET Phase; Of 39996 stored keys: 33789 SUCCESS, 4 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 6203 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Sequential Consistency; Stage 3g; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 15.51905190519052%
+[Info] Sequential Consistency; Stage 3g; GET Phase; Total Value Size (MiB): 16.070682525634766 MiB.
+[Info] Sequential Consistency; Stage 3g; GET Phase; SUCCESS Response Count: 33789.0.
+[Info] Sequential Consistency; Stage 3g; GET Phase; % SUCCESS: 84.48094809480948%.
+[Info] Sequential Consistency; Stage 3g; GET Phase; % FAILED (Not SUCCESS): 15.51905190519052%.
+[Info] Sequential Consistency; Stage 3g; GET Phase; % TIMEOUT: 0.010001000100010001%.
+[Info] Sequential Consistency; Stage 3g; GET Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Sequential Consistency; Stage 3g; GET Phase; % ERROR-UID: 0.0%.
+[Info] Sequential Consistency; Stage 3g; GET Phase; % ERROR-INVALID-GET (value or version): 15.50905090509051%.
+[Info] Sequential Consistency; Stage 3g; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] Sequential Consistency; Stage 3g; GET Phase; NOT-STORED keys Count: 4.0.
+Checking that 37 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12007
+[ ... Completed in 0.012 seconds ]
+TEST_PASSED
+[ TEST Concurrent Store/Load v2; Stage 3h; (Clients = 128, Limit = 20000 PUTs) ]
+Issuing RELOADS ... 
+[DONE in 5.112s]
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; Of 20000 stored keys: 19994 SUCCESS, 6 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 0 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; Expected Key Loss: 0.0%. Actual Key Loss: 0.03%
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; Total Value Size (MiB): 9.542327880859375 MiB.
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; SUCCESS Response Count: 19994.0.
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; % SUCCESS: 99.97%.
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; % FAILED (Not SUCCESS): 0.03%.
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; % TIMEOUT: 0.03%.
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; % ERROR-UID: 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; % ERROR-INVALID-GET (value or version): 0.0%.
+[Info] Concurrent Store/Load v2; Stage 3h; PUT Phase; % ERROR-OTHER: 0.0%.
+[Info] PUTs % SUCCESS Ok: 99.97% Success.(90.0% minimum required).
+Checking that 37 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12007
+[ ... Completed in 0.004 seconds ]
+TEST_PASSED
+[ ... TEST Completed in 5.116 seconds ]
+[Info] Will resume localhost:12019
+[Info] Will resume localhost:12022
+Waiting 10 seconds before resuming nodes
+[Info] Resuming 2 servers.
+[ ... Completed in 0.018 seconds ]
+Waiting 30 seconds after resuming nodes
+[Info] Stage 3h Scenario: Alive Nodes: 39. Dead Nodes: 1
+[ ... TEST Completed in 45.141 seconds ]
+
+
+[ TEST Sequential Consistency; Stage 3h; (Clients = 128, Limit = 40000 GETS) ]
+Checking that 1 nodes are suspended
+[Test isAlive] for localhost:12034
+[ ... Completed in 10.07 seconds ]
+Checking that 39 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12019
+[Test isAlive] for localhost:12022
+[ ... Completed in 0.015 seconds ]
+Sending GetMembershipCount to all servers... 
+[Info] Server localhost:12018 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12026 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12031 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12025 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12014 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12021 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12027 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12032 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12024 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12013 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12036 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12003 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12008 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12029 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12012 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12001 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12023 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12002 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12039 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12033 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12016 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12017 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12000 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12005 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12037 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12006 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12030 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12038 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12028 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12035 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12004 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12007 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12015 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12010 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12009 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12020 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12019 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12022 replied with membership count = 39 (expected count = 39)
+[Info] Server localhost:12011 replied with membership count = 39 (expected count = 39)
+[ ... Completed in 0.013 seconds ]
+[Ok] All servers returned the expected membership count (39)
+Attempting retrieval of keys... 
+Issuing GETs ... 
+[DONE in 8.284s]
+[Info] Sequential Consistency; Stage 3h; GET Phase; Of 39992 stored keys: 33707 SUCCESS, 5 TIMEOUT, 0 KEY-NOT-FOUND, 0 ERROR-UID, 6280 ERROR-INVALID-GET (value or version), 0 ERROR-OTHER.
+[Info] Sequential Consistency; Stage 3h; GET Phase; Expected Key Loss: 0.0%. Actual Key Loss: 15.715643128625725%
+[Info] Sequential Consistency; Stage 3h; GET Phase; Total Value Size (MiB): 16.01685333251953 MiB.
+[Info] Sequential Consistency; Stage 3h; GET Phase; SUCCESS Response Count: 33707.0.
+[Info] Sequential Consistency; Stage 3h; GET Phase; % SUCCESS: 84.28435687137427%.
+[Info] Sequential Consistency; Stage 3h; GET Phase; % FAILED (Not SUCCESS): 15.715643128625725%.
+[Info] Sequential Consistency; Stage 3h; GET Phase; % TIMEOUT: 0.01250250050010002%.
+[Info] Sequential Consistency; Stage 3h; GET Phase; % KEY-NOT-FOUND: 0.0%.
+[Info] Sequential Consistency; Stage 3h; GET Phase; % ERROR-UID: 0.0%.
+[Info] Sequential Consistency; Stage 3h; GET Phase; % ERROR-INVALID-GET (value or version): 15.703140628125626%.
+[Info] Sequential Consistency; Stage 3h; GET Phase; % ERROR-OTHER: 0.0%.
+[Info] Sequential Consistency; Stage 3h; GET Phase; NOT-STORED keys Count: 8.0.
+Checking that 39 nodes are alive
+[Test isAlive] for localhost:12018
+[Test isAlive] for localhost:12026
+[Test isAlive] for localhost:12014
+[Test isAlive] for localhost:12031
+[Test isAlive] for localhost:12025
+[Test isAlive] for localhost:12021
+[Test isAlive] for localhost:12027
+[Test isAlive] for localhost:12032
+[Test isAlive] for localhost:12024
+[Test isAlive] for localhost:12013
+[Test isAlive] for localhost:12029
+[Test isAlive] for localhost:12036
+[Test isAlive] for localhost:12003
+[Test isAlive] for localhost:12008
+[Test isAlive] for localhost:12001
+[Test isAlive] for localhost:12012
+[Test isAlive] for localhost:12002
+[Test isAlive] for localhost:12017
+[Test isAlive] for localhost:12039
+[Test isAlive] for localhost:12005
+[Test isAlive] for localhost:12006
+[Test isAlive] for localhost:12023
+[Test isAlive] for localhost:12035
+[Test isAlive] for localhost:12016
+[Test isAlive] for localhost:12000
+[Test isAlive] for localhost:12030
+[Test isAlive] for localhost:12033
+[Test isAlive] for localhost:12010
+[Test isAlive] for localhost:12028
+[Test isAlive] for localhost:12004
+[Test isAlive] for localhost:12015
+[Test isAlive] for localhost:12037
+[Test isAlive] for localhost:12009
+[Test isAlive] for localhost:12038
+[Test isAlive] for localhost:12011
+[Test isAlive] for localhost:12020
+[Test isAlive] for localhost:12007
+[Test isAlive] for localhost:12019
+[Test isAlive] for localhost:12022
+[ ... Completed in 0.006 seconds ]
+TEST_PASSED
+Waiting 10 seconds before resuming nodes
+[Info] Resuming 1 servers.
+[ ... Completed in 0.018 seconds ]
+
+Results Summary:
+Client Local Hostname : Nours-MacBook-Pro.local
+Client Local IP : Nours-MacBook-Pro.local/127.0.0.1
+Concurrent Store/Load v2; Stage 3; : 2.0
+Concurrent Store/Load v2; Stage 3; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 3; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 3; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 3; PUT Phase; % FAILED (Not SUCCESS) : 0.0075
+Concurrent Store/Load v2; Stage 3; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 3; PUT Phase; % SUCCESS : 99.9925
+Concurrent Store/Load v2; Stage 3; PUT Phase; % TIMEOUT : 0.0075
+Concurrent Store/Load v2; Stage 3; PUT Phase; SUCCESS Response Count : 39997.0
+Concurrent Store/Load v2; Stage 3; PUT Phase; Total Value Size (MiB) : 19.11406135559082
+Concurrent Store/Load v2; Stage 3a; : 2.0
+Concurrent Store/Load v2; Stage 3a; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 3a; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 3a; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 3a; PUT Phase; % FAILED (Not SUCCESS) : 0.01
+Concurrent Store/Load v2; Stage 3a; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 3a; PUT Phase; % SUCCESS : 99.99
+Concurrent Store/Load v2; Stage 3a; PUT Phase; % TIMEOUT : 0.01
+Concurrent Store/Load v2; Stage 3a; PUT Phase; SUCCESS Response Count : 19998.0
+Concurrent Store/Load v2; Stage 3a; PUT Phase; Total Value Size (MiB) : 9.509294509887695
+Concurrent Store/Load v2; Stage 3b; : 2.0
+Concurrent Store/Load v2; Stage 3b; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 3b; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 3b; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 3b; PUT Phase; % FAILED (Not SUCCESS) : 0.02
+Concurrent Store/Load v2; Stage 3b; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 3b; PUT Phase; % SUCCESS : 99.98
+Concurrent Store/Load v2; Stage 3b; PUT Phase; % TIMEOUT : 0.02
+Concurrent Store/Load v2; Stage 3b; PUT Phase; SUCCESS Response Count : 19996.0
+Concurrent Store/Load v2; Stage 3b; PUT Phase; Total Value Size (MiB) : 9.54458999633789
+Concurrent Store/Load v2; Stage 3c; : 2.0
+Concurrent Store/Load v2; Stage 3c; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 3c; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 3c; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 3c; PUT Phase; % FAILED (Not SUCCESS) : 0.02
+Concurrent Store/Load v2; Stage 3c; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 3c; PUT Phase; % SUCCESS : 99.98
+Concurrent Store/Load v2; Stage 3c; PUT Phase; % TIMEOUT : 0.02
+Concurrent Store/Load v2; Stage 3c; PUT Phase; SUCCESS Response Count : 19996.0
+Concurrent Store/Load v2; Stage 3c; PUT Phase; Total Value Size (MiB) : 9.569012641906738
+Concurrent Store/Load v2; Stage 3d; : 2.0
+Concurrent Store/Load v2; Stage 3d; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 3d; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 3d; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 3d; PUT Phase; % FAILED (Not SUCCESS) : 0.015
+Concurrent Store/Load v2; Stage 3d; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 3d; PUT Phase; % SUCCESS : 99.985
+Concurrent Store/Load v2; Stage 3d; PUT Phase; % TIMEOUT : 0.015
+Concurrent Store/Load v2; Stage 3d; PUT Phase; SUCCESS Response Count : 19997.0
+Concurrent Store/Load v2; Stage 3d; PUT Phase; Total Value Size (MiB) : 9.4782133102417
+Concurrent Store/Load v2; Stage 3e; : 2.0
+Concurrent Store/Load v2; Stage 3e; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 3e; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 3e; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 3e; PUT Phase; % FAILED (Not SUCCESS) : 0.005
+Concurrent Store/Load v2; Stage 3e; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 3e; PUT Phase; % SUCCESS : 99.995
+Concurrent Store/Load v2; Stage 3e; PUT Phase; % TIMEOUT : 0.005
+Concurrent Store/Load v2; Stage 3e; PUT Phase; SUCCESS Response Count : 19999.0
+Concurrent Store/Load v2; Stage 3e; PUT Phase; Total Value Size (MiB) : 9.53618335723877
+Concurrent Store/Load v2; Stage 3f; : 2.0
+Concurrent Store/Load v2; Stage 3f; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 3f; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 3f; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 3f; PUT Phase; % FAILED (Not SUCCESS) : 0.015
+Concurrent Store/Load v2; Stage 3f; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 3f; PUT Phase; % SUCCESS : 99.985
+Concurrent Store/Load v2; Stage 3f; PUT Phase; % TIMEOUT : 0.015
+Concurrent Store/Load v2; Stage 3f; PUT Phase; SUCCESS Response Count : 19997.0
+Concurrent Store/Load v2; Stage 3f; PUT Phase; Total Value Size (MiB) : 9.525130271911621
+Concurrent Store/Load v2; Stage 3g; : 2.0
+Concurrent Store/Load v2; Stage 3g; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 3g; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 3g; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 3g; PUT Phase; % FAILED (Not SUCCESS) : 0.015
+Concurrent Store/Load v2; Stage 3g; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 3g; PUT Phase; % SUCCESS : 99.985
+Concurrent Store/Load v2; Stage 3g; PUT Phase; % TIMEOUT : 0.015
+Concurrent Store/Load v2; Stage 3g; PUT Phase; SUCCESS Response Count : 19997.0
+Concurrent Store/Load v2; Stage 3g; PUT Phase; Total Value Size (MiB) : 9.50062084197998
+Concurrent Store/Load v2; Stage 3h; : 2.0
+Concurrent Store/Load v2; Stage 3h; PUT Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Concurrent Store/Load v2; Stage 3h; PUT Phase; % ERROR-OTHER : 0.0
+Concurrent Store/Load v2; Stage 3h; PUT Phase; % ERROR-UID : 0.0
+Concurrent Store/Load v2; Stage 3h; PUT Phase; % FAILED (Not SUCCESS) : 0.03
+Concurrent Store/Load v2; Stage 3h; PUT Phase; % KEY-NOT-FOUND : 0.0
+Concurrent Store/Load v2; Stage 3h; PUT Phase; % SUCCESS : 99.97
+Concurrent Store/Load v2; Stage 3h; PUT Phase; % TIMEOUT : 0.03
+Concurrent Store/Load v2; Stage 3h; PUT Phase; SUCCESS Response Count : 19994.0
+Concurrent Store/Load v2; Stage 3h; PUT Phase; Total Value Size (MiB) : 9.542327880859375
+Sequential Consistency; Stage 3a; : 2.0
+Sequential Consistency; Stage 3a; GET Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Sequential Consistency; Stage 3a; GET Phase; % ERROR-OTHER : 0.0
+Sequential Consistency; Stage 3a; GET Phase; % ERROR-UID : 0.0
+Sequential Consistency; Stage 3a; GET Phase; % FAILED (Not SUCCESS) : 0.015001500150015001
+Sequential Consistency; Stage 3a; GET Phase; % KEY-NOT-FOUND : 0.0
+Sequential Consistency; Stage 3a; GET Phase; % SUCCESS : 99.98499849984998
+Sequential Consistency; Stage 3a; GET Phase; % TIMEOUT : 0.015001500150015001
+Sequential Consistency; Stage 3a; GET Phase; NOT-STORED keys Count : 4.0
+Sequential Consistency; Stage 3a; GET Phase; SUCCESS Response Count : 39990.0
+Sequential Consistency; Stage 3a; GET Phase; Total Value Size (MiB) : 19.07195281982422
+Sequential Consistency; Stage 3b; : 2.0
+Sequential Consistency; Stage 3b; GET Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Sequential Consistency; Stage 3b; GET Phase; % ERROR-OTHER : 0.0
+Sequential Consistency; Stage 3b; GET Phase; % ERROR-UID : 0.0
+Sequential Consistency; Stage 3b; GET Phase; % FAILED (Not SUCCESS) : 0.0125012501250125
+Sequential Consistency; Stage 3b; GET Phase; % KEY-NOT-FOUND : 0.0
+Sequential Consistency; Stage 3b; GET Phase; % SUCCESS : 99.98749874987499
+Sequential Consistency; Stage 3b; GET Phase; % TIMEOUT : 0.0125012501250125
+Sequential Consistency; Stage 3b; GET Phase; NOT-STORED keys Count : 4.0
+Sequential Consistency; Stage 3b; GET Phase; SUCCESS Response Count : 39991.0
+Sequential Consistency; Stage 3b; GET Phase; Total Value Size (MiB) : 19.035911560058594
+Sequential Consistency; Stage 3c; : 2.0
+Sequential Consistency; Stage 3c; GET Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Sequential Consistency; Stage 3c; GET Phase; % ERROR-OTHER : 0.0
+Sequential Consistency; Stage 3c; GET Phase; % ERROR-UID : 0.0
+Sequential Consistency; Stage 3c; GET Phase; % FAILED (Not SUCCESS) : 0.012501875281292193
+Sequential Consistency; Stage 3c; GET Phase; % KEY-NOT-FOUND : 0.0
+Sequential Consistency; Stage 3c; GET Phase; % SUCCESS : 99.98749812471871
+Sequential Consistency; Stage 3c; GET Phase; % TIMEOUT : 0.012501875281292193
+Sequential Consistency; Stage 3c; GET Phase; NOT-STORED keys Count : 6.0
+Sequential Consistency; Stage 3c; GET Phase; SUCCESS Response Count : 39989.0
+Sequential Consistency; Stage 3c; GET Phase; Total Value Size (MiB) : 19.056872367858887
+Sequential Consistency; Stage 3d; : 2.0
+Sequential Consistency; Stage 3d; GET Phase; % ERROR-INVALID-GET (value or version) : 0.0
+Sequential Consistency; Stage 3d; GET Phase; % ERROR-OTHER : 0.0
+Sequential Consistency; Stage 3d; GET Phase; % ERROR-UID : 0.0
+Sequential Consistency; Stage 3d; GET Phase; % FAILED (Not SUCCESS) : 0.03000525091891081
+Sequential Consistency; Stage 3d; GET Phase; % KEY-NOT-FOUND : 0.017503063036031306
+Sequential Consistency; Stage 3d; GET Phase; % SUCCESS : 99.9699947490811
+Sequential Consistency; Stage 3d; GET Phase; % TIMEOUT : 0.012502187882879504
+Sequential Consistency; Stage 3d; GET Phase; NOT-STORED keys Count : 7.0
+Sequential Consistency; Stage 3d; GET Phase; SUCCESS Response Count : 39981.0
+Sequential Consistency; Stage 3d; GET Phase; Total Value Size (MiB) : 19.092032432556152
+Sequential Consistency; Stage 3e; : 2.0
+Sequential Consistency; Stage 3e; GET Phase; % ERROR-INVALID-GET (value or version) : 5.8005800580058
+Sequential Consistency; Stage 3e; GET Phase; % ERROR-OTHER : 0.0
+Sequential Consistency; Stage 3e; GET Phase; % ERROR-UID : 0.0
+Sequential Consistency; Stage 3e; GET Phase; % FAILED (Not SUCCESS) : 5.815581558155816
+Sequential Consistency; Stage 3e; GET Phase; % KEY-NOT-FOUND : 0.0
+Sequential Consistency; Stage 3e; GET Phase; % SUCCESS : 94.18441844184419
+Sequential Consistency; Stage 3e; GET Phase; % TIMEOUT : 0.015001500150015001
+Sequential Consistency; Stage 3e; GET Phase; NOT-STORED keys Count : 4.0
+Sequential Consistency; Stage 3e; GET Phase; SUCCESS Response Count : 37670.0
+Sequential Consistency; Stage 3e; GET Phase; Total Value Size (MiB) : 17.943628311157227
+Sequential Consistency; Stage 3f; : 2.0
+Sequential Consistency; Stage 3f; GET Phase; % ERROR-INVALID-GET (value or version) : 11.671167116711672
+Sequential Consistency; Stage 3f; GET Phase; % ERROR-OTHER : 0.0
+Sequential Consistency; Stage 3f; GET Phase; % ERROR-UID : 0.0
+Sequential Consistency; Stage 3f; GET Phase; % FAILED (Not SUCCESS) : 11.686168616861686
+Sequential Consistency; Stage 3f; GET Phase; % KEY-NOT-FOUND : 0.0025002500250025004
+Sequential Consistency; Stage 3f; GET Phase; % SUCCESS : 88.31383138313831
+Sequential Consistency; Stage 3f; GET Phase; % TIMEOUT : 0.0125012501250125
+Sequential Consistency; Stage 3f; GET Phase; NOT-STORED keys Count : 4.0
+Sequential Consistency; Stage 3f; GET Phase; SUCCESS Response Count : 35322.0
+Sequential Consistency; Stage 3f; GET Phase; Total Value Size (MiB) : 16.827360153198242
+Sequential Consistency; Stage 3g; : 2.0
+Sequential Consistency; Stage 3g; GET Phase; % ERROR-INVALID-GET (value or version) : 15.50905090509051
+Sequential Consistency; Stage 3g; GET Phase; % ERROR-OTHER : 0.0
+Sequential Consistency; Stage 3g; GET Phase; % ERROR-UID : 0.0
+Sequential Consistency; Stage 3g; GET Phase; % FAILED (Not SUCCESS) : 15.51905190519052
+Sequential Consistency; Stage 3g; GET Phase; % KEY-NOT-FOUND : 0.0
+Sequential Consistency; Stage 3g; GET Phase; % SUCCESS : 84.48094809480948
+Sequential Consistency; Stage 3g; GET Phase; % TIMEOUT : 0.010001000100010001
+Sequential Consistency; Stage 3g; GET Phase; NOT-STORED keys Count : 4.0
+Sequential Consistency; Stage 3g; GET Phase; SUCCESS Response Count : 33789.0
+Sequential Consistency; Stage 3g; GET Phase; Total Value Size (MiB) : 16.070682525634766
+Sequential Consistency; Stage 3h; : 2.0
+Sequential Consistency; Stage 3h; GET Phase; % ERROR-INVALID-GET (value or version) : 15.703140628125626
+Sequential Consistency; Stage 3h; GET Phase; % ERROR-OTHER : 0.0
+Sequential Consistency; Stage 3h; GET Phase; % ERROR-UID : 0.0
+Sequential Consistency; Stage 3h; GET Phase; % FAILED (Not SUCCESS) : 15.715643128625725
+Sequential Consistency; Stage 3h; GET Phase; % KEY-NOT-FOUND : 0.0
+Sequential Consistency; Stage 3h; GET Phase; % SUCCESS : 84.28435687137427
+Sequential Consistency; Stage 3h; GET Phase; % TIMEOUT : 0.01250250050010002
+Sequential Consistency; Stage 3h; GET Phase; NOT-STORED keys Count : 8.0
+Sequential Consistency; Stage 3h; GET Phase; SUCCESS Response Count : 33707.0
+Sequential Consistency; Stage 3h; GET Phase; Total Value Size (MiB) : 16.01685333251953
+Sequential consistency test Suspend Node Count : 12
+Server Count : 40
+Server List : localhost_12000_localhost_12001_localhost_12002_localhost_12003_localhost_12004_localhost_12005_localhost_12006_localhost_12007_localhost_12008_localhost_12009_localhost_12010_localhost_12011_localhost_12012_localhost_12013_localhost_12014_localhost_12015_localhost_12016_localhost_12017_localhost_12018_localhost_12019_localhost_12020_localhost_12021_localhost_12022_localhost_12023_localhost_12024_localhost_12025_localhost_12026_localhost_12027_localhost_12028_localhost_12029_localhost_12030_localhost_12031_localhost_12032_localhost_12033_localhost_12034_localhost_12035_localhost_12036_localhost_12037_localhost_12038_localhost_12039_
+Single Front Node (At-Most-Once) Policy : 2.0
+Single Front Node At-Most-Once Policy Empty REMs : 2.0
+Single Front Node At-Most-Once Policy Error Return Code : 2.0
+Single Front Node At-Most-Once Policy Full Test : 2.0
+Single Front Node Basic PUT GET  : 2.0
+Single Front Node Double PUT with version : 2.0
+Single Front Node Double Remove : 2.0
+Single Front Node Invalid Command : 2.0
+Single Front Node Invalid Key Test : 2.0
+Single Front Node Invalid Value Test : 2.0
+Single Front Node Multi-Client Crash : 2.0
+Single Front Node Remove Operation : 2.0
+Stage 0 Random Front-End Basic : 2.0
+Test Start Time : Mon Mar 30 15:08:09 PDT 2026
+Result Verification Code : 61EC22655D999307387BCE5BF4D4D26D
+[Info] Completed Stage 3 Sequential Consistency Tests.
+Testing completed in 610.727s

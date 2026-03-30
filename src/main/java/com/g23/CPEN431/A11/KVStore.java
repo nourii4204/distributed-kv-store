@@ -293,7 +293,7 @@ public class KVStore {
 
     // NEW: Updated to use hash ring
     private KVResponse handleGetMembershipCount() {
-        int nodeCount = hashRing.getPhysicalNodeCount();
+        int nodeCount = epidemicMembership.getMembershipCount();
         return KVResponse.newBuilder()
                 .setErrCode(0x00)
                 .setMembershipCount(nodeCount)
@@ -331,22 +331,47 @@ public class KVStore {
         }
     }
 
-//    public void bulkPut(Map<ByteString, byte[]> entries) {
-//        for (Map.Entry<ByteString, byte[]> entry : entries.entrySet()) {
+
+//public void bulkPut(Map<ByteString, byte[]> entries) {
+//    for (Map.Entry<ByteString, byte[]> entry : entries.entrySet()) {
+//        byte[] existing = store.putIfAbsent(entry.getKey(), entry.getValue());
+//        if (existing == null) {
 //            long newSize = entry.getKey().size() + entry.getValue().length + 48;
-//            store.putIfAbsent(entry.getKey(), entry.getValue());
 //            kvStoreMemoryUsed.addAndGet(newSize);
 //        }
 //    }
+//}
 public void bulkPut(Map<ByteString, byte[]> entries) {
+    System.err.println("[BULK PUT] BEGIN ");
     for (Map.Entry<ByteString, byte[]> entry : entries.entrySet()) {
-        byte[] existing = store.putIfAbsent(entry.getKey(), entry.getValue());
-        if (existing == null) {
-            long newSize = entry.getKey().size() + entry.getValue().length + 48;
-            kvStoreMemoryUsed.addAndGet(newSize);
-        }
+       replicaPut(entry.getKey(), entry.getValue());
+//        if (existing == null) {
+//            long newSize = entry.getKey().size() + entry.getValue().length + 48;
+//            kvStoreMemoryUsed.addAndGet(newSize);
+//        }
     }
 }
+
+//public void bulkPut(Map<ByteString, byte[]> entries) {
+//    for (Map.Entry<ByteString, byte[]> entry : entries.entrySet()) {
+//        ByteString key = entry.getKey();
+//        byte[] incoming = entry.getValue();
+//
+//        store.compute(key, (k, existing) -> {
+//            long newSize = key.size() + incoming.length + 48L;
+//
+//            if (existing == null) {
+//                kvStoreMemoryUsed.addAndGet(newSize);
+//            } else {
+//                long oldSize = key.size() + existing.length + 48L;
+//                kvStoreMemoryUsed.addAndGet(newSize - oldSize);
+//            }
+//
+//            return incoming;
+//        });
+//    }
+//}
+
 
     public void removeKeys(Set<ByteString> keys) {
         for (ByteString key : keys) {
@@ -357,8 +382,60 @@ public void bulkPut(Map<ByteString, byte[]> entries) {
             }
         }
     }
+
+    public void replicaPut(ByteString key, byte[] value) {
+        store.compute(key, (k, oldValue) -> {
+            long newSize = key.size() + value.length + 48L;
+            if (oldValue == null) {
+                kvStoreMemoryUsed.addAndGet(newSize);
+            } else {
+                long oldSize = key.size() + oldValue.length + 48L;
+                kvStoreMemoryUsed.addAndGet(newSize - oldSize);
+            }
+            return value;
+        });
+    }
+
+
+
+    public void replicaDelete(ByteString key) {
+        byte[] removed = store.remove(key);
+        if (removed != null) {
+            kvStoreMemoryUsed.addAndGet(-(key.size() + removed.length + 48));
+        }
+    }
+
+    /**
+     * Check if there is enough memory for a PUT without storing.
+     * Returns ERROR_OUT_OF_SPACE_BYTES if not enough space, null if space available.
+     */
+    public byte[] checkMemory(KVRequest request) {
+        int keySize   = request.getKey().size();
+        int valueSize = request.getValue().size();
+        long newSize  = keySize + (4 + valueSize) + 48;
+        if (kvStoreMemoryUsed.get() + newSize > MAX_KVSTORE_MEMORY) {
+            return ERROR_OUT_OF_SPACE_BYTES;
+        }
+        return null; // space available
+    }
+
+    /**
+     * Build the raw stored bytes (4-byte version prefix + value) without storing.
+     * This is what gets sent to replica nodes.
+     */
+    public byte[] buildStoredValue(KVRequest request) {
+        int    version    = request.hasVersion() ? request.getVersion() : 0;
+        byte[] valueBytes = request.getValue().toByteArray();
+        byte[] stored     = new byte[4 + valueBytes.length];
+        stored[0] = (byte) (version >>> 24);
+        stored[1] = (byte) (version >>> 16);
+        stored[2] = (byte) (version >>> 8);
+        stored[3] = (byte) version;
+        System.arraycopy(valueBytes, 0, stored, 4, valueBytes.length);
+        return stored;
+    }
+
+    public Map<ByteString, byte[]> getAllEntries() {
+        return new HashMap<>(store);  // snapshot copy
+    }
 }
-
-
-
-
