@@ -562,7 +562,7 @@ public class EpidemicMembership {
     private volatile boolean graceOver = false;
 
     // ── Timing ────────────────────────────────────────────────────────────────
-    private static final long HEARTBEAT_INTERVAL_MS   = 200;   // heartbeat cadence
+    private static final long HEARTBEAT_INTERVAL_MS   = 100;   // heartbeat cadence
     private static final long PROTOCOL_INTERVAL_MS    = 700;  // gossip round cadence
     private static final long STARTUP_GRACE_PERIOD_MS = 20000; // wait before starting
     private static final long DEFENSE_COOLDOWN_MS     = 2000;
