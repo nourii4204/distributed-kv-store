@@ -567,6 +567,7 @@ public class EpidemicMembership {
     private static final long STARTUP_GRACE_PERIOD_MS = 20000; // wait before starting
     private static final long DEFENSE_COOLDOWN_MS     = 2000;
     private static final long RECOVER_DEBOUNCE_MS = 3000;
+    private static final long HEARTBEAT_DEAD_GOSSIP_GRACE_MS = 5000;
 
     // ── Failure detection ─────────────────────────────────────────────────────
     // roundsSinceLastHeard is incremented every 200ms heartbeat round
@@ -597,6 +598,7 @@ public class EpidemicMembership {
         final InetAddress  cachedIp;
         final int          port;
         volatile long lastRecoverTime;// gossip port = base port + 1000
+        volatile long lastHeartbeatTime;
         volatile boolean migrationInProgress = false;
 
 
@@ -609,6 +611,7 @@ public class EpidemicMembership {
             this.roundsSinceLastHeard = 0;
             this.gossipCount = 0;
             this.lastRecoverTime = 0;
+            this.lastHeartbeatTime = 0;
         }
     }
 
@@ -654,7 +657,7 @@ public class EpidemicMembership {
             r -> {
                 Thread t = new Thread(r, "Membership-Scheduler");
                 t.setDaemon(true);
-                t.setPriority(Thread.MAX_PRIORITY); // highest priority
+//                t.setPriority(Thread.MAX_PRIORITY); // highest priority
                 return t;
             }
     );
@@ -702,7 +705,7 @@ public class EpidemicMembership {
 //                .start(this::listenLoop);
         Thread listenerThread = new Thread(this::listenLoop, "Gossip-Listener");
         listenerThread.setDaemon(true);
-        listenerThread.setPriority(Thread.MAX_PRIORITY);
+//        listenerThread.setPriority(Thread.MAX_PRIORITY);
         listenerThread.start();
 
         // Mark grace period over when tasks start
@@ -982,7 +985,9 @@ public class EpidemicMembership {
         MemberInfo info = members.get(senderAddr);
         if (info == null) return;
 
+        long now = System.currentTimeMillis();
         info.roundsSinceLastHeard = 0;
+        info.lastHeartbeatTime = now;
 
         if (senderInc > info.incarnation) {
             info.incarnation = senderInc;
@@ -1021,6 +1026,9 @@ public class EpidemicMembership {
                     System.err.println("[DEBUG] RECOVERED (gossip): " + addr);
                 }
             } else if (remoteState == NodeState.DEAD && local.state != NodeState.DEAD) {
+                if (shouldIgnoreDeadGossip(local)) {
+                    return;
+                }
                 local.state       = NodeState.DEAD;
                 local.gossipCount = 0;
                 hashRing.removeNode(addr);
@@ -1045,10 +1053,21 @@ public class EpidemicMembership {
                 System.err.println("[DEBUG] RECOVERED (new inc): " + addr);
             }
         } else if (remoteState == NodeState.DEAD && oldState != NodeState.DEAD) {
+            if (shouldIgnoreDeadGossip(local)) {
+                return;
+            }
             hashRing.removeNode(addr);
             addRumor(addr, NodeState.DEAD, remoteInc);
             System.err.println("[DEBUG] MARKED DEAD FROM GOSSIP (new inc): " + addr);
         }
+    }
+
+    private boolean shouldIgnoreDeadGossip(MemberInfo info) {
+        long now = System.currentTimeMillis();
+        if (now - info.lastRecoverTime < RECOVER_DEBOUNCE_MS) {
+            return true;
+        }
+        return now - info.lastHeartbeatTime < HEARTBEAT_DEAD_GOSSIP_GRACE_MS;
     }
 
     // ── Send helpers ──────────────────────────────────────────────────────────
@@ -1124,26 +1143,29 @@ private void recoverNode(String addr) {
     private void reReplicateAfterDeath(String deadNode) {
         Map<ByteString, byte[]> myKeys = kvStore.getAllEntries();
 
-        // Step 1: BEFORE removing dead node, find keys where I am primary
-        // OR dead node is primary and I am next in line
+        // Step 1: BEFORE removing dead node, choose one deterministic surviving
+        // sender per key: the first surviving replica in the old replica order.
         Map<ByteString, byte[]> keysToReReplicate = new HashMap<>();
         Map<ByteString, List<String>> oldReplicaSets = new HashMap<>();
 
         for (Map.Entry<ByteString, byte[]> entry : myKeys.entrySet()) {
             byte[] keyBytes = entry.getKey().toByteArray();
             List<String> oldReplicas = hashRing.getReplicaNodes(keyBytes, 4);
-            String oldPrimary = oldReplicas.isEmpty() ? null : oldReplicas.get(0);
+            if (!oldReplicas.contains(deadNode) || !oldReplicas.contains(myAddress)) {
+                continue;
+            }
 
-            // I am primary, OR dead node was primary and I am next
-            if (myAddress.equals(oldPrimary) ||
-                    (deadNode.equals(oldPrimary) && oldReplicas.size() > 1
-                            && myAddress.equals(oldReplicas.get(1)))) {
-
-                // Only care if dead node was actually in this key's replica set
-                if (oldReplicas.contains(deadNode)) {
-                    keysToReReplicate.put(entry.getKey(), entry.getValue());
-                    oldReplicaSets.put(entry.getKey(), oldReplicas);
+            String chosenSender = null;
+            for (String replica : oldReplicas) {
+                if (!replica.equals(deadNode)) {
+                    chosenSender = replica;
+                    break;
                 }
+            }
+
+            if (myAddress.equals(chosenSender)) {
+                keysToReReplicate.put(entry.getKey(), entry.getValue());
+                oldReplicaSets.put(entry.getKey(), oldReplicas);
             }
         }
 

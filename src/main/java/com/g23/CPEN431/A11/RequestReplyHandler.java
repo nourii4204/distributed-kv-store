@@ -676,27 +676,12 @@ public class RequestReplyHandler {
                 }
 
                 byte[] keyBytes = request.getKey().toByteArray();
+                List<String> replicas = hashRing.getReplicaNodes(keyBytes, REPLICATION_FACTOR);
                 String primary = hashRing.getNode(keyBytes);
 
                 if (command == 0x02) { // GET
 
-
-                    // Get full replica list (may include pending nodes)
-                    List<String> replicas = hashRing.getReplicaNodes(keyBytes, REPLICATION_FACTOR);
-
-                    // Find the first NON-pending replica → this becomes the effective primary
-                    String effectivePrimary = null;
-                    for (String r : replicas) {
-                        if (!membership.isPending(r)) {
-                            effectivePrimary = r;
-                            break;
-                        }
-                    }
-
-                    // Safety fallback (should never happen)
-                    if (effectivePrimary == null) {
-                        effectivePrimary = replicas.get(0);
-                    }
+                    String effectivePrimary = pickAvailablePrimary(replicas);
 
                     // Reads must go through the effective primary only.
                     if (effectivePrimary.equals(myAddress)) {
@@ -724,6 +709,22 @@ public class RequestReplyHandler {
             sendResponse(buildProtocolResponse(messageId, ERROR_INTERNAL_FAILURE_BYTES),
                     clientAddress, clientPort);
         }
+    }
+
+    private String pickAvailablePrimary(List<String> replicas) {
+        for (String replica : replicas) {
+            if (membership.isAlive(replica) && !membership.isPending(replica)) {
+                return replica;
+            }
+        }
+
+        for (String replica : replicas) {
+            if (membership.isAlive(replica)) {
+                return replica;
+            }
+        }
+
+        return replicas.get(0);
     }
 
 
@@ -866,6 +867,7 @@ public class RequestReplyHandler {
 
         List<String> replicas = hashRing.getReplicaNodes(rawKey, REPLICATION_FACTOR);
         replicas.remove(myAddress);
+        replicas.removeIf(r -> !membership.isAlive(r) || membership.isPending(r));
 
 
 
@@ -930,6 +932,7 @@ public class RequestReplyHandler {
                 byte[]       storedValue = cmd == 0x01 ? store.buildStoredValue(local) : null;
                 List<String> replicas    = hashRing.getReplicaNodes(rawKey, REPLICATION_FACTOR);
                 replicas.remove(myAddress);
+                replicas.removeIf(r -> !membership.isAlive(r) || membership.isPending(r));
 
                 replicaManager.replicateAsync((byte) cmd, rawKey, storedValue, replicas,
                         quorum -> {
@@ -1024,4 +1027,3 @@ public class RequestReplyHandler {
         }
     }
 }
-

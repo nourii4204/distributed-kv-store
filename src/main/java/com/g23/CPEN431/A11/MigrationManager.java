@@ -26,6 +26,8 @@ public class MigrationManager {
     private static final int  CONNECTION_TIMEOUT_MS  = 2000;
     private static final int  SOCKET_READ_TIMEOUT_MS = 5000;
     private static final long MIGRATION_CACHE_TTL_MS = 30_000;
+    private static final int  MAX_CONCURRENT_BULK_PUTS = 5;
+    private static final int  MAX_CONCURRENT_SENDS_PER_TARGET = 1;
 //    private static final int  SERVER_BACKLOG         = 65536;
     private static final int  MAX_ATTEMPTS           = 3;
     private static final long RETRY_BASE_MS          = 200;
@@ -51,6 +53,9 @@ public class MigrationManager {
 
     private final ConcurrentHashMap<Long, Long> processedMigrations
             = new ConcurrentHashMap<>();
+    private final ConcurrentHashMap<String, Semaphore> targetSendPermits
+            = new ConcurrentHashMap<>();
+    private final Semaphore bulkPutPermits = new Semaphore(MAX_CONCURRENT_BULK_PUTS);
 
     private ServerSocket     serverSocket;
     private volatile boolean running = false;
@@ -150,14 +155,19 @@ public class MigrationManager {
                 return;
             }
 
-            kvStore.bulkPut(entries);
-            processedMigrations.put(migrationId, now);
-            System.err.println("[Migration] Received " + entries.size() +
-                    " keys, migrationId=" + migrationId);
+            bulkPutPermits.acquire();
+            try {
+                kvStore.bulkPut(entries);
+                processedMigrations.put(migrationId, now);
+                System.err.println("[Migration] Received " + entries.size() +
+                        " keys, migrationId=" + migrationId);
 
-            out.writeByte(MSG_MIGRATION_ACK);
-            out.writeLong(migrationId);
-            out.flush();
+                out.writeByte(MSG_MIGRATION_ACK);
+                out.writeLong(migrationId);
+                out.flush();
+            } finally {
+                bulkPutPermits.release();
+            }
 
         } catch (Exception e) {
             System.err.println("[Migration] Receive failed: " + e.getMessage());
@@ -204,32 +214,45 @@ public class MigrationManager {
 
     private boolean sendWithRetry(String targetAddr, Map<ByteString, byte[]> safe,
                                   String prefix) {
-        for (int attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
-            // Abort early if node went dead
-            EpidemicMembership ep = epidemic;
-            if (ep != null && !ep.isAlive(targetAddr)) {
-                System.err.println(prefix + " " + targetAddr + " is dead, aborting");
-                return false;
+        Semaphore targetPermit = targetSendPermits.computeIfAbsent(
+                targetAddr, ignored -> new Semaphore(MAX_CONCURRENT_SENDS_PER_TARGET));
+        try {
+            targetPermit.acquire();
+            for (int attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+                // Abort early if node went dead
+                EpidemicMembership ep = epidemic;
+                if (ep != null && !ep.isAlive(targetAddr)) {
+                    System.err.println(prefix + " " + targetAddr + " is dead, aborting");
+                    return false;
+                }
+
+                long migrationId = ((long) port << 32) |
+                        (ThreadLocalRandom.current().nextInt() & 0xFFFFFFFFL);
+
+                if (attempt == 1) {
+                    System.err.println(prefix + " Sending " + safe.size() +
+                            " keys to " + targetAddr);
+                } else {
+                    System.err.println(prefix + " Retry " + attempt + "/" + MAX_ATTEMPTS +
+                            " to " + targetAddr);
+                }
+
+                boolean success = doSend(targetAddr, safe, migrationId, prefix);
+                if (success) return true;
+
+                if (attempt < MAX_ATTEMPTS) {
+                    try { Thread.sleep(RETRY_BASE_MS * attempt); }
+                    catch (InterruptedException e) {
+                        Thread.currentThread().interrupt();
+                        return false;
+                    }
+                }
             }
-
-            long migrationId = ((long) port << 32) |
-                    (ThreadLocalRandom.current().nextInt() & 0xFFFFFFFFL);
-
-            if (attempt == 1) {
-                System.err.println(prefix + " Sending " + safe.size() +
-                        " keys to " + targetAddr);
-            } else {
-                System.err.println(prefix + " Retry " + attempt + "/" + MAX_ATTEMPTS +
-                        " to " + targetAddr);
-            }
-
-            boolean success = doSend(targetAddr, safe, migrationId, prefix);
-            if (success) return true;
-
-            if (attempt < MAX_ATTEMPTS) {
-                try { Thread.sleep(RETRY_BASE_MS * attempt); }
-                catch (InterruptedException e) { Thread.currentThread().interrupt(); return false; }
-            }
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            return false;
+        } finally {
+            targetPermit.release();
         }
         System.err.println(prefix + " GAVE UP after " + MAX_ATTEMPTS +
                 " attempts to " + targetAddr);
