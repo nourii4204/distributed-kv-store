@@ -1274,7 +1274,7 @@ public class ReplicaManager {
     private static final int  MAX_ATTEMPTS        = 4;    // 30, 60, 120, fail = 210ms total
     private static final int  NUM_RECEIVERS       = 8;
     private static final int  NUM_SEND_SOCKETS    = 8;
-    private static final int  SOCKET_BUF_SIZE     = 4 * 1024 * 1024;
+//    private static final int  SOCKET_BUF_SIZE     = 8 * 1024 * 1024;
 
     private static final int  ACK_SIZE            = 13;   // 1 + 8 + 4
 
@@ -1384,7 +1384,6 @@ public class ReplicaManager {
         this.store = store;
         for (int i = 0; i < NUM_SEND_SOCKETS; i++) {
             sendSockets[i] = new DatagramSocket();
-            sendSockets[i].setSendBufferSize(SOCKET_BUF_SIZE);
         }
     }
 
@@ -1409,7 +1408,6 @@ public class ReplicaManager {
         try {
             DatagramChannel channel = DatagramChannel.open();
             channel.setOption(StandardSocketOptions.SO_REUSEPORT, true);
-            channel.setOption(StandardSocketOptions.SO_RCVBUF, SOCKET_BUF_SIZE);
             channel.bind(new InetSocketAddress(port + REPLICA_PORT_OFFSET));
             DatagramSocket recvSocket = channel.socket();
 

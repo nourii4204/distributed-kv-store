@@ -515,7 +515,7 @@ import static com.g23.CPEN431.A11.KVStore.ERROR_UNRECOGNIZED_BYTES;
 public class RequestReplyHandler {
 
     private static final int NUM_RECEIVERS      = 16;
-    private static final int SOCKET_BUF_SIZE    = 4 * 1024 * 1024;
+//    private static final int SOCKET_BUF_SIZE    = 4 * 1024 * 1024;
     private static final int RECV_BUF_SIZE      = 16000;
     private static final int NUM_SEND_SOCKETS   = 8;
     private static final int REPLICATION_FACTOR = 4;
@@ -562,7 +562,7 @@ public class RequestReplyHandler {
         try {
             for (int i = 0; i < NUM_SEND_SOCKETS; i++) {
                 sendSockets[i] = new DatagramSocket();
-                sendSockets[i].setSendBufferSize(SOCKET_BUF_SIZE);
+//                sendSockets[i].setSendBufferSize(SOCKET_BUF_SIZE);
             }
         } catch (SocketException e) {
             throw new RuntimeException("Failed to create send sockets", e);
@@ -606,8 +606,8 @@ public class RequestReplyHandler {
     private DatagramSocket createRecvSocket() throws IOException {
         DatagramChannel channel = DatagramChannel.open();
         channel.setOption(StandardSocketOptions.SO_REUSEPORT, true);
-        channel.setOption(StandardSocketOptions.SO_RCVBUF, SOCKET_BUF_SIZE);
-        channel.setOption(StandardSocketOptions.SO_SNDBUF, SOCKET_BUF_SIZE);
+//        channel.setOption(StandardSocketOptions.SO_RCVBUF, SOCKET_BUF_SIZE);
+//        channel.setOption(StandardSocketOptions.SO_SNDBUF, SOCKET_BUF_SIZE);
         channel.bind(new InetSocketAddress(port));
         return channel.socket();
     }
@@ -698,16 +698,7 @@ public class RequestReplyHandler {
                         effectivePrimary = replicas.get(0);
                     }
 
-                    // If I am a non-pending replica and I have the key, serve locally
-                    if (!membership.isPending(myAddress) && replicas.contains(myAddress)) {
-                        byte[] response = store.processLocalRequest(request, command);
-                        if (isKeyFound(response)) {
-                            sendResponse(buildProtocolResponse(messageId, response), clientAddress, clientPort);
-                            return;
-                        }
-                    }
-
-                    // Otherwise forward to the effective primary
+                    // Reads must go through the effective primary only.
                     if (effectivePrimary.equals(myAddress)) {
                         handlePrimary(request, command, messageId, clientAddress, clientPort);
                     } else {
@@ -862,7 +853,7 @@ public class RequestReplyHandler {
         long t0 = System.nanoTime();
 
         if (command == 0x01) {
-            byte[] spaceCheck = store.checkMemory(request);
+            byte[] spaceCheck = store.validateAndCheckMemory(request);
             if (spaceCheck != null) {
                 sendResponse(buildProtocolResponse(messageId, spaceCheck), clientAddress, clientPort);
                 return;
@@ -878,6 +869,16 @@ public class RequestReplyHandler {
 
 
 
+//        replicaManager.replicateAsync((byte) command, rawKey, storedValue, replicas,
+//                quorum -> {
+//                    if (!quorum) {
+//                        sendResponse(buildProtocolResponse(messageId, ERROR_INTERNAL_FAILURE_BYTES),
+//                                clientAddress, clientPort);
+//                        return;
+//                    }
+//                    byte[] response = store.put(request.getKey(), storedValue);
+//                    cacheAndSend(messageId, response, clientAddress, clientPort);
+//                });
         replicaManager.replicateAsync((byte) command, rawKey, storedValue, replicas,
                 quorum -> {
                     if (!quorum) {
@@ -885,7 +886,13 @@ public class RequestReplyHandler {
                                 clientAddress, clientPort);
                         return;
                     }
-                    byte[] response = store.processLocalRequest(request, command);
+                    byte[] response;
+                    if (command == 0x01) {
+                        response = store.put(request.getKey(), storedValue);
+                    } else {
+                        // DELETE — goes through normal path
+                        response = store.processLocalRequest(request, command);
+                    }
                     cacheAndSend(messageId, response, clientAddress, clientPort);
                 });
     }
@@ -911,7 +918,7 @@ public class RequestReplyHandler {
 
             // PUT — check memory
             if (cmd == 0x01) {
-                byte[] spaceCheck = store.checkMemory(local);
+                byte[] spaceCheck = store.validateAndCheckMemory(local);
                 if (spaceCheck != null) {
                     sendResponse(buildProtocolResponse(messageId, spaceCheck), realAddr, realPort);
                     return;
@@ -1017,5 +1024,4 @@ public class RequestReplyHandler {
         }
     }
 }
-
 

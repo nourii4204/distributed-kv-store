@@ -23,12 +23,11 @@ import java.util.zip.CRC32;
 public class MigrationManager {
 
     private static final int  MIGRATION_PORT_OFFSET  = 2000;
-    private static final int  MAX_POOL_SIZE          = 10;
     private static final int  CONNECTION_TIMEOUT_MS  = 2000;
     private static final int  SOCKET_READ_TIMEOUT_MS = 5000;
     private static final long MIGRATION_CACHE_TTL_MS = 30_000;
-    private static final int  SERVER_BACKLOG         = 512;
-    private static final int  MAX_ATTEMPTS           = 5;
+//    private static final int  SERVER_BACKLOG         = 65536;
+    private static final int  MAX_ATTEMPTS           = 3;
     private static final long RETRY_BASE_MS          = 200;
 
     private static final byte MSG_MIGRATION_DATA = 0x07;
@@ -37,20 +36,19 @@ public class MigrationManager {
     private final String  myAddress;
     private final int     port;
     private final KVStore kvStore;
-
+    private static final int NUM_ACCEPTORS = 1;
     // Bounded executor — queues work naturally, no blocking
     private final ExecutorService migrationExecutor =
-            Executors.newFixedThreadPool(4, r -> {
+            Executors.newFixedThreadPool(8, r -> {
                 Thread t = new Thread(r, "Migration-Sender");
                 t.setDaemon(true);
                 return t;
             });
+//            Executors.newThreadPerTaskExecutor(Thread.ofVirtual().factory());
 
     // Optional reference for isAlive() checks — set after construction
     private volatile EpidemicMembership epidemic;
 
-    private final ConcurrentHashMap<String, ArrayBlockingQueue<Socket>> pool
-            = new ConcurrentHashMap<>();
     private final ConcurrentHashMap<Long, Long> processedMigrations
             = new ConcurrentHashMap<>();
 
@@ -71,7 +69,7 @@ public class MigrationManager {
 
     public void start() throws IOException {
         running      = true;
-        serverSocket = new ServerSocket(port + MIGRATION_PORT_OFFSET, SERVER_BACKLOG);
+        serverSocket = new ServerSocket(port + MIGRATION_PORT_OFFSET);
         Thread.ofVirtual()
                 .name("Migration-Acceptor")
                 .start(this::acceptLoop);
@@ -82,10 +80,6 @@ public class MigrationManager {
         running = false;
         migrationExecutor.shutdownNow();
         try { if (serverSocket != null) serverSocket.close(); } catch (Exception ignored) {}
-        pool.values().forEach(q -> q.forEach(s -> {
-            try { s.close(); } catch (Exception ignored) {}
-        }));
-        pool.clear();
     }
 
     // ── Receiver ──────────────────────────────────────────────────────────────
@@ -244,8 +238,18 @@ public class MigrationManager {
 
     private boolean doSend(String targetAddr, Map<ByteString, byte[]> safe,
                            long migrationId, String prefix) {
-        Socket sock = null;
+        String[]    parts      = targetAddr.split(":");
+        InetAddress ip         = null;
+        int         targetPort = 0;
         try {
+            ip = InetAddress.getByName(parts[0]);
+            targetPort = Integer.parseInt(parts[1]) + MIGRATION_PORT_OFFSET;
+        } catch (Exception e) {
+            System.err.println(prefix + " FAILED to resolve " + targetAddr + ": " + e.getMessage());
+            return false;
+        }
+
+        try (Socket sock = new Socket()) {
             ByteArrayOutputStream baos = new ByteArrayOutputStream();
             DataOutputStream      buf  = new DataOutputStream(baos);
 
@@ -265,21 +269,22 @@ public class MigrationManager {
             CRC32 crc = new CRC32();
             crc.update(payload);
 
-            sock = borrowConnection(targetAddr);
+            System.err.println("[Migration] Opening new TCP connection to " +
+                    ip + ":" + targetPort);
+            sock.connect(new InetSocketAddress(ip, targetPort), CONNECTION_TIMEOUT_MS);
+            sock.setSoTimeout(SOCKET_READ_TIMEOUT_MS);
+
             DataOutputStream sockOut = new DataOutputStream(sock.getOutputStream());
             sockOut.write(payload);
             sockOut.writeLong(crc.getValue());
             sockOut.flush();
 
-            sock.setSoTimeout(SOCKET_READ_TIMEOUT_MS);
             DataInputStream sockIn = new DataInputStream(sock.getInputStream());
             byte ackType = sockIn.readByte();
             long ackedId = sockIn.readLong();
 
             if (ackType == MSG_MIGRATION_ACK && ackedId == migrationId) {
                 System.err.println(prefix + " ACK from " + targetAddr);
-                returnConnection(targetAddr, sock);
-                sock = null;
                 return true;
             } else {
                 System.err.println(prefix + " Bad ack from " + targetAddr);
@@ -287,8 +292,8 @@ public class MigrationManager {
             }
 
         } catch (ConnectException e) {
-            System.err.println(prefix + " CONNECT FAILED to " + targetAddr + " (suspended)");
-            return true; // node suspended — don't retry
+            System.err.println(prefix + " CONNECT FAILED to " + targetAddr);
+            return false;
         } catch (SocketTimeoutException e) {
             System.err.println(prefix + " TIMEOUT from " + targetAddr);
             return false;
@@ -303,38 +308,7 @@ public class MigrationManager {
             System.err.println(prefix + " FAILED to " + targetAddr + ": " +
                     e.getClass().getSimpleName() + ": " + e.getMessage());
             return false;
-        } finally {
-            closeQuietly(sock);
         }
-    }
-
-    // ── Connection pool ───────────────────────────────────────────────────────
-
-    private Socket borrowConnection(String addr) throws IOException {
-        ArrayBlockingQueue<Socket> q = pool.computeIfAbsent(
-                addr, k -> new ArrayBlockingQueue<>(MAX_POOL_SIZE));
-
-        Socket sock = q.poll();
-        while (sock != null) {
-            if (!sock.isClosed() && sock.isConnected()) return sock;
-            closeQuietly(sock);
-            sock = q.poll();
-        }
-
-        String[]    parts      = addr.split(":");
-        InetAddress ip         = InetAddress.getByName(parts[0]);
-        int         targetPort = Integer.parseInt(parts[1]) + MIGRATION_PORT_OFFSET;
-        System.err.println("[Migration] Opening new TCP connection to " +
-                ip + ":" + targetPort);
-        Socket newSock = new Socket();
-        newSock.connect(new InetSocketAddress(ip, targetPort), CONNECTION_TIMEOUT_MS);
-        return newSock;
-    }
-
-    private void returnConnection(String addr, Socket sock) {
-        if (sock == null || sock.isClosed()) return;
-        ArrayBlockingQueue<Socket> q = pool.get(addr);
-        if (q == null || !q.offer(sock)) closeQuietly(sock);
     }
 
     // ── Helpers ───────────────────────────────────────────────────────────────
