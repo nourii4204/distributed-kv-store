@@ -1122,6 +1122,7 @@ private void recoverNode(String addr) {
                             hashRing.addNode(addr);
                         }
                     }
+                    Thread.ofVirtual().start(() -> refreshReplicasForNode(addr));
                     System.err.println("[Recover] " + addr + " added to ring after " +
                             (System.currentTimeMillis() - start) + "ms");
                     return;
@@ -1204,6 +1205,36 @@ private void recoverNode(String addr) {
 
         System.err.println("[ReReplicate] Done. Processed " + keysToReReplicate.size()
                 + " keys, " + batches.size() + " target nodes");
+    }
+
+    private void refreshReplicasForNode(String rejoinedNode) {
+        try { Thread.sleep(5000); } catch (InterruptedException e) { return; }
+
+        if (!isAlive(rejoinedNode)) {
+            return;
+        }
+
+        Map<ByteString, byte[]> myKeys = kvStore.getAllEntries();
+        Map<ByteString, byte[]> toSend = new HashMap<>();
+
+        for (Map.Entry<ByteString, byte[]> entry : myKeys.entrySet()) {
+            byte[] keyBytes = entry.getKey().toByteArray();
+            String primary = hashRing.getNode(keyBytes);
+
+            // Only primaries refresh backup copies after a rejoin.
+            if (!myAddress.equals(primary)) continue;
+
+            List<String> replicas = hashRing.getReplicaNodes(keyBytes, 4);
+            if (replicas.contains(rejoinedNode)) {
+                toSend.put(entry.getKey(), entry.getValue());
+            }
+        }
+
+        if (!toSend.isEmpty()) {
+            System.err.println("[RefreshReplica] Sending " + toSend.size()
+                    + " keys to rejoined node " + rejoinedNode);
+            migrationManager.sendCopy(rejoinedNode, toSend);
+        }
     }
 
     public boolean isAlive(String addr) {

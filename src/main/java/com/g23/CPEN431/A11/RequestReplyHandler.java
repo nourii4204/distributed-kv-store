@@ -514,7 +514,7 @@ import static com.g23.CPEN431.A11.KVStore.ERROR_UNRECOGNIZED_BYTES;
  */
 public class RequestReplyHandler {
 
-    private static final int NUM_RECEIVERS      = 16;
+    private static final int NUM_RECEIVERS      = 4;
 //    private static final int SOCKET_BUF_SIZE    = 4 * 1024 * 1024;
     private static final int RECV_BUF_SIZE      = 16000;
     private static final int NUM_SEND_SOCKETS   = 8;
@@ -869,18 +869,14 @@ public class RequestReplyHandler {
         replicas.remove(myAddress);
         replicas.removeIf(r -> !membership.isAlive(r) || membership.isPending(r));
 
+        if (command == 0x01) {
+            byte[] response = store.put(request.getKey(), storedValue);
+            cacheAndSend(messageId, response, clientAddress, clientPort);
+            replicaManager.replicateAsync((byte) command, rawKey, storedValue, replicas,
+                    ignored -> {});
+            return;
+        }
 
-
-//        replicaManager.replicateAsync((byte) command, rawKey, storedValue, replicas,
-//                quorum -> {
-//                    if (!quorum) {
-//                        sendResponse(buildProtocolResponse(messageId, ERROR_INTERNAL_FAILURE_BYTES),
-//                                clientAddress, clientPort);
-//                        return;
-//                    }
-//                    byte[] response = store.put(request.getKey(), storedValue);
-//                    cacheAndSend(messageId, response, clientAddress, clientPort);
-//                });
         replicaManager.replicateAsync((byte) command, rawKey, storedValue, replicas,
                 quorum -> {
                     if (!quorum) {
@@ -933,6 +929,14 @@ public class RequestReplyHandler {
                 List<String> replicas    = hashRing.getReplicaNodes(rawKey, REPLICATION_FACTOR);
                 replicas.remove(myAddress);
                 replicas.removeIf(r -> !membership.isAlive(r) || membership.isPending(r));
+
+                if (cmd == 0x01) {
+                    byte[] response = store.put(local.getKey(), storedValue);
+                    cacheAndSend(messageId, response, realAddr, realPort);
+                    replicaManager.replicateAsync((byte) cmd, rawKey, storedValue, replicas,
+                            ignored -> {});
+                    return;
+                }
 
                 replicaManager.replicateAsync((byte) cmd, rawKey, storedValue, replicas,
                         quorum -> {
