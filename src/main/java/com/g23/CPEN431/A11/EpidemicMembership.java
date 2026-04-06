@@ -834,10 +834,10 @@ public class EpidemicMembership {
             info.gossipCount = 0;
 //            hashRing.removeNode(addr);
             addRumor(addr, NodeState.DEAD, info.incarnation);
-            System.err.println("[DEBUG] " + addr + " DEAD (missed " +
-                    info.roundsSinceLastHeard + " heartbeat rounds)");
-            reReplicateAfterDeath(addr);
+
+
         }
+        reReplicateAfterDeath(addr);
     }
 
     // ── Rumor management ──────────────────────────────────────────────────────
@@ -1029,10 +1029,11 @@ public class EpidemicMembership {
                 if (shouldIgnoreDeadGossip(local)) {
                     return;
                 }
-                local.state       = NodeState.DEAD;
-                local.gossipCount = 0;
-                hashRing.removeNode(addr);
-                addRumor(addr, NodeState.DEAD, remoteInc);
+//                local.state       = NodeState.DEAD;
+//                local.gossipCount = 0;
+////                hashRing.removeNode(addr);
+//                addRumor(addr, NodeState.DEAD, remoteInc);
+                markDead(addr, local);
                 System.err.println("[DEBUG] MARKED DEAD FROM GOSSIP: " + addr);
             }
             return;
@@ -1056,8 +1057,7 @@ public class EpidemicMembership {
             if (shouldIgnoreDeadGossip(local)) {
                 return;
             }
-            hashRing.removeNode(addr);
-            addRumor(addr, NodeState.DEAD, remoteInc);
+            markDead(addr, local);
             System.err.println("[DEBUG] MARKED DEAD FROM GOSSIP (new inc): " + addr);
         }
     }

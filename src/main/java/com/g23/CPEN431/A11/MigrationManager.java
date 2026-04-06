@@ -26,7 +26,7 @@ public class MigrationManager {
     private static final int  CONNECTION_TIMEOUT_MS  = 2000;
     private static final int  SOCKET_READ_TIMEOUT_MS = 5000;
     private static final long MIGRATION_CACHE_TTL_MS = 30_000;
-    private static final int  MAX_CONCURRENT_BULK_PUTS = 5;
+    private static final int  MAX_CONCURRENT_BULK_PUTS = 16;
 //    private static final int  SERVER_BACKLOG         = 65536;
     private static final int  MAX_ATTEMPTS           = 3;
     private static final long RETRY_BASE_MS          = 200;
@@ -40,7 +40,7 @@ public class MigrationManager {
     private static final int NUM_ACCEPTORS = 1;
     // Bounded executor — queues work naturally, no blocking
     private final ExecutorService migrationExecutor =
-            Executors.newFixedThreadPool(8, r -> {
+            Executors.newFixedThreadPool(16, r -> {
                 Thread t = new Thread(r, "Migration-Sender");
                 t.setDaemon(true);
                 return t;

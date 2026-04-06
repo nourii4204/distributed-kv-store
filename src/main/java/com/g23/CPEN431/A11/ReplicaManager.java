@@ -1668,13 +1668,12 @@ import java.util.function.Consumer;
  * Event-driven UDP replication for RF=4.
  *
  * Key design changes for speed:
- *  - needed=2 (quorum of 2, not 3) — any 1 slow backup can't block you
+ *  - Fire-and-forget writes: no ACK wait path
  *  - Inline backup writes — no virtual thread spawn on backup side
- *  - Bitmask ACK dedup instead of ConcurrentHashMap per state
- *  - Pre-resolved InetSocketAddress[] per ReplicationState
- *  - Targeted retries — only resend to backups that haven't ACKed
- *  - Exponential backoff: 50ms, 100ms, fail (150ms total budget)
- *  - Single send socket pool for both ACKs and replica writes
+ *  - Pre-resolved backup addresses in DNS cache
+ *  - Retries are send-only (no ACK bookkeeping)
+ *  - Exponential backoff: 50ms, 100ms
+ *  - Single send socket pool for replica packets
  *  - SO_REUSEPORT on all 8 receive sockets
  *
  * Wire format (primary → backup):
@@ -1687,11 +1686,6 @@ import java.util.function.Consumer;
  *  int     valLen            (4, PUT only)
  *  bytes   val               (PUT only)
  *
- * Wire format (backup → primary):
- *  byte    MSG_REPLICA_ACK   (0xFF)
- *  long    replicationId     (8)
- *  int     backupPort        (4) = backup's base port, used as identity
- *
  * AI was used in implementation
  */
 public class ReplicaManager {
@@ -1699,103 +1693,17 @@ public class ReplicaManager {
     // ── Constants ─────────────────────────────────────────────────────────────
     public  static final int  REPLICA_PORT_OFFSET = 4000;
     private static final byte MSG_REPLICA_WRITE   = (byte) 0xFE;
-    private static final byte MSG_REPLICA_ACK     = (byte) 0xFF;
 
     private static final int  BASE_RETRY_MS    = 50;  // first retry at 50ms
-    private static final int  MAX_ATTEMPTS     = 3;   // 50ms, 100ms, fail = 150ms total
-    private static final int  NUM_RECEIVERS    = 8;
+    private static final int  MAX_ATTEMPTS     = 3;   // initial send + retries at 50ms, 100ms
+    private static final int  NUM_RECEIVERS    = 16;
     private static final int  NUM_SEND_SOCKETS = 8;
     private static final int  SOCKET_BUF_SIZE  = 4 * 1024 * 1024;
-    private static final int  ACK_SIZE         = 13;  // 1 + 8 + 4
-
-    // ── ReplicationState ──────────────────────────────────────────────────────
-    private class ReplicationState {
-        final long                  repId;
-        final int                   needed;
-        final byte[]                packet;
-        final List<String>          backups;
-        final InetSocketAddress[]   resolvedDsts;   // pre-resolved, no map lookup on retry
-        final AtomicInteger         successes  = new AtomicInteger(0);
-        final AtomicInteger         attempts   = new AtomicInteger(0);
-        final AtomicInteger         ackedMask  = new AtomicInteger(0); // bit per backup
-        final Consumer<Boolean>     onComplete;
-        volatile ScheduledFuture<?> timeoutTask;
-
-        ReplicationState(long repId, int needed, byte[] packet,
-                         List<String> backups, Consumer<Boolean> onComplete) {
-            this.repId      = repId;
-            this.needed     = needed;
-            this.packet     = packet;
-            this.backups    = backups;
-            this.onComplete = onComplete;
-
-            // Pre-resolve all backup addresses once at construction
-            this.resolvedDsts = new InetSocketAddress[backups.size()];
-            for (int i = 0; i < backups.size(); i++) {
-                resolvedDsts[i] = resolveBackup(backups.get(i));
-            }
-        }
-
-        /**
-         * Called when a backup ACKs. backupPort identifies which backup.
-         * Uses bitmask so each backup is only counted once (dedup handles double-ACK).
-         */
-        void ack(int backupPort) {
-            // Find which index this backup is
-             int  bit = -1;
-            for (int i = 0; i < backups.size(); i++) {
-                if (extractPort(backups.get(i)) == backupPort) {
-                    bit = 1 << i;
-                    break;
-                }
-            }
-            if (bit == -1) return; // unknown backup
-
-            // CAS to set bit — only count if this is the first ACK from this backup
-            final int finalBit = bit;
-            int prev = ackedMask.getAndUpdate(m -> m | finalBit);
-            if ((prev & finalBit) == 0) {
-                // First ACK from this backup
-                if (successes.incrementAndGet() == needed) {
-                    ScheduledFuture<?> t = timeoutTask;
-                    if (t != null) t.cancel(false);
-                    pendingReplications.remove(repId);
-                    Thread.ofVirtual().start(() -> onComplete.accept(true));
-                }
-            }
-        }
-
-        /**
-         * Called by scheduler on timeout.
-         * Only retries backups that have NOT yet ACKed (targeted retry).
-         */
-        void timeout() {
-            if (successes.get() >= needed) return;
-            int attempt = attempts.incrementAndGet();
-            if (attempt < MAX_ATTEMPTS) {
-                // Only resend to backups that haven't ACKed
-                int mask = ackedMask.get();
-                for (int i = 0; i < backups.size(); i++) {
-                    if ((mask & (1 << i)) == 0) {
-                        sendOne(packet, resolvedDsts[i]);
-                    }
-                }
-                // Exponential backoff: 50ms, 100ms
-                int delay = BASE_RETRY_MS * (1 << (attempt - 1));
-                timeoutTask = scheduler.schedule(this::timeout, delay, TimeUnit.MILLISECONDS);
-            } else {
-                pendingReplications.remove(repId);
-                Thread.ofVirtual().start(() -> onComplete.accept(false));
-            }
-        }
-    }
 
     // ── Fields ────────────────────────────────────────────────────────────────
     private final int     port;
     private final KVStore store;
 
-    private final ConcurrentHashMap<Long, ReplicationState> pendingReplications
-            = new ConcurrentHashMap<>();
     private final AtomicLong repIdGen = new AtomicLong(0);
 
     // Single send socket pool for both ACKs and replica packets
@@ -1805,9 +1713,6 @@ public class ReplicaManager {
     // DNS cache — resolve each backup once
     private final ConcurrentHashMap<String, InetSocketAddress> resolvedBackups
             = new ConcurrentHashMap<>();
-
-    // Pre-allocated ACK buffer per thread (13 bytes — no allocation per ACK)
-    private final ThreadLocal<byte[]> ackBuf = ThreadLocal.withInitial(() -> new byte[ACK_SIZE]);
 
     private final ScheduledExecutorService scheduler =
             Executors.newScheduledThreadPool(2, r -> {
@@ -1827,8 +1732,6 @@ public class ReplicaManager {
 
     // ── Stats ─────────────────────────────────────────────────────────────────
     private final AtomicLong totalReplicaCalls = new AtomicLong(0);
-    private final AtomicLong quorumSuccesses   = new AtomicLong(0);
-    private final AtomicLong quorumTimeouts    = new AtomicLong(0);
     private final AtomicLong backupWriteCount  = new AtomicLong(0);
     private final AtomicLong backupWriteNanos  = new AtomicLong(0);
 
@@ -1881,21 +1784,11 @@ public class ReplicaManager {
                     byte[] buf     = bufs[bufIdx];
                     byte   msgType = buf[0];
 
-                    if (msgType == MSG_REPLICA_ACK) {
-                        // Fast path: inline, zero allocation
-                        // 13-byte ACK: type(1) + repId(8) + backupPort(4)
-                        if (len < ACK_SIZE) continue;
-                        long repId      = readLong(buf, 1);
-                        int  backupPort = readInt(buf, 9);
-                        ReplicationState state = pendingReplications.get(repId);
-                        if (state != null) state.ack(backupPort);
-
-                    } else if (msgType == MSG_REPLICA_WRITE) {
+                    if (msgType == MSG_REPLICA_WRITE) {
                         // Inline write, flip buffer for next receive
-                        InetAddress sender = packet.getAddress();
                         bufIdx = 1 - bufIdx;
                         packet.setData(bufs[bufIdx], 0, bufs[bufIdx].length);
-                        handleWrite(buf, len, sender);
+                        handleWrite(buf, len);
                     }
 
                 } catch (Exception ignored) {}
@@ -1906,13 +1799,12 @@ public class ReplicaManager {
     }
 
     // ── Backup side: apply write and ACK ─────────────────────────────────────
-    private void handleWrite(byte[] buf, int len, InetAddress sender) {
+    private void handleWrite(byte[] buf, int len) {
         try {
             long t0 = System.nanoTime();
 
             if (len < 18) return;
-            long repId       = readLong(buf, 1);
-            int  primaryPort = readInt(buf, 9);
+            readLong(buf, 1); // replicationId (unused in fire-and-forget mode)
             byte command     = buf[13];
             int  keyLen      = readInt(buf, 14);
             if (len < 18 + keyLen) return;
@@ -1931,8 +1823,6 @@ public class ReplicaManager {
                 store.replicaDelete(key);
             }
 
-            sendAck(repId, sender, primaryPort);
-
             // Stats
             long count = backupWriteCount.incrementAndGet();
             backupWriteNanos.addAndGet(System.nanoTime() - t0);
@@ -1946,23 +1836,12 @@ public class ReplicaManager {
         }
     }
 
-    private void sendAck(long repId, InetAddress sender, int primaryPort) {
-        try {
-            byte[] ack = ackBuf.get(); // thread-local, no allocation
-            ack[0] = MSG_REPLICA_ACK;
-            writeLong(ack, 1, repId);
-            writeInt(ack, 9, port); // backup's base port as identity
-            DatagramSocket s = sendSockets[sendRobin.getAndIncrement() & (NUM_SEND_SOCKETS - 1)];
-            s.send(new DatagramPacket(ack, ACK_SIZE, sender, primaryPort));
-        } catch (Exception ignored) {}
-    }
-
     // ── Primary side: event-driven replication ───────────────────────────────
 
     /**
-     * Send write to all backups, fire onComplete(true) when quorum (2) ACKs,
-     * or onComplete(false) after MAX_ATTEMPTS timeouts.
-     * Never blocks the calling thread.
+     * Send write to all backups as fire-and-forget.
+     * Callback returns success immediately after first broadcast.
+     * Retries continue in background and never block caller response path.
      */
     public void replicateAsync(byte command, byte[] key, byte[] storedValue,
                                List<String> backups, Consumer<Boolean> onComplete) {
@@ -1973,7 +1852,6 @@ public class ReplicaManager {
 
         long count  = totalReplicaCalls.incrementAndGet();
         long repId  = repIdGen.incrementAndGet();
-        int  needed = Math.min(3, backups.size());
 
         byte[] packet = buildReplicaPacket(repId, command, key, storedValue);
         if (packet == null) {
@@ -1981,31 +1859,35 @@ public class ReplicaManager {
             return;
         }
 
-        Consumer<Boolean> tracked = success -> {
-            if (success) quorumSuccesses.incrementAndGet();
-            else         quorumTimeouts.incrementAndGet();
-            onComplete.accept(success);
-        };
+        InetSocketAddress[] resolved = new InetSocketAddress[backups.size()];
+        for (int i = 0; i < backups.size(); i++) {
+            resolved[i] = resolveBackup(backups.get(i));
+        }
 
-        ReplicationState state = new ReplicationState(
-                repId, needed, packet, backups, tracked);
-        pendingReplications.put(repId, state);
-
-        // Send to all backups immediately using pre-resolved addresses
-        for (InetSocketAddress dst : state.resolvedDsts) {
+        // Initial send to all backups
+        for (InetSocketAddress dst : resolved) {
             sendOne(packet, dst);
         }
 
-        // Schedule first timeout at BASE_RETRY_MS
-        state.timeoutTask = scheduler.schedule(
-                state::timeout, BASE_RETRY_MS, TimeUnit.MILLISECONDS);
+        // Fire callback immediately, then retry sends in background.
+        onComplete.accept(true);
+        scheduleRetry(packet, resolved, 2);
 
         // Stats every 10k calls
         if (count % 10000 == 0) {
-            System.err.printf("[ReplicaStats] calls=%d quorumOK=%d quorumFail=%d pending=%d%n",
-                    count, quorumSuccesses.get(), quorumTimeouts.get(),
-                    pendingReplications.size());
+            System.err.printf("[ReplicaStats] calls=%d mode=fire-and-forget%n", count);
         }
+    }
+
+    private void scheduleRetry(byte[] packet, InetSocketAddress[] resolved, int attempt) {
+        if (attempt > MAX_ATTEMPTS) return;
+        int delay = BASE_RETRY_MS * (1 << (attempt - 2)); // attempt=2 -> 50ms, attempt=3 -> 100ms
+        scheduler.schedule(() -> {
+            for (InetSocketAddress dst : resolved) {
+                sendOne(packet, dst);
+            }
+            scheduleRetry(packet, resolved, attempt + 1);
+        }, delay, TimeUnit.MILLISECONDS);
     }
 
     // ── Send helpers ─────────────────────────────────────────────────────────
@@ -2056,11 +1938,6 @@ public class ReplicaManager {
             System.err.println("[ReplicaManager] Build packet error: " + e.getMessage());
             return null;
         }
-    }
-
-    // ── Utility ──────────────────────────────────────────────────────────────
-    private static int extractPort(String address) {
-        return Integer.parseInt(address.substring(address.lastIndexOf(':') + 1));
     }
 
     // ── Wire helpers ─────────────────────────────────────────────────────────
