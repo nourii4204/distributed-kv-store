@@ -29,7 +29,7 @@ public class RequestReplyHandler {
     private static final int NUM_RECEIVERS      = 4;
     //    private static final int SOCKET_BUF_SIZE    = 4 * 1024 * 1024;
     private static final int RECV_BUF_SIZE      = 16000;
-    private static final int NUM_SEND_SOCKETS   = 8;
+    private static final int NUM_SEND_SOCKETS   = 4;
     private static final int REPLICATION_FACTOR = 4;
 
     private final int              port;
