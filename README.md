@@ -8,7 +8,7 @@
 ```bash
 ./start.sh server remote 40 "-Xmx512m" upload/server.jar ""  
 ```
-upload/server.jar was copied into A11.jar
+upload/server.jar was copied into A12.jar
 
 ## Brief Description
 Implemented a distributed key-value store with an epidemic membership protocol for failure detection and gossip dissemination across a 30-node cluster. Nodes maintain a consistent hash ring with 32 virtual nodes per physical node and use three-hop routing for inter-node request forwarding.
@@ -16,9 +16,9 @@ To maximize throughput, the server binds 8 receiving sockets to the same port vi
 Key migration is push-based: when a node detects a peer rejoining the cluster, it computes the affected hash ranges and pushes the relevant keys to the recovering node over TCP. A connection pool controls concurrency on the sender side, and a CRC32 checksum ensure correctness.
 
 ## Files
-- **Compiled jar:** `A11.jar`
+- **Compiled jar:** `A12.jar`
 - **Servers list:** `servers.txt`
-- **Log file:** `A11.log`
+- **Log file:** `A12.log`
 
 ## Location of System.exit(0)
 
