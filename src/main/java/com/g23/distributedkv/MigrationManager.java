@@ -1,6 +1,6 @@
 
 
-package com.g23.CPEN431.A12;
+package com.g23.distributedkv;
 
 import com.google.protobuf.ByteString;
 
@@ -18,7 +18,6 @@ import java.util.zip.CRC32;
  * migrateBlocking() is used by recoverNode which must wait for completion
  * before adding the rejoined node to the ring.
  *
- * AI was used in implementation
  */
 public class MigrationManager {
 
@@ -27,7 +26,6 @@ public class MigrationManager {
     private static final int  SOCKET_READ_TIMEOUT_MS = 5000;
     private static final long MIGRATION_CACHE_TTL_MS = 30_000;
     private static final int  MAX_CONCURRENT_BULK_PUTS = 2;
-//    private static final int  SERVER_BACKLOG         = 65536;
     private static final int  MAX_ATTEMPTS           = 2;
     private static final long RETRY_BASE_MS          = 200;
 
@@ -45,7 +43,6 @@ public class MigrationManager {
                 t.setDaemon(true);
                 return t;
             });
-//            Executors.newThreadPerTaskExecutor(Thread.ofVirtual().factory());
 
     // Optional reference for isAlive() checks — set after construction
     private volatile EpidemicMembership epidemic;
@@ -131,15 +128,6 @@ public class MigrationManager {
                 entries.put(ByteString.copyFrom(key), val);
             }
             buf.flush();
-
-//            long receivedChecksum = in.readLong();
-//            CRC32 crc = new CRC32();
-//            crc.update(baos.toByteArray());
-//
-//            if (crc.getValue() != receivedChecksum) {
-//                System.err.println("[Migration] Checksum mismatch migrationId=" + migrationId);
-//                return;
-//            }
 
             long now = System.currentTimeMillis();
             processedMigrations.entrySet()

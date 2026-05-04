@@ -1,8 +1,8 @@
 import ca.NetSysLab.ProtocolBuffers.KeyValueRequest.KVRequest;
 import ca.NetSysLab.ProtocolBuffers.KeyValueResponse.KVResponse;
 import ca.NetSysLab.ProtocolBuffers.Message.Msg;
-import com.g23.CPEN431.A12.ConsistentHashRing;
-import com.g23.CPEN431.A12.Utils;
+import com.g23.distributedkv.ConsistentHashRing;
+import com.g23.distributedkv.Utils;
 import com.google.protobuf.ByteString;
 
 import java.net.DatagramPacket;

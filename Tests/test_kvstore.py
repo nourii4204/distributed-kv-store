@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-CPEN431 A11 - KV Store Test Suite
+Distributed KV Store - KV Store Test Suite
 Tests: basic ops, node failure, node rejoin, stale data correctness
 
 Usage:
@@ -704,7 +704,7 @@ class TestSuite:
 # ── Main ──────────────────────────────────────────────────────────────────────
 
 def main():
-    parser = argparse.ArgumentParser(description="CPEN431 A11 Test Suite")
+    parser = argparse.ArgumentParser(description="Distributed KV Store Test Suite")
     parser.add_argument("--jar",        required=True, help="Path to server jar (e.g. target/A11-1.0-SNAPSHOT-jar-with-dependencies.jar)")
     parser.add_argument("--nodes",      type=int, default=10, help="Number of nodes to start (default 10)")
     parser.add_argument("--host",       default="127.0.0.1")

@@ -1,4 +1,4 @@
-package com.g23.CPEN431.A12;
+package com.g23.distributedkv;
 
 import ca.NetSysLab.ProtocolBuffers.KeyValueRequest;
 import ca.NetSysLab.ProtocolBuffers.KeyValueResponse;
@@ -14,18 +14,15 @@ import java.util.concurrent.Executors;
 import java.net.StandardSocketOptions;
 import java.util.concurrent.atomic.AtomicInteger;
 
-import static com.g23.CPEN431.A12.KVStore.ERROR_INTERNAL_FAILURE_BYTES;
-import static com.g23.CPEN431.A12.KVStore.ERROR_UNRECOGNIZED_BYTES;
+import static com.g23.distributedkv.KVStore.ERROR_INTERNAL_FAILURE_BYTES;
+import static com.g23.distributedkv.KVStore.ERROR_UNRECOGNIZED_BYTES;
 
 /**
  * High-throughput request handler with event-driven replication.
- * Writes never block — response is sent from inside the replication callback.
- * AI was used to write this class
  */
 public class RequestReplyHandler {
 
     private static final int NUM_RECEIVERS      = 4;
-    //    private static final int SOCKET_BUF_SIZE    = 4 * 1024 * 1024;
     private static final int RECV_BUF_SIZE      = 16000;
     private static final int NUM_SEND_SOCKETS   = 4;
     private static final int REPLICATION_FACTOR = 4;
@@ -72,7 +69,6 @@ public class RequestReplyHandler {
         try {
             for (int i = 0; i < NUM_SEND_SOCKETS; i++) {
                 sendSockets[i] = new DatagramSocket();
-//                sendSockets[i].setSendBufferSize(SOCKET_BUF_SIZE);
             }
         } catch (SocketException e) {
             throw new RuntimeException("Failed to create send sockets", e);
@@ -116,8 +112,6 @@ public class RequestReplyHandler {
     private DatagramSocket createRecvSocket() throws IOException {
         DatagramChannel channel = DatagramChannel.open();
         channel.setOption(StandardSocketOptions.SO_REUSEPORT, true);
-//        channel.setOption(StandardSocketOptions.SO_RCVBUF, SOCKET_BUF_SIZE);
-//        channel.setOption(StandardSocketOptions.SO_SNDBUF, SOCKET_BUF_SIZE);
         channel.bind(new InetSocketAddress(port));
         return channel.socket();
     }
@@ -221,6 +215,10 @@ public class RequestReplyHandler {
         }
     }
 
+    /**
+     * Prefer healthy replicas for reads to avoid routing to nodes that are
+     * alive-but-not-yet-stable (pending migration/rejoin work).
+     */
     private String pickAvailablePrimary(List<String> replicas) {
         for (String replica : replicas) {
             if (membership.isAlive(replica) && !membership.isPending(replica)) {
@@ -239,120 +237,11 @@ public class RequestReplyHandler {
 
 
 
-//    private void routeRequest(KeyValueRequest.KVRequest request, byte[] messageId,
-//                              InetAddress clientAddress, int clientPort) {
-//        try {
-//            int command = request.getCommand();
-//
-//            // always-local
-//            if (command == 0x04 || command == 0x05 || command == 0x06 ||
-//                    command == 0x07 || command == 0x08) {
-//                byte[] response = store.processLocalRequest(request, command);
-//                sendResponse(buildProtocolResponse(messageId, response), clientAddress, clientPort);
-//                return;
-//            }
-//
-//            if (command == 0x01 || command == 0x02 || command == 0x03) {
-//                if (!request.hasKey()) {
-//                    byte[] response = store.processLocalRequest(request, command);
-//                    sendResponse(buildProtocolResponse(messageId, response), clientAddress, clientPort);
-//                    return;
-//                }
-//
-//                String node = hashRing.getNode(request.getKey().toByteArray());
-//
-//                if (node.equals(myAddress)) {
-//                    handlePrimary(request, command, messageId, clientAddress, clientPort);
-//                } else {
-//                    if (command == 0x02) {
-//                        if (!request.hasKey()) {
-//                            byte[] response = store.processLocalRequest(request, command);
-//                            sendResponse(buildProtocolResponse(messageId, response), clientAddress, clientPort);
-//                            return;
-//                        }
-//
-//                        byte[] keyBytes = request.getKey().toByteArray();
-//                        List<String> replicas = hashRing.getReplicaNodes(keyBytes, REPLICATION_FACTOR);
-//
-//                        // If I am a replica and I have the key locally, serve it
-//                        if (replicas.contains(myAddress)) {
-//                            byte[] response = store.processLocalRequest(request, command);
-//                            // If key not found locally, fall through to forward to primary
-//                            if (isKeyFound(response)) {
-//                                sendResponse(buildProtocolResponse(messageId, response), clientAddress, clientPort);
-//                                return;
-//                            }
-//                        }
-//
-//                        // Forward to primary
-//                        String node = replicas.isEmpty() ? hashRing.getNode(keyBytes) : replicas.get(0);
-//                        if (node.equals(myAddress)) {
-//                            byte[] response = store.processLocalRequest(request, command);
-//                            sendResponse(buildProtocolResponse(messageId, response), clientAddress, clientPort);
-//                        } else {
-//                            forwardToNode(node, request, messageId, clientAddress, clientPort);
-//                        }
-//                        return;
-//                    }
-//                    else{
-//                        forwardToNode(node, request, messageId, clientAddress, clientPort);
-//                    }
-//
-//                }
-//                return;
-//            }
-//
-//            sendResponse(buildProtocolResponse(messageId, ERROR_UNRECOGNIZED_BYTES),
-//                    clientAddress, clientPort);
-//
-//        } catch (Exception e) {
-//            sendResponse(buildProtocolResponse(messageId, ERROR_INTERNAL_FAILURE_BYTES),
-//                    clientAddress, clientPort);
-//        }
-//    }
-
     /**
      * This node is the primary for this key.
-     * GET: respond immediately.
-     * PUT/DELETE: replicate async, respond in callback — no blocking.
+     * GET responds immediately.
+     * PUT/DELETE replicate asynchronously so the receive thread does not block.
      */
-//    private void handlePrimary(KeyValueRequest.KVRequest request, int command,
-//                               byte[] messageId, InetAddress clientAddress, int clientPort) {
-//        // GET — no replication needed
-//        if (command == 0x02) {
-//            byte[] response = store.processLocalRequest(request, command);
-//            cacheAndSend(messageId, response, clientAddress, clientPort);
-//            return;
-//        }
-//
-//        // PUT — check memory before replicating
-//        if (command == 0x01) {
-//            byte[] spaceCheck = store.checkMemory(request);
-//            if (spaceCheck != null) {
-//                sendResponse(buildProtocolResponse(messageId, spaceCheck),
-//                        clientAddress, clientPort);
-//                return;
-//            }
-//        }
-//
-//        // PUT or DELETE — event-driven replication
-//        byte[]       rawKey      = request.getKey().toByteArray();
-//        byte[]       storedValue = command == 0x01 ? store.buildStoredValue(request) : null;
-//        List<String> replicas    = hashRing.getReplicaNodes(rawKey, REPLICATION_FACTOR);
-//        replicas.remove(myAddress);
-//
-//        replicaManager.replicateAsync((byte) command, rawKey, storedValue, replicas,
-//                quorum -> {
-//                    if (!quorum) {
-//                        sendResponse(buildProtocolResponse(messageId, ERROR_INTERNAL_FAILURE_BYTES),
-//                                clientAddress, clientPort);
-//                        return;
-//                    }
-//                    byte[] response = store.processLocalRequest(request, command);
-//                    cacheAndSend(messageId, response, clientAddress, clientPort);
-//                });
-//        // returns here immediately — callback handles the response
-//    }
     private void handlePrimary(KeyValueRequest.KVRequest request, int command,
                                byte[] messageId, InetAddress clientAddress, int clientPort) {
         if (command == 0x02) {
@@ -360,8 +249,6 @@ public class RequestReplyHandler {
             cacheAndSend(messageId, response, clientAddress, clientPort);
             return;
         }
-
-        long t0 = System.nanoTime();
 
         if (command == 0x01) {
             byte[] spaceCheck = store.validateAndCheckMemory(request);

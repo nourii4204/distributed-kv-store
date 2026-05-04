@@ -1,4 +1,4 @@
-package com.g23.CPEN431.A12;
+package com.g23.distributedkv;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -55,20 +55,14 @@ public class KVServer {
                 port = Integer.parseInt(myAddress.split(":")[1]);
             }
 
-//            System.out.println("[KVServer] Starting on " + myAddress + " (port " + port + ")");
-
             // Get PID and pass it to the KV store
             long pid = ProcessHandle.current().pid();
-
-
-
 
             // Create and bootstrap hash ring
             ConsistentHashRing hashRing = new ConsistentHashRing(myAddress);
             for (String node : nodes) {
                 hashRing.addNode(node);
             }
-//            System.out.println("[KVServer] Bootstrapped with " + nodes.size() + " nodes");
 
             RequestCache requestCache = new RequestCache();
 
@@ -77,15 +71,8 @@ public class KVServer {
             ReplicaManager replicaManager = new ReplicaManager(port, store);
             replicaManager.start();
 
-                    // Pass hashRing and myAddress to handler for routing
-
-
             MigrationManager migrationManager = new MigrationManager(myAddress, port, store);
             migrationManager.start();
-
-//            // START TCP SERVER for receiving forwarded requests from other nodes
-//            NodeServer nodeServer = new NodeServer(port, store);
-//            nodeServer.start();
 
             System.err.println("[KVServer] Before epidemic");
             try {
@@ -111,8 +98,6 @@ public class KVServer {
             store.setShutdownTargets(handler, epidemic);
 
             System.err.println("[KVServer] After storing");
-
-
 
             // Start handling requests
             handler.start();

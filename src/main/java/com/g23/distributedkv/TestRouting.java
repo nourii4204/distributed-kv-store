@@ -1,4 +1,4 @@
-package com.g23.CPEN431.A12;
+package com.g23.distributedkv;
 
 import ca.NetSysLab.ProtocolBuffers.KeyValueRequest.KVRequest;
 import ca.NetSysLab.ProtocolBuffers.KeyValueResponse.KVResponse;

@@ -1,4 +1,4 @@
-package com.g23.CPEN431.A12;
+package com.g23.distributedkv;
 
 import java.util.zip.CRC32;
 
